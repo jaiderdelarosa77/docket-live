@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@plugin 'flowbite/plugin';
+
+@source '../../node_modules/flowbite';
+@source '../../app/Models/Despacho.php';
+
+/* Contenido editable (TipTap) y de solo lectura de los puntos */
+.ProseMirror,
+.contenido-enriquecido {
+    outline: none;
+}
+.ProseMirror p,
+.contenido-enriquecido p {
+    margin: 0 0 0.25rem 0;
+}
+.ProseMirror img,
+.contenido-enriquecido img {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+}
+.ProseMirror table,
+.contenido-enriquecido table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.5rem 0;
+}
+.ProseMirror table td,
+.ProseMirror table th,
+.contenido-enriquecido table td,
+.contenido-enriquecido table th {
+    border: 1px solid #d1d5db;
+    padding: 0.25rem 0.5rem;
+}
+
+/*
+ * Sección destacada al llegar por un enlace con ancla (#seccion-N) — tanto
+ * desde el buscador como desde las fuentes citadas por el asistente de IA,
+ * ambos apuntan al mismo id. :target es nativo del navegador: se activa solo
+ * mientras el fragmento de la URL coincida con este id, sin JS.
+ */
+[id^="seccion-"]:target {
+    outline: 3px solid #3b82f6;
+    outline-offset: 4px;
+    animation: destacar-seccion 2.5s ease-out 1;
+}
+@keyframes destacar-seccion {
+    from {
+        background-color: #fef08a;
+    }
+    to {
+        background-color: transparent;
+    }
+}

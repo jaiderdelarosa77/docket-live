@@ -1,0 +1,25 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.3",
+        "concurrently": "^9.0.1",
+        "laravel-echo": "^2.4.0",
+        "laravel-vite-plugin": "^3.1",
+        "pusher-js": "^8.5.0",
+        "tailwindcss": "^4.3.3",
+        "vite": "^8.0.0"
+    },
+    "dependencies": {
+        "@tiptap/core": "^3.28.0",
+        "@tiptap/extension-image": "^3.28.0",
+        "@tiptap/extension-table": "^3.28.0",
+        "@tiptap/starter-kit": "^3.28.0",
+        "flowbite": "^4.0.2"
+    }
+}
