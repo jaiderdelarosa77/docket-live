@@ -1,10 +1,11 @@
 import { cabecerasJson, manejarError, marcarEstadoGuardado, crearDebounce, recargarConConfirmacion } from './http';
 import { tomarBloqueo, iniciarHeartbeat, liberarBloqueo } from './bloqueo';
+import { confirmarAccion } from './confirmar';
 
 const ESPERA_AUTOGUARDADO_MS = 2500;
 
-const CLASES_OCUPADO = ['text-yellow-700', 'bg-yellow-50', 'border-yellow-200'];
-const CLASES_LIBERADO = ['text-green-700', 'bg-green-50', 'border-green-200'];
+const CLASES_OCUPADO = ['text-amber-800', 'bg-amber-100'];
+const CLASES_LIBERADO = ['text-teal-700', 'bg-teal-50'];
 
 function actualizarVisibilidadTabla(contenedor) {
     const tbody = contenedor.querySelector('[data-lista-filas]');
@@ -69,7 +70,13 @@ async function ejecutarGuardadoFila(fila) {
 }
 
 async function eliminarFila(fila) {
-    if (!confirm('¿Eliminar esta fila? Esta acción no se puede deshacer.')) {
+    const confirmado = await confirmarAccion({
+        titulo: 'Eliminar fila',
+        mensaje: '¿Eliminar esta fila? Esta acción no se puede deshacer.',
+        textoConfirmar: 'Eliminar',
+        peligroso: true,
+    });
+    if (!confirmado) {
         return;
     }
 
@@ -275,7 +282,7 @@ async function reintentarBloqueoTabla(tbody) {
         if (!hayInputsEditables) {
             // Esta tabla se renderizó de solo lectura desde el inicio (ya estaba
             // bloqueada al cargar), así que no hay campos que activar en vivo.
-            recargarConConfirmacion();
+            await recargarConConfirmacion();
             return;
         }
 

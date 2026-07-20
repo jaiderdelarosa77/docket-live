@@ -87,7 +87,7 @@ class Buscador
 
         return collect($piezas)
             ->map(fn ($pieza, $indice) => $indice % 2 === 1
-                ? '<mark class="bg-yellow-200 rounded px-0.5">'.e($pieza).'</mark>'
+                ? '<mark class="bg-amber-200 text-stone-900 rounded px-0.5">'.e($pieza).'</mark>'
                 : e($pieza))
             ->implode('');
     }

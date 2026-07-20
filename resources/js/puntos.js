@@ -2,11 +2,12 @@ import { crearEditorPunto, insertarImagenDesdeArchivo, insertarTabla } from './e
 import { cabecerasJson, manejarError, marcarEstadoGuardado, crearDebounce, recargarConConfirmacion } from './http';
 import { tomarBloqueo, iniciarHeartbeat, detenerHeartbeat, liberarBloqueo } from './bloqueo';
 import { inicializarPuntoSierju } from './filas';
+import { confirmarAccion } from './confirmar';
 
 const ESPERA_AUTOGUARDADO_MS = 2500;
 
-const CLASES_OCUPADO = ['text-yellow-700', 'bg-yellow-50', 'border-yellow-200'];
-const CLASES_LIBERADO = ['text-green-700', 'bg-green-50', 'border-green-200'];
+const CLASES_OCUPADO = ['text-amber-800', 'bg-amber-100'];
+const CLASES_LIBERADO = ['text-teal-700', 'bg-teal-50'];
 
 /**
  * Encola una tarea de bloqueo/enfoque para que corran de a una, en orden, por
@@ -98,7 +99,7 @@ function bloquearInteraccionCard(card, bloqueado) {
 }
 
 /**
- * El resaltado azul de "estás editando esto" no depende del foco real del
+ * El resaltado ámbar de "estás editando esto" no depende del foco real del
  * navegador: se mantiene puesto aunque la persona haga clic fuera, hasta que
  * de verdad se termine de guardar y soltar el bloqueo (ver manejarDesenfoque)
  * — así no da la impresión de que "ya se deseleccionó" antes de tiempo.
@@ -106,7 +107,7 @@ function bloquearInteraccionCard(card, bloqueado) {
 function alternarAnilloEdicion(card, activo) {
     const elementoEditor = card._editor?.view?.dom;
     elementoEditor?.classList.toggle('ring-2', activo);
-    elementoEditor?.classList.toggle('ring-blue-200', activo);
+    elementoEditor?.classList.toggle('ring-amber-300/60', activo);
 }
 
 function activarBloqueoLocal(card) {
@@ -175,7 +176,7 @@ async function reintentarBloqueo(card) {
         if (!card._editor) {
             // Se renderizó de solo lectura desde el inicio: no hay editor que
             // activar en vivo, así que aquí sí hace falta recargar la página.
-            recargarConConfirmacion();
+            await recargarConConfirmacion();
             return;
         }
 
@@ -224,22 +225,22 @@ function mostrarConflicto(card, contenidoServidor, nuevaVersion) {
     const overlay = document.createElement('div');
     overlay.className = 'fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4';
     overlay.innerHTML = `
-        <div class="bg-white rounded-lg shadow-lg max-w-2xl w-full p-5 space-y-4">
-            <h3 class="font-semibold text-gray-800">Alguien más guardó este punto antes que tú</h3>
-            <p class="text-sm text-gray-600">Elige qué contenido quieres conservar; no se sobrescribe nada automáticamente.</p>
+        <div class="card max-w-2xl w-full p-5 space-y-4">
+            <h3 class="font-display font-semibold text-stone-800">Alguien más guardó este punto antes que tú</h3>
+            <p class="text-sm text-stone-600">Elige qué contenido quieres conservar; no se sobrescribe nada automáticamente.</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                    <p class="text-xs font-medium text-gray-500 mb-1">Tu versión (sin guardar)</p>
-                    <div class="border border-gray-200 rounded p-2 text-sm max-h-60 overflow-y-auto contenido-enriquecido"></div>
+                    <p class="text-xs font-medium text-stone-500 mb-1">Tu versión (sin guardar)</p>
+                    <div class="border border-stone-200 rounded-lg p-2 text-sm max-h-60 overflow-y-auto contenido-enriquecido"></div>
                 </div>
                 <div>
-                    <p class="text-xs font-medium text-gray-500 mb-1">Versión guardada en el servidor</p>
-                    <div class="border border-gray-200 rounded p-2 text-sm max-h-60 overflow-y-auto contenido-enriquecido"></div>
+                    <p class="text-xs font-medium text-stone-500 mb-1">Versión guardada en el servidor</p>
+                    <div class="border border-stone-200 rounded-lg p-2 text-sm max-h-60 overflow-y-auto contenido-enriquecido"></div>
                 </div>
             </div>
             <div class="flex justify-end gap-2">
-                <button type="button" data-accion="usar-servidor" class="px-3 py-1.5 text-sm border border-gray-300 rounded hover:bg-gray-50">Usar la del servidor</button>
-                <button type="button" data-accion="usar-mia" class="px-3 py-1.5 text-sm text-white bg-blue-600 hover:bg-blue-700 rounded">Mantener la mía</button>
+                <button type="button" data-accion="usar-servidor" class="btn btn-secondary btn-sm">Usar la del servidor</button>
+                <button type="button" data-accion="usar-mia" class="btn btn-primary btn-sm">Mantener la mía</button>
             </div>
         </div>
     `;
@@ -328,7 +329,13 @@ async function ejecutarGuardadoPunto(card) {
 }
 
 async function eliminarPunto(card) {
-    if (!confirm('¿Eliminar este punto? Esta acción no se puede deshacer.')) {
+    const confirmado = await confirmarAccion({
+        titulo: 'Eliminar punto',
+        mensaje: '¿Eliminar este punto? Esta acción no se puede deshacer.',
+        textoConfirmar: 'Eliminar',
+        peligroso: true,
+    });
+    if (!confirmado) {
         return;
     }
 

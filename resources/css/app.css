@@ -4,6 +4,114 @@
 @source '../../node_modules/flowbite';
 @source '../../app/Models/Despacho.php';
 
+/*
+ * Sistema visual "Ink & Amber": fondo cálido tipo papel, texto tinta,
+ * acento ámbar/dorado. Los despachos (D01 azul, D02 verde, D03 naranja)
+ * conservan sus colores propios (Despacho::colorClases(), continuidad con
+ * el Word exportado) — el ámbar es exclusivo de marca/acción, y el teal se
+ * usa para "éxito/guardado" precisamente para no chocar con el verde de
+ * Presidencia (D02).
+ */
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-display: 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+    }
+
+    body {
+        @apply bg-stone-50 text-stone-900 antialiased;
+    }
+
+    ::selection {
+        @apply bg-amber-200 text-stone-900;
+    }
+
+    /* Scrollbar cálida y discreta (Chrome/Edge/Safari); Firefox usa scrollbar-color. */
+    * {
+        scrollbar-color: var(--color-stone-300) transparent;
+    }
+    *::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+    *::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    *::-webkit-scrollbar-thumb {
+        @apply bg-stone-300 rounded-full border-2 border-solid border-stone-50 bg-clip-padding;
+    }
+    *::-webkit-scrollbar-thumb:hover {
+        @apply bg-stone-400;
+    }
+}
+
+@layer components {
+    /* Tarjetas / superficies elevadas */
+    .card {
+        @apply bg-white border border-stone-200 rounded-2xl shadow-sm shadow-stone-900/[0.03];
+    }
+
+    /*
+     * Botones: .btn trae la base (layout, foco, transición) y siempre va
+     * combinado en el HTML con un tamaño (.btn-sm/.btn-md) y una variante
+     * (.btn-primary/.btn-secondary/.btn-ghost) — Tailwind v4 no permite
+     * @apply de una clase de @layer components dentro de otra, así que cada
+     * una se queda con solo utilidades reales de Tailwind.
+     */
+    .btn {
+        @apply inline-flex items-center justify-center gap-1.5 rounded-lg font-medium transition-colors duration-150
+        focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600/50 focus-visible:ring-offset-2 focus-visible:ring-offset-stone-50
+        disabled:opacity-50 disabled:pointer-events-none;
+    }
+    .btn-md {
+        @apply px-3.5 py-2 text-sm;
+    }
+    .btn-sm {
+        @apply px-2.5 py-1.5 text-xs;
+    }
+    .btn-primary {
+        @apply bg-amber-700 text-white shadow-sm shadow-amber-900/20 hover:bg-amber-800;
+    }
+    .btn-secondary {
+        @apply bg-white text-stone-700 border border-stone-300 hover:bg-stone-50 hover:border-stone-400;
+    }
+    .btn-ghost {
+        @apply text-stone-600 hover:bg-stone-900/5;
+    }
+    .btn-add {
+        @apply inline-flex items-center gap-1.5 rounded-lg border border-dashed border-amber-300 bg-amber-50/50 px-3 py-1.5 text-sm font-medium text-amber-800
+        transition-colors hover:border-amber-400 hover:bg-amber-50
+        focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600/50;
+    }
+
+    /* Insignias / badges */
+    .badge {
+        @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+    }
+    .badge-dot::before {
+        content: '';
+        @apply w-1.5 h-1.5 rounded-full bg-current;
+    }
+
+    /* Campos de formulario */
+    .input {
+        @apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900 placeholder-stone-400
+        transition-colors focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-600/15;
+    }
+
+    /* Tablas de datos */
+    .th-cell {
+        @apply px-3 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wider text-stone-500;
+    }
+    .td-cell {
+        @apply px-3 py-2 align-top text-sm text-stone-700;
+    }
+}
+
 /* Contenido editable (TipTap) y de solo lectura de los puntos */
 .ProseMirror,
 .contenido-enriquecido {
@@ -18,6 +126,7 @@
     max-width: 100%;
     height: auto;
     display: inline-block;
+    border-radius: 0.5rem;
 }
 .ProseMirror table,
 .contenido-enriquecido table {
@@ -29,7 +138,7 @@
 .ProseMirror table th,
 .contenido-enriquecido table td,
 .contenido-enriquecido table th {
-    border: 1px solid #d1d5db;
+    border: 1px solid #e7e5e4;
     padding: 0.25rem 0.5rem;
 }
 
@@ -40,13 +149,14 @@
  * mientras el fragmento de la URL coincida con este id, sin JS.
  */
 [id^="seccion-"]:target {
-    outline: 3px solid #3b82f6;
+    outline: 3px solid #b45309;
     outline-offset: 4px;
+    border-radius: 0.75rem;
     animation: destacar-seccion 2.5s ease-out 1;
 }
 @keyframes destacar-seccion {
     from {
-        background-color: #fef08a;
+        background-color: #fde9d0;
     }
     to {
         background-color: transparent;

@@ -1,12 +1,12 @@
 # Graph Report - ProyectoSecretaria  (2026-07-19)
 
 ## Corpus Check
-- 142 files · ~42,759 words
+- 143 files · ~44,263 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 714 nodes · 1311 edges · 87 communities (74 shown, 13 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 30 edges (avg confidence: 0.73)
+- 723 nodes · 1343 edges · 93 communities (78 shown, 15 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 34 edges (avg confidence: 0.74)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -49,17 +49,23 @@
 - Controller
 - _punto-sierju-editable.blade.php
 - _punto-sierju-solo-lectura.blade.php
+- Seccion
 - UsuarioFactory
+- Controller
+- Illuminate\Http\RedirectResponse
+- Illuminate\View\View
+- Usuario.php
+- 2026_07_19_300001_add_contenido_texto_a_puntos_table.php
 
 ## God Nodes (most connected - your core abstractions)
-1. `Punto` - 47 edges
-2. `Usuario` - 33 edges
-3. `Despacho` - 32 edges
-4. `Seccion` - 32 edges
-5. `Sesion` - 30 edges
+1. `Punto` - 48 edges
+2. `Despacho` - 34 edges
+3. `Usuario` - 34 edges
+4. `Seccion` - 33 edges
+5. `Sesion` - 31 edges
 6. `Controller` - 22 edges
 7. `PuntoFilaController` - 21 edges
-8. `PuntoFila` - 19 edges
+8. `PuntoFila` - 21 edges
 9. `cabecerasJson()` - 14 edges
 10. `montarEditorEnCard()` - 14 edges
 
@@ -68,17 +74,17 @@
   database/migrations/2026_07_19_300001_add_contenido_texto_a_puntos_table.php → app/Models/Punto.php
 - `up()` --calls--> `PuntoFila`  [EXTRACTED]
   database/migrations/2026_07_19_300002_add_datos_texto_a_punto_filas_table.php → app/Models/PuntoFila.php
-- `despachoDelUsuario()` --references--> `Usuario`  [EXTRACTED]
-  app/Http/Controllers/Concerns/ValidaSesionYDespacho.php → app/Models/Usuario.php
-- `sesionAbiertaOFalla()` --references--> `Sesion`  [EXTRACTED]
-  app/Http/Controllers/Concerns/ValidaSesionYDespacho.php → app/Models/Sesion.php
+- `DespachoController` --inherits--> `Controller`  [EXTRACTED]
+  app/Http/Controllers/Admin/DespachoController.php → app/Http/Controllers/Controller.php
+- `SeccionController` --inherits--> `Controller`  [EXTRACTED]
+  app/Http/Controllers/Admin/SeccionController.php → app/Http/Controllers/Controller.php
 - `SesionAdminController` --inherits--> `Controller`  [EXTRACTED]
   app/Http/Controllers/Admin/SesionAdminController.php → app/Http/Controllers/Controller.php
 
 ## Import Cycles
 - None detected.
 
-## Communities (87 total, 13 thin omitted)
+## Communities (93 total, 15 thin omitted)
 
 ### Community 0 - "Illuminate\Http\Request"
 Cohesion: 0.39
@@ -89,8 +95,8 @@ Cohesion: 0.07
 Nodes (76): estaEditandoAlgo(), iniciarTiempoRealSiAplica(), detenerHeartbeat(), iniciarHeartbeat(), intervalosActivos, liberarBloqueo(), tomarBloqueo(), crearEditorPunto() (+68 more)
 
 ### Community 2 - "Punto"
-Cohesion: 0.06
-Nodes (22): AsistenteController, BloqueoController, BusquedaController, autorizarNoBloqueadoPorOtro(), autorizarPermisoEscritura(), despachoDelUsuario(), sesionAbiertaOFalla(), PuntoController (+14 more)
+Cohesion: 0.08
+Nodes (14): BloqueoController, autorizarNoBloqueadoPorOtro(), despachoDelUsuario(), PuntoController, PuntoFilaController, Punto, PuntoFila, Usuario (+6 more)
 
 ### Community 3 - "Illuminate\Broadcasting\InteractsWithSockets"
 Cohesion: 0.07
@@ -113,8 +119,8 @@ Cohesion: 0.08
 Nodes (24): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+16 more)
 
 ### Community 8 - "Illuminate\Database\Seeder"
-Cohesion: 0.16
-Nodes (9): DatabaseSeeder, DespachoSeeder, SeccionDespachoSeeder, SeccionSeeder, SesionSeeder, UsuarioSeeder, Illuminate\Database\Console\Seeds\WithoutModelEvents, Illuminate\Database\Eloquent\Relations\BelongsToMany (+1 more)
+Cohesion: 0.14
+Nodes (9): DatabaseSeeder, DespachoSeeder, PuntoSalaDemoSeeder, SeccionDespachoSeeder, SeccionSeeder, SesionSeeder, UsuarioSeeder, Illuminate\Database\Console\Seeds\WithoutModelEvents (+1 more)
 
 ### Community 9 - "generar_word.py"
 Cohesion: 0.32
@@ -125,8 +131,8 @@ Cohesion: 0.20
 Nodes (9): 1. Contexto y objetivo, 2. Alcance de esta fase (piloto), 3. Fuera de alcance (explícitamente, para esta fase), 4. Stack técnico, 5. Modelo de datos, 6. Requerimientos funcionales (casos de uso), 7. Requerimientos no funcionales, 8. Qué construir primero (orden sugerido para Claude Code) (+1 more)
 
 ### Community 11 - "AsegurarUsuarioActivo.php"
-Cohesion: 0.56
-Nodes (8): crearCajaPregunta(), crearElemento(), crearFuenteEnlace(), enviarPregunta(), inicializarAsistenteFlotante(), mostrarErrorHttp(), mostrarPensando(), mostrarResultado()
+Cohesion: 0.37
+Nodes (13): borrarEstado(), crearCajaPregunta(), crearElemento(), crearFuenteEnlace(), enviarPregunta(), estadoVacio(), guardarEstado(), inicializarAsistenteFlotante() (+5 more)
 
 ### Community 12 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.22
@@ -172,41 +178,57 @@ Nodes (3): partials._navegacion-sesiones, sesiones.partials.seccion-tabla, sesio
 Cohesion: 0.50
 Nodes (3): sesiones.partials._punto-editable, sesiones.partials._punto-sierju-editable, sesiones.partials._punto-sierju-solo-lectura
 
-### Community 76 - "Illuminate\Database\Eloquent\Relations\HasMany"
-Cohesion: 0.12
-Nodes (9): CerrarSesionSemanal, SesionAdminController, datosNavegacionSesiones(), GeneracionWordController, SalaController, SesionController, Sesion, Illuminate\Console\Command (+1 more)
+### Community 74 - "Buscador"
+Cohesion: 0.14
+Nodes (5): AsistenteController, BusquedaController, Buscador, Recuperador, Illuminate\Support\Collection
 
-### Community 77 - "Controller"
-Cohesion: 0.06
-Nodes (13): AuditoriaController, BloqueoAdminController, DespachoController, SeccionController, UsuarioController, AutenticacionController, Controller, Despacho (+5 more)
+### Community 76 - "Illuminate\Database\Eloquent\Relations\HasMany"
+Cohesion: 0.16
+Nodes (7): datosNavegacionSesiones(), sesionAbiertaOFalla(), SesionController, Sesion, Illuminate\Database\Eloquent\Factories\HasFactory, Illuminate\Database\Eloquent\Model, Illuminate\Database\Eloquent\Relations\BelongsToMany
 
 ### Community 78 - "_punto-sierju-editable.blade.php"
 Cohesion: 0.50
 Nodes (3): sesiones.partials._encabezado-tabla, sesiones.partials._fila-editable, sesiones.partials._fila-solo-lectura
 
+### Community 84 - "Seccion"
+Cohesion: 0.24
+Nodes (5): SeccionController, autorizarPermisoEscritura(), GeneracionWordController, Seccion, Symfony\Component\HttpFoundation\BinaryFileResponse
+
 ### Community 85 - "UsuarioFactory"
 Cohesion: 0.21
 Nodes (5): DespachoFactory, static, static, UsuarioFactory, Illuminate\Database\Eloquent\Factories\Factory
 
+### Community 86 - "Controller"
+Cohesion: 0.17
+Nodes (5): CerrarSesionSemanal, AuditoriaController, BloqueoAdminController, Controller, Illuminate\Console\Command
+
+### Community 89 - "Illuminate\Http\RedirectResponse"
+Cohesion: 0.23
+Nodes (3): SesionAdminController, UsuarioController, Illuminate\Http\RedirectResponse
+
+### Community 90 - "Illuminate\View\View"
+Cohesion: 0.36
+Nodes (3): DespachoController, SalaController, Illuminate\View\View
+
 ## Knowledge Gaps
 - **152 isolated node(s):** `$schema`, `name`, `type`, `description`, `laravel` (+147 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Punto` connect `Punto` to `Illuminate\Broadcasting\InteractsWithSockets`, `Illuminate\Database\Eloquent\Relations\HasMany`, `Controller`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
-- **Why does `Despacho` connect `Controller` to `Illuminate\Database\Seeder`, `Punto`, `UsuarioFactory`?**
+- **Why does `Punto` connect `Punto` to `Illuminate\Broadcasting\InteractsWithSockets`, `Illuminate\Database\Seeder`, `Buscador`, `Illuminate\Database\Eloquent\Relations\HasMany`, `Controller`, `Seccion`, `Controller`, `Illuminate\View\View`, `2026_07_19_300001_add_contenido_texto_a_puntos_table.php`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+- **Why does `Despacho` connect `Controller` to `Illuminate\Database\Seeder`, `Illuminate\Database\Eloquent\Relations\HasMany`, `Seccion`, `UsuarioFactory`, `Controller`, `Illuminate\Http\RedirectResponse`, `Illuminate\View\View`?**
   _High betweenness centrality (0.026) - this node is a cross-community bridge._
-- **Why does `Usuario` connect `Controller` to `Punto`, `ExampleTest`?**
+- **Why does `Usuario` connect `Punto` to `Illuminate\Database\Seeder`, `Illuminate\Database\Eloquent\Relations\HasMany`, `Controller`, `ExampleTest`, `Controller`, `Illuminate\Http\RedirectResponse`, `Usuario.php`?**
   _High betweenness centrality (0.025) - this node is a cross-community bridge._
-- **Are the 7 inferred relationships involving `Punto` (e.g. with `.index()` and `.construirSeccionTabla()`) actually correct?**
-  _`Punto` has 7 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 3 inferred relationships involving `Usuario` (e.g. with `.iniciarSesion()` and `.run()`) actually correct?**
-  _`Usuario` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 4 inferred relationships involving `Seccion` (e.g. with `.renderizar()` and `.renderizar()`) actually correct?**
-  _`Seccion` has 4 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 8 inferred relationships involving `Punto` (e.g. with `.index()` and `.construirSeccionTabla()`) actually correct?**
+  _`Punto` has 8 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 4 inferred relationships involving `Usuario` (e.g. with `.iniciarSesion()` and `.run()`) actually correct?**
+  _`Usuario` has 4 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 5 inferred relationships involving `Seccion` (e.g. with `.renderizar()` and `.renderizar()`) actually correct?**
+  _`Seccion` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `$schema`, `name`, `type` to the rest of the system?**
   _152 weakly-connected nodes found - possible documentation gaps or missing edges._

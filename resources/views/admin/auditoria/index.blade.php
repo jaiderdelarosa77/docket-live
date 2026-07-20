@@ -3,11 +3,11 @@
 @section('titulo', 'Auditoría')
 
 @section('admin-contenido')
-<h1 class="text-lg font-semibold text-gray-800 mb-4">Auditoría de puntos</h1>
+<h2 class="text-lg font-semibold text-stone-800 mb-4">Auditoría de puntos</h2>
 
-<form method="GET" action="{{ route('admin.auditoria.index') }}" class="mb-4">
-    <label class="text-sm text-gray-600 mr-2">Sesión:</label>
-    <select name="sesion_id" onchange="this.form.submit()" class="text-sm border border-gray-300 rounded px-2 py-1">
+<form method="GET" action="{{ route('admin.auditoria.index') }}" class="mb-4 flex items-center gap-2">
+    <label class="text-sm text-stone-600">Sesión:</label>
+    <select name="sesion_id" onchange="this.form.submit()" class="input max-w-xs">
         @foreach ($sesiones as $sesion)
             <option value="{{ $sesion->id }}" @selected($sesion->id === $sesionId)>
                 {{ $sesion->fecha_sala->toDateString() }} ({{ $sesion->estado === 'abierta' ? 'abierta' : 'cerrada' }})
@@ -17,31 +17,33 @@
 </form>
 
 @if ($puntos->isEmpty())
-    <p class="text-sm text-gray-500">No hay puntos para esta sesión.</p>
+    <div class="card p-8 text-center">
+        <p class="text-sm text-stone-500">No hay puntos para esta sesión.</p>
+    </div>
 @else
-    <div class="bg-white border border-gray-200 rounded-lg overflow-hidden overflow-x-auto">
+    <div class="card overflow-hidden overflow-x-auto">
         <table class="min-w-full text-sm text-left">
-            <thead class="bg-gray-50 text-xs uppercase text-gray-500">
+            <thead class="bg-stone-50 border-b border-stone-200">
                 <tr>
-                    <th class="px-3 py-2">Sección</th>
-                    <th class="px-3 py-2">Despacho</th>
-                    <th class="px-3 py-2">#</th>
-                    <th class="px-3 py-2">Creado por</th>
-                    <th class="px-3 py-2">Creado</th>
-                    <th class="px-3 py-2">Actualizado por</th>
-                    <th class="px-3 py-2">Actualizado</th>
+                    <th class="th-cell">Sección</th>
+                    <th class="th-cell">Despacho</th>
+                    <th class="th-cell">#</th>
+                    <th class="th-cell">Creado por</th>
+                    <th class="th-cell">Creado</th>
+                    <th class="th-cell">Actualizado por</th>
+                    <th class="th-cell">Actualizado</th>
                 </tr>
             </thead>
-            <tbody>
+            <tbody class="divide-y divide-stone-100">
                 @foreach ($puntos as $punto)
-                    <tr class="border-t border-gray-100">
-                        <td class="px-3 py-2">{{ $punto->seccion->codigo }}</td>
-                        <td class="px-3 py-2">{{ $punto->despacho->nombre ?? 'Compartido' }}</td>
-                        <td class="px-3 py-2">{{ $punto->numero_orden }}</td>
-                        <td class="px-3 py-2">{{ $punto->creadoPor->nombre ?? '—' }}</td>
-                        <td class="px-3 py-2">{{ $punto->created_at->format('d/m/Y H:i') }}</td>
-                        <td class="px-3 py-2">{{ $punto->actualizadoPor->nombre ?? '—' }}</td>
-                        <td class="px-3 py-2">{{ $punto->updated_at->format('d/m/Y H:i') }}</td>
+                    <tr class="hover:bg-stone-50/70 transition-colors">
+                        <td class="td-cell font-medium text-stone-900 font-display">{{ $punto->seccion->codigo }}</td>
+                        <td class="td-cell">{{ $punto->despacho->nombre ?? 'Compartido' }}</td>
+                        <td class="td-cell">{{ $punto->numero_orden }}</td>
+                        <td class="td-cell">{{ $punto->creadoPor->nombre ?? '—' }}</td>
+                        <td class="td-cell text-stone-500">{{ $punto->created_at->format('d/m/Y H:i') }}</td>
+                        <td class="td-cell">{{ $punto->actualizadoPor->nombre ?? '—' }}</td>
+                        <td class="td-cell text-stone-500">{{ $punto->updated_at->format('d/m/Y H:i') }}</td>
                     </tr>
                 @endforeach
             </tbody>

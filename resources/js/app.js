@@ -3,6 +3,9 @@ import { inicializarPuntos, manejarBloqueoRemoto, manejarLiberacionRemota } from
 import { inicializarFilas, manejarBloqueoRemotoFila, manejarLiberacionRemotaFila } from './filas';
 import { conectarTiempoReal } from './tiempo-real';
 import { inicializarAsistenteFlotante } from './asistente';
+import { inicializarGeneracionWord } from './generar-word';
+import { inicializarConfirmaciones } from './confirmar';
+import { inicializarPresentacion } from './sala-presentacion';
 import { haySinGuardarPendiente } from './http';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -15,6 +18,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     inicializarSelectorDeSesion();
     inicializarAsistenteFlotante();
+    inicializarGeneracionWord();
+    inicializarConfirmaciones();
+    inicializarPresentacion();
     iniciarTiempoRealSiAplica();
 });
 

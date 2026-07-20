@@ -29,7 +29,7 @@ class Recuperador
 
     private static function enPuntos(string $consulta, int $limite): Collection
     {
-        return Punto::query()
+        $puntos = Punto::query()
             ->select('puntos.*')
             ->selectRaw('MATCH(contenido_texto) AGAINST(? IN NATURAL LANGUAGE MODE) as relevancia', [$consulta])
             ->whereRaw('MATCH(contenido_texto) AGAINST(? IN NATURAL LANGUAGE MODE)', [$consulta])
@@ -44,11 +44,17 @@ class Recuperador
                 $punto->seccion,
                 (string) $punto->contenido_texto
             ));
+
+        // Eloquent\Collection::map() conserva la clase Eloquent aunque el
+        // resultado ya no sean modelos (normalizar() devuelve arrays planos);
+        // su merge() en buscar() asume modelos y llama a getKey() en cada
+        // item, que revienta contra un array. Se baja a Collection base aquí.
+        return collect($puntos->all());
     }
 
     private static function enFilas(string $consulta, int $limite): Collection
     {
-        return PuntoFila::query()
+        $filas = PuntoFila::query()
             ->select('punto_filas.*')
             ->selectRaw('MATCH(datos_texto) AGAINST(? IN NATURAL LANGUAGE MODE) as relevancia', [$consulta])
             ->whereRaw('MATCH(datos_texto) AGAINST(? IN NATURAL LANGUAGE MODE)', [$consulta])
@@ -63,6 +69,8 @@ class Recuperador
                 $fila->punto->seccion,
                 (string) $fila->datos_texto
             ));
+
+        return collect($filas->all());
     }
 
     private static function normalizar(float $relevancia, $sesion, $seccion, string $texto): array

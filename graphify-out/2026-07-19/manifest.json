@@ -705,18 +705,23 @@
     "semantic_hash": ""
   },
   "resources/js/asistente.js": {
-    "mtime": 1784498234.021576,
-    "ast_hash": "26fdc70e1f1ebb2715205212dd9c8ea4",
+    "mtime": 1784511935.868743,
+    "ast_hash": "a0a1b5ed496f3d984002e6ebf3d4ddbd",
     "semantic_hash": ""
   },
   "resources/views/partials/_asistente-flotante.blade.php": {
-    "mtime": 1784498206.8039343,
-    "ast_hash": "c98105f90bab9f83f2ca89d5725f539e",
+    "mtime": 1784511949.4206257,
+    "ast_hash": "e73d3ca1439c02612d278c4cff916c37",
     "semantic_hash": ""
   },
   "database/migrations/2026_07_19_400001_add_asistente_habilitado_a_usuarios_table.php": {
     "mtime": 1784498987.7746284,
     "ast_hash": "e396f3df3bc77a59ca1a7f0fc2e2eb25",
+    "semantic_hash": ""
+  },
+  "database/seeders/PuntoSalaDemoSeeder.php": {
+    "mtime": 1784499768.9211664,
+    "ast_hash": "7123d71b6419a2620f43f847bfd42fe9",
     "semantic_hash": ""
   }
 }

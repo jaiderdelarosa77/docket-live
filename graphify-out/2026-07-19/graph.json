@@ -10,8 +10,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_console_commands_cerrarsesionsemanal",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "cerrarsesionsemanal.php"
     },
     {
@@ -21,8 +21,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_console_commands_cerrarsesionsemanal_cerrarsesionsemanal",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "cerrarsesionsemanal"
     },
     {
@@ -32,8 +32,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_console_commands_cerrarsesionsemanal_cerrarsesionsemanal_handle",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": ".handle()"
     },
     {
@@ -571,7 +571,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_auditoriacontroller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "auditoriacontroller.php"
     },
@@ -582,7 +582,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_http_controllers_admin_auditoriacontroller_auditoriacontroller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "auditoriacontroller"
     },
@@ -593,8 +593,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_admin_auditoriacontroller_auditoriacontroller_index",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".index()"
     },
     {
@@ -615,7 +615,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_http_controllers_admin_bloqueoadmincontroller_bloqueoadmincontroller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "bloqueoadmincontroller"
     },
@@ -626,7 +626,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_admin_bloqueoadmincontroller_bloqueoadmincontroller_index",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": ".index()"
     },
@@ -637,7 +637,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_http_controllers_admin_bloqueoadmincontroller_bloqueoadmincontroller_liberar",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": ".liberar()"
     },
@@ -648,8 +648,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_despachocontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": "despachocontroller.php"
     },
     {
@@ -659,8 +659,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_http_controllers_admin_despachocontroller_despachocontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": "despachocontroller"
     },
     {
@@ -670,8 +670,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_admin_despachocontroller_despachocontroller_index",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".index()"
     },
     {
@@ -681,8 +681,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "app_http_controllers_admin_despachocontroller_despachocontroller_create",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".create()"
     },
     {
@@ -703,8 +703,8 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "app_http_controllers_admin_despachocontroller_despachocontroller_edit",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".edit()"
     },
     {
@@ -747,8 +747,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "seccioncontroller.php"
     },
     {
@@ -758,8 +758,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "seccioncontroller"
     },
     {
@@ -769,8 +769,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_index",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".index()"
     },
     {
@@ -791,8 +791,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_store",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".store()"
     },
     {
@@ -802,8 +802,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_edit",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".edit()"
     },
     {
@@ -813,8 +813,8 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_update",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".update()"
     },
     {
@@ -824,8 +824,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_destroy",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".destroy()"
     },
     {
@@ -835,8 +835,8 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_validardatos",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".validardatos()"
     },
     {
@@ -846,8 +846,8 @@
       "source_location": "L91",
       "_origin": "ast",
       "id": "app_http_controllers_admin_seccioncontroller_seccioncontroller_validardespachos",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".validardespachos()"
     },
     {
@@ -857,8 +857,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_sesionadmincontroller",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "sesionadmincontroller.php"
     },
     {
@@ -868,8 +868,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_admin_sesionadmincontroller_sesionadmincontroller",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "sesionadmincontroller"
     },
     {
@@ -879,8 +879,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_http_controllers_admin_sesionadmincontroller_sesionadmincontroller_index",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".index()"
     },
     {
@@ -890,8 +890,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "app_http_controllers_admin_sesionadmincontroller_sesionadmincontroller_cerrar",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".cerrar()"
     },
     {
@@ -901,8 +901,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_http_controllers_admin_sesionadmincontroller_sesionadmincontroller_reabrir",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".reabrir()"
     },
     {
@@ -912,7 +912,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "usuariocontroller.php"
     },
@@ -923,8 +923,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "usuariocontroller"
     },
     {
@@ -934,8 +934,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_index",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".index()"
     },
     {
@@ -945,8 +945,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_create",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".create()"
     },
     {
@@ -956,8 +956,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_store",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".store()"
     },
     {
@@ -967,8 +967,8 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_edit",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".edit()"
     },
     {
@@ -978,8 +978,8 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_update",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".update()"
     },
     {
@@ -989,8 +989,8 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_alternaractivo",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".alternaractivo()"
     },
     {
@@ -1000,8 +1000,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_alternarasistente",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".alternarasistente()"
     },
     {
@@ -1011,8 +1011,8 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "app_http_controllers_admin_usuariocontroller_usuariocontroller_validardatos",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": ".validardatos()"
     },
     {
@@ -1022,8 +1022,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "asistentecontroller.php"
     },
     {
@@ -1033,8 +1033,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller_asistentecontroller",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "asistentecontroller"
     },
     {
@@ -1044,8 +1044,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller_asistentecontroller_preguntar",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".preguntar()"
     },
     {
@@ -1055,8 +1055,8 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller_asistentecontroller_serializarfuentes",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".serializarfuentes()"
     },
     {
@@ -1066,8 +1066,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller_asistentecontroller_construirprompt",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".construirprompt()"
     },
     {
@@ -1077,8 +1077,8 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "app_http_controllers_asistentecontroller_asistentecontroller_preguntaraollama",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".preguntaraollama()"
     },
     {
@@ -1088,8 +1088,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_autenticacioncontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": "autenticacioncontroller.php"
     },
     {
@@ -1099,8 +1099,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_http_controllers_autenticacioncontroller_autenticacioncontroller",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": "autenticacioncontroller"
     },
     {
@@ -1110,8 +1110,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_http_controllers_autenticacioncontroller_autenticacioncontroller_mostrarformulario",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": ".mostrarformulario()"
     },
     {
@@ -1121,8 +1121,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_http_controllers_autenticacioncontroller_autenticacioncontroller_iniciarsesion",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": ".iniciarsesion()"
     },
     {
@@ -1132,8 +1132,8 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_http_controllers_autenticacioncontroller_autenticacioncontroller_cerrarsesion",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": ".cerrarsesion()"
     },
     {
@@ -1198,8 +1198,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_busquedacontroller",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "busquedacontroller.php"
     },
     {
@@ -1209,8 +1209,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_http_controllers_busquedacontroller_busquedacontroller",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "busquedacontroller"
     },
     {
@@ -1220,8 +1220,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_http_controllers_busquedacontroller_busquedacontroller_index",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".index()"
     },
     {
@@ -1275,8 +1275,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "app_http_controllers_concerns_validasesionydespacho_autorizarpermisoescritura",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "autorizarpermisoescritura()"
     },
     {
@@ -1286,8 +1286,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_http_controllers_concerns_validasesionydespacho_sesionabiertaofalla",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "sesionabiertaofalla()"
     },
     {
@@ -1308,7 +1308,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_controller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "controller.php"
     },
@@ -1319,7 +1319,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_http_controllers_controller_controller",
-      "community": 77,
+      "community": 86,
       "community_name": "Controller",
       "norm_label": "controller"
     },
@@ -1330,8 +1330,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_generacionwordcontroller",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "generacionwordcontroller.php"
     },
     {
@@ -1341,8 +1341,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_generacionwordcontroller_generacionwordcontroller",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "generacionwordcontroller"
     },
     {
@@ -1352,8 +1352,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_http_controllers_generacionwordcontroller_generacionwordcontroller_generar",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".generar()"
     },
     {
@@ -1363,8 +1363,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "app_http_controllers_generacionwordcontroller_generacionwordcontroller_construirsecciontexto",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".construirsecciontexto()"
     },
     {
@@ -1374,8 +1374,8 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "app_http_controllers_generacionwordcontroller_generacionwordcontroller_construirsecciontabla",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": ".construirsecciontabla()"
     },
     {
@@ -1726,8 +1726,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_http_controllers_salacontroller_salacontroller",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": "salacontroller"
     },
     {
@@ -1737,8 +1737,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "app_http_controllers_salacontroller_salacontroller_mostrar",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".mostrar()"
     },
     {
@@ -1748,8 +1748,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "app_http_controllers_salacontroller_salacontroller_mostrarsesion",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".mostrarsesion()"
     },
     {
@@ -1759,8 +1759,8 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "app_http_controllers_salacontroller_salacontroller_renderizar",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": ".renderizar()"
     },
     {
@@ -1891,8 +1891,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_despacho",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "despacho.php"
     },
     {
@@ -1957,8 +1957,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "app_models_despacho_despacho_secciones",
-      "community": 8,
-      "community_name": "Illuminate\\Database\\Seeder",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": ".secciones()"
     },
     {
@@ -1990,8 +1990,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_punto",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "punto.php"
     },
     {
@@ -2122,8 +2122,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_puntofila",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "puntofila.php"
     },
     {
@@ -2188,8 +2188,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_seccion",
-      "community": 8,
-      "community_name": "Illuminate\\Database\\Seeder",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "seccion.php"
     },
     {
@@ -2199,8 +2199,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_models_seccion_seccion",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "seccion"
     },
     {
@@ -2221,8 +2221,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "app_models_seccion_seccion_despachos",
-      "community": 8,
-      "community_name": "Illuminate\\Database\\Seeder",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": ".despachos()"
     },
     {
@@ -2232,8 +2232,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_sesion",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "sesion.php"
     },
     {
@@ -2287,8 +2287,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_usuario",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": "usuario.php"
     },
     {
@@ -2298,8 +2298,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_models_usuario_usuario",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": "usuario"
     },
     {
@@ -2309,8 +2309,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_models_usuario_usuario_casts",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".casts()"
     },
     {
@@ -2320,8 +2320,8 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "app_models_usuario_usuario_getauthpasswordname",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".getauthpasswordname()"
     },
     {
@@ -2331,8 +2331,8 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "app_models_usuario_usuario_despacho",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".despacho()"
     },
     {
@@ -2375,8 +2375,8 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "app_models_usuario_usuario_esadmin",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".esadmin()"
     },
     {
@@ -2386,8 +2386,8 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "app_models_usuario_usuario_puedeusarasistente",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": ".puedeusarasistente()"
     },
     {
@@ -2507,8 +2507,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_support_recuperador",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "recuperador.php"
     },
     {
@@ -2518,8 +2518,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "app_support_recuperador_recuperador",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "recuperador"
     },
     {
@@ -2529,8 +2529,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_support_recuperador_recuperador_buscar",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".buscar()"
     },
     {
@@ -2540,8 +2540,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_support_recuperador_recuperador_enpuntos",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".enpuntos()"
     },
     {
@@ -2551,8 +2551,8 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "app_support_recuperador_recuperador_enfilas",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".enfilas()"
     },
     {
@@ -2562,8 +2562,8 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "app_support_recuperador_recuperador_normalizar",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": ".normalizar()"
     },
     {
@@ -2606,8 +2606,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "artisan",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "artisan"
     },
     {
@@ -3409,8 +3409,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "config_auth",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 91,
+      "community_name": "Usuario.php",
       "norm_label": "auth.php"
     },
     {
@@ -4124,8 +4124,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "database_migrations_2026_07_19_300001_add_contenido_texto_a_puntos_table",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 92,
+      "community_name": "2026_07_19_300001_add_contenido_texto_a_puntos_table.php",
       "norm_label": "2026_07_19_300001_add_contenido_texto_a_puntos_table.php"
     },
     {
@@ -4135,8 +4135,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "database_migrations_2026_07_19_300001_add_contenido_texto_a_puntos_table_up",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 92,
+      "community_name": "2026_07_19_300001_add_contenido_texto_a_puntos_table.php",
       "norm_label": "up()"
     },
     {
@@ -4146,8 +4146,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "database_migrations_2026_07_19_300001_add_contenido_texto_a_puntos_table_down",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 92,
+      "community_name": "2026_07_19_300001_add_contenido_texto_a_puntos_table.php",
       "norm_label": "down()"
     },
     {
@@ -4278,9 +4278,53 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "database_seeders_despachoseeder_despachoseeder_run",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
       "norm_label": ".run()"
+    },
+    {
+      "label": "PuntoSalaDemoSeeder.php",
+      "file_type": "code",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "database_seeders_puntosalademoseeder",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "norm_label": "puntosalademoseeder.php"
+    },
+    {
+      "label": "PuntoSalaDemoSeeder",
+      "file_type": "code",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "database_seeders_puntosalademoseeder_puntosalademoseeder",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
+      "norm_label": "puntosalademoseeder"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
+      "norm_label": ".run()"
+    },
+    {
+      "label": ".sesiones()",
+      "file_type": "code",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "database_seeders_puntosalademoseeder_puntosalademoseeder_sesiones",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
+      "norm_label": ".sesiones()"
     },
     {
       "label": "SeccionDespachoSeeder.php",
@@ -4311,8 +4355,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "database_seeders_secciondespachoseeder_secciondespachoseeder_run",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
       "norm_label": ".run()"
     },
     {
@@ -4410,8 +4454,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "database_seeders_usuarioseeder_usuarioseeder_run",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 8,
+      "community_name": "Illuminate\\Database\\Seeder",
       "norm_label": ".run()"
     },
     {
@@ -4844,10 +4888,54 @@
       "norm_label": "asistente.js"
     },
     {
+      "label": "estadoVacio()",
+      "file_type": "code",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "resources_js_asistente_estadovacio",
+      "community": 11,
+      "community_name": "AsegurarUsuarioActivo.php",
+      "norm_label": "estadovacio()"
+    },
+    {
+      "label": "leerEstado()",
+      "file_type": "code",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "resources_js_asistente_leerestado",
+      "community": 11,
+      "community_name": "AsegurarUsuarioActivo.php",
+      "norm_label": "leerestado()"
+    },
+    {
+      "label": "guardarEstado()",
+      "file_type": "code",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "resources_js_asistente_guardarestado",
+      "community": 11,
+      "community_name": "AsegurarUsuarioActivo.php",
+      "norm_label": "guardarestado()"
+    },
+    {
+      "label": "borrarEstado()",
+      "file_type": "code",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "resources_js_asistente_borrarestado",
+      "community": 11,
+      "community_name": "AsegurarUsuarioActivo.php",
+      "norm_label": "borrarestado()"
+    },
+    {
       "label": "crearElemento()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L3",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "resources_js_asistente_crearelemento",
       "community": 11,
@@ -4858,7 +4946,7 @@
       "label": "crearCajaPregunta()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L10",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "resources_js_asistente_crearcajapregunta",
       "community": 11,
@@ -4869,7 +4957,7 @@
       "label": "crearFuenteEnlace()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L17",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "resources_js_asistente_crearfuenteenlace",
       "community": 11,
@@ -4877,10 +4965,21 @@
       "norm_label": "crearfuenteenlace()"
     },
     {
+      "label": "mostrarIntroduccion()",
+      "file_type": "code",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "resources_js_asistente_mostrarintroduccion",
+      "community": 11,
+      "community_name": "AsegurarUsuarioActivo.php",
+      "norm_label": "mostrarintroduccion()"
+    },
+    {
       "label": "mostrarPensando()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L29",
+      "source_location": "L71",
       "_origin": "ast",
       "id": "resources_js_asistente_mostrarpensando",
       "community": 11,
@@ -4891,7 +4990,7 @@
       "label": "mostrarResultado()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L36",
+      "source_location": "L78",
       "_origin": "ast",
       "id": "resources_js_asistente_mostrarresultado",
       "community": 11,
@@ -4902,7 +5001,7 @@
       "label": "mostrarErrorHttp()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L56",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "resources_js_asistente_mostrarerrorhttp",
       "community": 11,
@@ -4913,7 +5012,7 @@
       "label": "enviarPregunta()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L62",
+      "source_location": "L104",
       "_origin": "ast",
       "id": "resources_js_asistente_enviarpregunta",
       "community": 11,
@@ -4924,7 +5023,7 @@
       "label": "inicializarAsistenteFlotante()",
       "file_type": "code",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L99",
+      "source_location": "L146",
       "_origin": "ast",
       "id": "resources_js_asistente_inicializarasistenteflotante",
       "community": 11,
@@ -6401,8 +6500,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "routes_channels",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "channels.php"
     },
     {
@@ -6412,8 +6511,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "routes_console",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "console.php"
     },
     {
@@ -6423,8 +6522,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "routes_web",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "web.php"
     },
     {
@@ -7589,8 +7688,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_console_command",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 86,
+      "community_name": "Controller",
       "norm_label": "illuminate\\console\\command"
     },
     {
@@ -7644,8 +7743,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_view_view",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 90,
+      "community_name": "Illuminate\\View\\View",
       "norm_label": "illuminate\\view\\view"
     },
     {
@@ -7655,8 +7754,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_http_redirectresponse",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 89,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "illuminate\\http\\redirectresponse"
     },
     {
@@ -7677,8 +7776,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_support_collection",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 74,
+      "community_name": "Buscador",
       "norm_label": "illuminate\\support\\collection"
     },
     {
@@ -7688,8 +7787,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "symfony_component_httpfoundation_binaryfileresponse",
-      "community": 76,
-      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "community": 84,
+      "community_name": "Seccion",
       "norm_label": "symfony\\component\\httpfoundation\\binaryfileresponse"
     },
     {
@@ -7721,8 +7820,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_database_eloquent_factories_hasfactory",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "illuminate\\database\\eloquent\\factories\\hasfactory"
     },
     {
@@ -7732,8 +7831,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_database_eloquent_model",
-      "community": 2,
-      "community_name": "Punto",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "illuminate\\database\\eloquent\\model"
     },
     {
@@ -7743,8 +7842,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_database_eloquent_relations_belongstomany",
-      "community": 8,
-      "community_name": "Illuminate\\Database\\Seeder",
+      "community": 76,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "norm_label": "illuminate\\database\\eloquent\\relations\\belongstomany"
     },
     {
@@ -7776,8 +7875,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_foundation_auth_user",
-      "community": 77,
-      "community_name": "Controller",
+      "community": 2,
+      "community_name": "Punto",
       "norm_label": "illuminate\\foundation\\auth\\user"
     },
     {
@@ -14854,6 +14953,30 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "app_models_despacho_despacho",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "app_models_despacho_despacho"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "database/seeders/SeccionDespachoSeeder.php",
       "source_location": "L5",
       "weight": 1.0,
@@ -15030,6 +15153,18 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "app_models_punto",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/Models/Punto.php",
@@ -15183,6 +15318,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "database_migrations_2026_07_19_300001_add_contenido_texto_a_puntos_table_up",
+      "target": "app_models_punto_punto"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
       "target": "app_models_punto_punto"
     },
     {
@@ -15431,6 +15578,30 @@
       "target": "app_models_puntofila_puntofila"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "app_models_puntofila_puntofila",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "app_models_puntofila_puntofila"
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/Models/PuntoFila.php",
@@ -15517,6 +15688,18 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "app_models_seccion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "database/seeders/SeccionDespachoSeeder.php",
       "source_location": "L6",
       "weight": 1.0,
@@ -15580,6 +15763,18 @@
       "source": "app_models_seccion_seccion",
       "target": "illuminate_database_eloquent_model",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "app_models_seccion_seccion"
     },
     {
       "relation": "calls",
@@ -15680,6 +15875,18 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "app_models_sesion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "database/seeders/SesionSeeder.php",
       "source_location": "L5",
       "weight": 1.0,
@@ -15754,6 +15961,18 @@
       "source": "app_models_sesion_sesion",
       "target": "illuminate_database_eloquent_model",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "app_models_sesion_sesion"
     },
     {
       "relation": "calls",
@@ -15847,6 +16066,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "database_factories_usuariofactory",
+      "target": "app_models_usuario",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
       "target": "app_models_usuario",
       "confidence_score": 1.0
     },
@@ -15983,6 +16214,18 @@
       "source": "app_models_usuario_usuario",
       "target": "illuminate_foundation_auth_user",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "app_models_usuario_usuario"
     },
     {
       "relation": "calls",
@@ -17756,6 +17999,74 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "database_seeders_puntosalademoseeder_puntosalademoseeder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder",
+      "target": "illuminate_database_seeder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder",
+      "target": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder",
+      "target": "database_seeders_puntosalademoseeder_puntosalademoseeder_sesiones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder",
+      "target": "illuminate_database_seeder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "database/seeders/PuntoSalaDemoSeeder.php",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "database_seeders_puntosalademoseeder_puntosalademoseeder_run",
+      "target": "database_seeders_puntosalademoseeder_puntosalademoseeder_sesiones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "database/seeders/SeccionDespachoSeeder.php",
       "source_location": "L10",
       "weight": 1.0,
@@ -18634,7 +18945,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L10",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente",
+      "target": "resources_js_asistente_borrarestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18645,7 +18967,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L3",
+      "source_location": "L38",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18656,7 +18978,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L17",
+      "source_location": "L52",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18667,7 +18989,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L62",
+      "source_location": "L104",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18678,7 +19000,29 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L99",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente",
+      "target": "resources_js_asistente_estadovacio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente",
+      "target": "resources_js_asistente_guardarestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L146",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18689,7 +19033,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L56",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente",
+      "target": "resources_js_asistente_leerestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L98",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18700,7 +19055,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L29",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente",
+      "target": "resources_js_asistente_mostrarintroduccion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L71",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18711,7 +19077,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L36",
+      "source_location": "L78",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente",
@@ -18747,7 +19113,79 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L11",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_leerestado",
+      "target": "resources_js_asistente_estadovacio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_enviarpregunta",
+      "target": "resources_js_asistente_leerestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_inicializarasistenteflotante",
+      "target": "resources_js_asistente_leerestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_enviarpregunta",
+      "target": "resources_js_asistente_guardarestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L169",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_inicializarasistenteflotante",
+      "target": "resources_js_asistente_guardarestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_inicializarasistenteflotante",
+      "target": "resources_js_asistente_borrarestado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_crearcajapregunta",
@@ -18759,7 +19197,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L18",
+      "source_location": "L53",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_crearfuenteenlace",
@@ -18771,7 +19209,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L58",
+      "source_location": "L100",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarerrorhttp",
@@ -18783,7 +19221,19 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L32",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_mostrarintroduccion",
+      "target": "resources_js_asistente_crearelemento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L74",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarpensando",
@@ -18795,7 +19245,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L40",
+      "source_location": "L82",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarresultado",
@@ -18807,7 +19257,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L31",
+      "source_location": "L73",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarpensando",
@@ -18819,7 +19269,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L37",
+      "source_location": "L79",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarresultado",
@@ -18831,7 +19281,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L50",
+      "source_location": "L92",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_mostrarresultado",
@@ -18843,7 +19293,19 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L73",
+      "source_location": "L182",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_inicializarasistenteflotante",
+      "target": "resources_js_asistente_mostrarintroduccion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L115",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_enviarpregunta",
@@ -18855,7 +19317,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L89",
+      "source_location": "L133",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_enviarpregunta",
@@ -18867,7 +19329,19 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L84",
+      "source_location": "L161",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "resources_js_asistente_inicializarasistenteflotante",
+      "target": "resources_js_asistente_mostrarresultado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "resources/js/asistente.js",
+      "source_location": "L127",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_enviarpregunta",
@@ -18879,7 +19353,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L78",
+      "source_location": "L120",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_enviarpregunta",
@@ -18891,7 +19365,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "resources/js/asistente.js",
-      "source_location": "L122",
+      "source_location": "L191",
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_asistente_inicializarasistenteflotante",

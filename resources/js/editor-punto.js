@@ -59,10 +59,10 @@ export function crearEditorPunto(elementoMontaje, contenidoInicial, { onUpdate, 
         editorProps: {
             attributes: {
                 // El resaltado de "esto se está editando" no usa el :focus nativo del
-                // navegador: lo controla puntos.js a mano (clases ring-2/ring-blue-200)
+                // navegador: lo controla puntos.js a mano (clases ring-2/ring-amber-300)
                 // para que se mantenga puesto mientras se guarda y se suelta el
                 // bloqueo, aunque el foco ya se haya ido del cuadro.
-                class: 'contenido-enriquecido min-h-[3rem] px-3 py-2 border border-gray-200 rounded-lg bg-white text-sm',
+                class: 'contenido-enriquecido min-h-[3rem] px-3 py-2 border border-stone-200 rounded-lg bg-white text-sm transition-shadow',
             },
             handlePaste: (_view, evento) => {
                 const archivos = Array.from(evento.clipboardData?.files || [])

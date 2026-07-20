@@ -4,51 +4,54 @@
 
 @section('admin-contenido')
 <div class="flex items-center justify-between mb-4">
-    <h1 class="text-lg font-semibold text-gray-800">Usuarios</h1>
-    <a href="{{ route('admin.usuarios.create') }}" class="text-sm text-white bg-blue-600 hover:bg-blue-700 rounded-lg px-3 py-1.5">+ Nuevo usuario</a>
+    <h2 class="text-lg font-semibold text-stone-800">Usuarios</h2>
+    <a href="{{ route('admin.usuarios.create') }}" class="btn btn-primary btn-sm">
+        <svg viewBox="0 0 24 24" fill="none" class="w-3.5 h-3.5" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+        Nuevo usuario
+    </a>
 </div>
 
-<div class="bg-white border border-gray-200 rounded-lg overflow-hidden overflow-x-auto">
+<div class="card overflow-hidden overflow-x-auto">
     <table class="min-w-full text-sm text-left">
-        <thead class="bg-gray-50 text-xs uppercase text-gray-500">
+        <thead class="bg-stone-50 border-b border-stone-200">
             <tr>
-                <th class="px-3 py-2">Nombre</th>
-                <th class="px-3 py-2">Correo</th>
-                <th class="px-3 py-2">Rol</th>
-                <th class="px-3 py-2">Despacho</th>
-                <th class="px-3 py-2">Estado</th>
-                <th class="px-3 py-2">Asistente IA</th>
-                <th class="px-3 py-2"></th>
+                <th class="th-cell">Nombre</th>
+                <th class="th-cell">Correo</th>
+                <th class="th-cell">Rol</th>
+                <th class="th-cell">Despacho</th>
+                <th class="th-cell">Estado</th>
+                <th class="th-cell">Asistente IA</th>
+                <th class="th-cell"></th>
             </tr>
         </thead>
-        <tbody>
+        <tbody class="divide-y divide-stone-100">
             @foreach ($usuarios as $usuario)
-                <tr class="border-t border-gray-100">
-                    <td class="px-3 py-2 font-medium">{{ $usuario->nombre }}</td>
-                    <td class="px-3 py-2">{{ $usuario->correo }}</td>
-                    <td class="px-3 py-2">{{ $usuario->rol === 'admin' ? 'Administrador' : 'Despacho' }}</td>
-                    <td class="px-3 py-2">{{ $usuario->despacho->nombre ?? '—' }}</td>
-                    <td class="px-3 py-2">
+                <tr class="hover:bg-stone-50/70 transition-colors">
+                    <td class="td-cell font-medium text-stone-900">{{ $usuario->nombre }}</td>
+                    <td class="td-cell text-stone-500">{{ $usuario->correo }}</td>
+                    <td class="td-cell">{{ $usuario->rol === 'admin' ? 'Administrador' : 'Despacho' }}</td>
+                    <td class="td-cell whitespace-nowrap">{{ $usuario->despacho->nombre ?? '—' }}</td>
+                    <td class="td-cell">
                         @if ($usuario->activo)
-                            <span class="text-xs text-green-700 bg-green-50 border border-green-200 rounded-full px-2 py-0.5">Activo</span>
+                            <span class="badge badge-dot text-teal-700 bg-teal-50">Activo</span>
                         @else
-                            <span class="text-xs text-gray-500 bg-gray-100 border border-gray-200 rounded-full px-2 py-0.5">Inactivo</span>
+                            <span class="badge badge-dot text-stone-500 bg-stone-100">Inactivo</span>
                         @endif
                     </td>
-                    <td class="px-3 py-2">
+                    <td class="td-cell">
                         @if ($usuario->asistente_habilitado)
-                            <span class="text-xs text-green-700 bg-green-50 border border-green-200 rounded-full px-2 py-0.5">Habilitado</span>
+                            <span class="badge badge-dot text-teal-700 bg-teal-50">Habilitado</span>
                         @else
-                            <span class="text-xs text-gray-500 bg-gray-100 border border-gray-200 rounded-full px-2 py-0.5">Deshabilitado</span>
+                            <span class="badge badge-dot text-stone-500 bg-stone-100">Deshabilitado</span>
                         @endif
                     </td>
-                    <td class="px-3 py-2 text-right whitespace-nowrap">
-                        <a href="{{ route('admin.usuarios.edit', $usuario) }}" class="text-blue-600 hover:underline">Editar</a>
+                    <td class="td-cell text-right whitespace-nowrap">
+                        <a href="{{ route('admin.usuarios.edit', $usuario) }}" class="text-amber-700 hover:text-amber-800 font-medium hover:underline">Editar</a>
                         @if ($usuario->id !== auth()->id())
                             <form method="POST" action="{{ route('admin.usuarios.alternar-activo', $usuario) }}" class="inline">
                                 @csrf
                                 @method('PATCH')
-                                <button type="submit" class="text-gray-600 hover:underline ml-2">
+                                <button type="submit" class="text-stone-500 hover:text-stone-700 hover:underline ml-3">
                                     {{ $usuario->activo ? 'Desactivar' : 'Activar' }}
                                 </button>
                             </form>
@@ -56,7 +59,7 @@
                         <form method="POST" action="{{ route('admin.usuarios.alternar-asistente', $usuario) }}" class="inline">
                             @csrf
                             @method('PATCH')
-                            <button type="submit" class="text-gray-600 hover:underline ml-2">
+                            <button type="submit" class="text-stone-500 hover:text-stone-700 hover:underline ml-3">
                                 {{ $usuario->asistente_habilitado ? 'Quitar IA' : 'Dar IA' }}
                             </button>
                         </form>

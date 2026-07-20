@@ -7,7 +7,6 @@
   "5": "devDependencies",
   "6": "scripts",
   "7": "What You Must Do When Invoked",
-  "8": "Illuminate\\Database\\Seeder",
   "9": "generar_word.py",
   "10": "Sistema de captura de puntos de sala — Consejo Seccional de la Judicatura de Bogotá",
   "11": "AsegurarUsuarioActivo.php",
@@ -83,13 +82,6 @@
   "81": "2026_07_19_100003_create_seccion_despacho_table.php",
   "82": "2026_07_19_100004_eliminar_seccion_sierju_compartida.php",
   "83": "_punto-sierju-solo-lectura.blade.php",
-  "84": "Seccion",
-  "85": "UsuarioFactory",
-  "86": "Controller",
   "87": "2026_07_19_200001_add_index_fecha_sala_to_sesiones_table.php",
-  "88": "_navegacion-sesiones.blade.php",
-  "89": "Illuminate\\Http\\RedirectResponse",
-  "90": "Illuminate\\View\\View",
-  "91": "Usuario.php",
-  "92": "2026_07_19_300001_add_contenido_texto_a_puntos_table.php"
+  "88": "_navegacion-sesiones.blade.php"
 }

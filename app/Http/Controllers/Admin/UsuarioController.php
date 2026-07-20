@@ -58,7 +58,10 @@ class UsuarioController extends Controller
         $usuario->correo = $datos['correo'];
         $usuario->rol = $datos['rol'];
         $usuario->despacho_id = $datos['despacho_id'] ?? null;
-        $usuario->asistente_habilitado = $request->boolean('asistente_habilitado');
+        // asistente_habilitado ya no se toca aquí: el formulario de edición dejó
+        // de mandarlo (ver admin/usuarios/form.blade.php) porque duplicaba el
+        // botón "Dar IA / Quitar IA" de la tabla — ahora ese botón (alternarAsistente())
+        // es la única vía para un usuario existente.
 
         if (! empty($datos['password'])) {
             $usuario->password_hash = $datos['password'];

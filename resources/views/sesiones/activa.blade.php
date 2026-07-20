@@ -4,10 +4,10 @@
 
 @section('contenido')
 
-<div class="flex flex-wrap items-center justify-between gap-3 mb-6 bg-white border border-gray-200 rounded-lg px-4 py-3">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-6 card px-5 py-4">
     <div>
-        <span class="text-xs text-gray-500 uppercase tracking-wide">Despacho</span>
-        <p class="font-medium text-gray-800">
+        <span class="text-[11px] text-stone-400 uppercase tracking-wider font-medium">Despacho</span>
+        <p class="font-medium text-stone-800">
             @if (auth()->user()->esAdmin())
                 Administrador
             @elseif (auth()->user()->despacho)
@@ -18,12 +18,12 @@
         </p>
     </div>
     <div>
-        <span class="text-xs text-gray-500 uppercase tracking-wide">Sesión</span>
-        <p class="font-medium text-gray-800">
+        <span class="text-[11px] text-stone-400 uppercase tracking-wider font-medium">Sesión</span>
+        <p class="font-medium text-stone-800">
             @if ($sesion)
                 {{ $sesion->fecha_sala->translatedFormat('d \d\e F \d\e Y') }}
                 @if ($sesion->estado === 'cerrada')
-                    <span class="text-xs font-normal text-gray-500">(cerrada)</span>
+                    <span class="text-xs font-normal text-stone-400">(cerrada)</span>
                 @endif
             @else
                 Sin sesión activa
@@ -32,16 +32,17 @@
     </div>
     <div class="flex items-center gap-3">
         @if (! $soloLectura)
-            <span class="inline-flex items-center gap-1.5 text-sm text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1">
-                <span class="w-2 h-2 rounded-full bg-green-500"></span>
+            {{-- Resume el peor estado de guardado entre todos los puntos/filas de
+                 abajo — lo mantiene al día resources/js/http.js::actualizarIndicadorGlobal(). --}}
+            <span class="badge badge-dot text-teal-700 bg-teal-50" data-estado-guardado-global>
                 Guardado
             </span>
         @endif
         @if ($sesion)
-            <form method="POST" action="{{ route('sesiones.generar-word', $sesion) }}">
+            <form method="POST" action="{{ route('sesiones.generar-word', $sesion) }}" data-accion="generar-word">
                 @csrf
-                <button type="submit"
-                    class="text-sm text-white bg-gray-700 hover:bg-gray-800 rounded-lg px-3 py-1.5">
+                <button type="submit" class="btn btn-secondary btn-sm">
+                    <svg viewBox="0 0 24 24" fill="none" class="w-3.5 h-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m0 0-4-4m4 4 4-4M4 20h16"/></svg>
                     Generar Word de sala
                 </button>
             </form>
@@ -67,12 +68,22 @@
 @endif
 
 @if (! $sesion)
-    <div class="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-lg p-4">
-        No hay ninguna sesión abierta actualmente.
+    <div class="card border-amber-200 bg-amber-50/60 p-5 text-sm">
+        <p class="text-amber-900 font-medium">No hay ninguna sesión abierta actualmente.</p>
+        @if (auth()->user()->esAdmin())
+            <p class="text-amber-800 mt-1.5">
+                Puedes reabrir la última sesión cerrada desde
+                <a href="{{ route('admin.sesiones.index') }}" class="underline font-medium hover:text-amber-900">Administración &rarr; Sesiones</a>,
+                o esperar al ciclo semanal automático.
+            </p>
+        @else
+            <p class="text-amber-800 mt-1.5">Contacta a un administrador para que abra una nueva sesión.</p>
+        @endif
     </div>
 @else
     @if ($soloLectura)
-        <div class="bg-gray-100 border border-gray-300 text-gray-700 rounded-lg p-3 mb-4 text-sm">
+        <div class="flex items-center gap-2.5 bg-stone-100 border border-stone-200 text-stone-600 rounded-xl px-4 py-3 text-sm mb-5">
+            <svg viewBox="0 0 24 24" fill="none" class="w-4 h-4 flex-shrink-0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             Estás viendo la sesión del {{ $sesion->fecha_sala->translatedFormat('d \d\e F \d\e Y') }} — cerrada, solo
             lectura. Nadie puede editarla, ni siquiera el despacho dueño del contenido.
         </div>

@@ -3,41 +3,43 @@
 @section('titulo', 'Sesiones')
 
 @section('admin-contenido')
-<h1 class="text-lg font-semibold text-gray-800 mb-4">Sesiones (activas e históricas)</h1>
+<h2 class="text-lg font-semibold text-stone-800 mb-4">Sesiones (activas e históricas)</h2>
 
-<div class="bg-white border border-gray-200 rounded-lg overflow-hidden overflow-x-auto">
+<div class="card overflow-hidden overflow-x-auto">
     <table class="min-w-full text-sm text-left">
-        <thead class="bg-gray-50 text-xs uppercase text-gray-500">
+        <thead class="bg-stone-50 border-b border-stone-200">
             <tr>
-                <th class="px-3 py-2">Fecha</th>
-                <th class="px-3 py-2">Estado</th>
-                <th class="px-3 py-2"></th>
+                <th class="th-cell">Fecha</th>
+                <th class="th-cell">Estado</th>
+                <th class="th-cell"></th>
             </tr>
         </thead>
-        <tbody>
+        <tbody class="divide-y divide-stone-100">
             @foreach ($sesiones as $sesion)
-                <tr class="border-t border-gray-100">
-                    <td class="px-3 py-2">{{ $sesion->fecha_sala->translatedFormat('d \d\e F \d\e Y') }}</td>
-                    <td class="px-3 py-2">
+                <tr class="hover:bg-stone-50/70 transition-colors">
+                    <td class="td-cell font-medium text-stone-900">{{ $sesion->fecha_sala->translatedFormat('d \d\e F \d\e Y') }}</td>
+                    <td class="td-cell">
                         @if ($sesion->estado === 'abierta')
-                            <span class="text-xs text-green-700 bg-green-50 border border-green-200 rounded-full px-2 py-0.5">Abierta</span>
+                            <span class="badge badge-dot text-teal-700 bg-teal-50">Abierta</span>
                         @else
-                            <span class="text-xs text-gray-500 bg-gray-100 border border-gray-200 rounded-full px-2 py-0.5">Cerrada</span>
+                            <span class="badge badge-dot text-stone-500 bg-stone-100">Cerrada</span>
                         @endif
                     </td>
-                    <td class="px-3 py-2 text-right whitespace-nowrap">
-                        <a href="{{ route('sesiones.mostrar', $sesion) }}" class="text-blue-600 hover:underline">Ver</a>
+                    <td class="td-cell text-right whitespace-nowrap">
+                        <a href="{{ route('sesiones.mostrar', $sesion) }}" class="text-amber-700 hover:text-amber-800 font-medium hover:underline">Ver</a>
                         @if ($sesion->estado === 'abierta')
                             <form method="POST" action="{{ route('admin.sesiones.cerrar', $sesion) }}" class="inline"
-                                onsubmit="return confirm('¿Forzar el cierre de esta sesión y abrir la siguiente?');">
+                                data-confirmar="¿Forzar el cierre de esta sesión y abrir la siguiente?"
+                                data-confirmar-texto="Forzar cierre" data-confirmar-peligroso="true">
                                 @csrf
-                                <button type="submit" class="text-red-600 hover:underline ml-2">Forzar cierre</button>
+                                <button type="submit" class="text-red-600 hover:text-red-700 hover:underline ml-3">Forzar cierre</button>
                             </form>
                         @else
                             <form method="POST" action="{{ route('admin.sesiones.reabrir', $sesion) }}" class="inline"
-                                onsubmit="return confirm('¿Reabrir esta sesión? Se cerrará la que esté abierta en este momento, si hay una.');">
+                                data-confirmar="¿Reabrir esta sesión? Se cerrará la que esté abierta en este momento, si hay una."
+                                data-confirmar-texto="Reabrir">
                                 @csrf
-                                <button type="submit" class="text-blue-600 hover:underline ml-2">Reabrir</button>
+                                <button type="submit" class="text-amber-700 hover:text-amber-800 hover:underline ml-3">Reabrir</button>
                             </form>
                         @endif
                     </td>
