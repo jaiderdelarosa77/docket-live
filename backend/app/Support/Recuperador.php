@@ -80,7 +80,6 @@ class Recuperador
             'sesion' => $sesion,
             'seccion' => $seccion,
             'texto' => $texto,
-            'url' => route('sesiones.mostrar', $sesion).'#seccion-'.$seccion->id,
         ];
     }
 }

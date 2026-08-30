@@ -6,9 +6,11 @@ use App\Events\FilaEliminada;
 use App\Events\FilaGuardada;
 use App\Events\FilasReordenadas;
 use App\Http\Controllers\Concerns\ValidaSesionYDespacho;
+use App\Http\Resources\PuntoFilaResource;
 use App\Models\Punto;
 use App\Models\PuntoFila;
 use App\Models\Seccion;
+use App\Models\Sesion;
 use App\Models\Usuario;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -55,7 +57,7 @@ class PuntoFilaController extends Controller
             ]);
         });
 
-        $filaSerializada = $this->serializar($fila);
+        $filaSerializada = PuntoFilaResource::make($fila)->resolve();
         broadcast(new FilaGuardada($sesion->id, $seccion->id, $filaSerializada, true))->toOthers();
 
         return response()->json(['fila' => $filaSerializada], 201);
@@ -86,7 +88,7 @@ class PuntoFilaController extends Controller
 
         $filasSerializadas = $this->reordenarFilasDelContenedor($contenedor, $datos['orden']);
 
-        broadcast(new FilasReordenadas($sesion->id, $seccion->id, $contenedor->id, $filasSerializadas->all()))->toOthers();
+        broadcast(new FilasReordenadas($sesion->id, $seccion->id, $contenedor->id, $filasSerializadas))->toOthers();
 
         return response()->json(['filas' => $filasSerializadas]);
     }
@@ -123,7 +125,7 @@ class PuntoFilaController extends Controller
             ]);
         });
 
-        $filaSerializada = $this->serializar($fila);
+        $filaSerializada = PuntoFilaResource::make($fila)->resolve();
         broadcast(new FilaGuardada($punto->sesion_id, $punto->seccion_id, $filaSerializada, true))->toOthers();
 
         return response()->json(['fila' => $filaSerializada], 201);
@@ -145,7 +147,7 @@ class PuntoFilaController extends Controller
 
         $filasSerializadas = $this->reordenarFilasDelContenedor($punto, $datos['orden']);
 
-        broadcast(new FilasReordenadas($punto->sesion_id, $punto->seccion_id, $punto->id, $filasSerializadas->all()))->toOthers();
+        broadcast(new FilasReordenadas($punto->sesion_id, $punto->seccion_id, $punto->id, $filasSerializadas))->toOthers();
 
         return response()->json(['filas' => $filasSerializadas]);
     }
@@ -163,7 +165,7 @@ class PuntoFilaController extends Controller
 
         $fila->update(['datos' => $datos]);
 
-        $filaSerializada = $this->serializar($fila);
+        $filaSerializada = PuntoFilaResource::make($fila)->resolve();
         broadcast(new FilaGuardada($fila->punto->sesion_id, $fila->punto->seccion_id, $filaSerializada, false))->toOthers();
 
         return response()->json(['fila' => $filaSerializada]);
@@ -200,11 +202,11 @@ class PuntoFilaController extends Controller
         broadcast(new FilaEliminada($sesionId, $seccionId, $puntoId, $filaId))->toOthers();
 
         return response()->json([
-            'filas' => $restantes->map(fn ($f) => $this->serializar($f))->values(),
+            'filas' => PuntoFilaResource::collection($restantes),
         ]);
     }
 
-    private function reordenarFilasDelContenedor(Punto $contenedor, array $ordenSolicitado): Collection
+    private function reordenarFilasDelContenedor(Punto $contenedor, array $ordenSolicitado): array
     {
         $filas = PuntoFila::where('punto_id', $contenedor->id)->get()->keyBy('id');
         $idsSolicitados = collect($ordenSolicitado);
@@ -228,11 +230,11 @@ class PuntoFilaController extends Controller
             }
         });
 
-        return $filas->sortBy('orden')->values()->map(fn ($f) => $this->serializar($f));
+        return PuntoFilaResource::collection($filas->sortBy('orden')->values())->resolve();
     }
 
     private function obtenerOCrearContenedorVigilancias(
-        \App\Models\Sesion $sesion,
+        Sesion $sesion,
         Seccion $seccion,
         int $despachoId,
         Usuario $usuario
@@ -346,16 +348,5 @@ class PuntoFilaController extends Controller
         if ($contenedor->sesion->estado !== 'abierta') {
             abort(403, 'Esta sesión ya está cerrada; no se puede modificar.');
         }
-    }
-
-    private function serializar(PuntoFila $fila): array
-    {
-        return [
-            'id' => $fila->id,
-            'punto_id' => $fila->punto_id,
-            'despacho_id' => $fila->despacho_id,
-            'orden' => $fila->orden,
-            'datos' => $fila->datos,
-        ];
     }
 }

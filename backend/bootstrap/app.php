@@ -20,6 +20,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->alias(['admin' => AsegurarEsAdmin::class]);
         $middleware->web(append: [AsegurarUsuarioActivo::class]);
         $middleware->api(prepend: [EnsureFrontendRequestsAreStateful::class]);
+        $middleware->api(append: [AsegurarUsuarioActivo::class]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

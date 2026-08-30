@@ -2,21 +2,17 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Resources\UsuarioResource;
 use App\Models\Usuario;
-use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
-use Illuminate\View\View;
+use Illuminate\Validation\ValidationException;
 
 class AutenticacionController extends Controller
 {
-    public function mostrarFormulario(): View
-    {
-        return view('auth.login');
-    }
-
-    public function iniciarSesion(Request $request): RedirectResponse
+    public function iniciarSesion(Request $request): JsonResponse
     {
         $credenciales = $request->validate([
             'correo' => ['required', 'email'],
@@ -30,30 +26,35 @@ class AutenticacionController extends Controller
         $usuario = Usuario::where('correo', $credenciales['correo'])->first();
 
         if (! $usuario || ! Hash::check($credenciales['password'], $usuario->password_hash)) {
-            return back()
-                ->withErrors(['correo' => 'Correo o contraseña incorrectos.'])
-                ->onlyInput('correo');
+            throw ValidationException::withMessages([
+                'correo' => 'Correo o contraseña incorrectos.',
+            ]);
         }
 
         if (! $usuario->activo) {
-            return back()
-                ->withErrors(['correo' => 'Tu usuario está desactivado. Contacta al administrador.'])
-                ->onlyInput('correo');
+            throw ValidationException::withMessages([
+                'correo' => 'Tu usuario está desactivado. Contacta al administrador.',
+            ]);
         }
 
         Auth::login($usuario);
         $request->session()->regenerate();
 
-        return redirect()->intended(route('inicio'));
+        return response()->json(['usuario' => UsuarioResource::make($usuario)]);
     }
 
-    public function cerrarSesion(Request $request): RedirectResponse
+    public function cerrarSesion(Request $request): JsonResponse
     {
         Auth::logout();
 
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 
-        return redirect()->route('login');
+        return response()->json(['message' => 'Sesión cerrada.']);
+    }
+
+    public function usuarioActual(Request $request): JsonResponse
+    {
+        return response()->json(['usuario' => UsuarioResource::make($request->user())]);
     }
 }

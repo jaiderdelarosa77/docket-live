@@ -6,6 +6,7 @@ use App\Events\PuntoEliminado;
 use App\Events\PuntoGuardado;
 use App\Events\PuntosReordenados;
 use App\Http\Controllers\Concerns\ValidaSesionYDespacho;
+use App\Http\Resources\PuntoResource;
 use App\Models\Punto;
 use App\Models\Seccion;
 use App\Models\Usuario;
@@ -61,7 +62,8 @@ class PuntoController extends Controller
             ]);
         });
 
-        $puntoSerializado = $this->serializar($punto, $seccion);
+        $punto->setRelation('seccion', $seccion);
+        $puntoSerializado = PuntoResource::make($punto)->resolve();
         broadcast(new PuntoGuardado($sesion->id, $puntoSerializado, true))->toOthers();
 
         return response()->json([
@@ -89,7 +91,7 @@ class PuntoController extends Controller
             return response()->json([
                 'conflicto' => true,
                 'message' => 'Alguien más guardó este punto antes que tú.',
-                'punto_servidor' => $this->serializar($punto, $punto->seccion),
+                'punto_servidor' => PuntoResource::make($punto),
             ], 409);
         }
 
@@ -99,7 +101,7 @@ class PuntoController extends Controller
             'actualizado_por' => $usuario->id,
         ]);
 
-        $puntoSerializado = $this->serializar($punto, $punto->seccion);
+        $puntoSerializado = PuntoResource::make($punto)->resolve();
         broadcast(new PuntoGuardado($punto->sesion_id, $puntoSerializado, false))->toOthers();
 
         return response()->json([
@@ -138,9 +140,10 @@ class PuntoController extends Controller
             return $restantes;
         });
 
-        $puntosSerializados = $restantes->map(fn ($p) => $this->serializar($p, $seccion))->values();
+        $restantes->each(fn ($p) => $p->setRelation('seccion', $seccion));
+        $puntosSerializados = PuntoResource::collection($restantes)->resolve();
 
-        broadcast(new PuntoEliminado($sesionId, $seccionId, $despachoId, $punto->id, $puntosSerializados->all()))->toOthers();
+        broadcast(new PuntoEliminado($sesionId, $seccionId, $despachoId, $punto->id, $puntosSerializados))->toOthers();
 
         return response()->json([
             'puntos' => $puntosSerializados,
@@ -189,9 +192,11 @@ class PuntoController extends Controller
             }
         });
 
-        $puntosSerializados = $puntos->sortBy('numero_orden')->values()->map(fn ($p) => $this->serializar($p, $seccion));
+        $puntosOrdenados = $puntos->sortBy('numero_orden')->values();
+        $puntosOrdenados->each(fn ($p) => $p->setRelation('seccion', $seccion));
+        $puntosSerializados = PuntoResource::collection($puntosOrdenados)->resolve();
 
-        broadcast(new PuntosReordenados($sesion->id, $seccion->id, $despachoId, $puntosSerializados->all()))->toOthers();
+        broadcast(new PuntosReordenados($sesion->id, $seccion->id, $despachoId, $puntosSerializados))->toOthers();
 
         return response()->json([
             'puntos' => $puntosSerializados,
@@ -227,26 +232,5 @@ class PuntoController extends Controller
         if ($punto->sesion->estado !== 'abierta') {
             abort(403, 'Esta sesión ya está cerrada; no se puede modificar.');
         }
-    }
-
-    private function serializar(Punto $punto, Seccion $seccion): array
-    {
-        return [
-            'id' => $punto->id,
-            'seccion_id' => $seccion->id,
-            'tipo_punto' => $punto->tipo_punto,
-            'numero_orden' => $punto->numero_orden,
-            'etiqueta' => $seccion->codigo.'.'.$punto->numero_orden,
-            'contenido_html' => $punto->contenido_html,
-            'despacho_id' => $punto->despacho_id,
-            'version' => $punto->version,
-            'filas' => $punto->tipo_punto === 'tabla_sierju'
-                ? $punto->filas->map(fn ($fila) => [
-                    'id' => $fila->id,
-                    'orden' => $fila->orden,
-                    'datos' => $fila->datos,
-                ])->values()
-                : [],
-        ];
     }
 }

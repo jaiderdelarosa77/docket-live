@@ -3,34 +3,23 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
-use App\Models\Despacho;
+use App\Http\Resources\SeccionResource;
 use App\Models\Seccion;
-use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\View\View;
 
 class SeccionController extends Controller
 {
     private const TIPOS = ['texto_enriquecido', 'tabla_vigilancias'];
 
-    public function index(): View
+    public function index(): JsonResponse
     {
-        return view('admin.secciones.index', [
-            'secciones' => Seccion::with('despachos')->orderBy('orden')->get(),
+        return response()->json([
+            'secciones' => SeccionResource::collection(Seccion::with('despachos')->orderBy('orden')->get()),
         ]);
     }
 
-    public function create(): View
-    {
-        return view('admin.secciones.form', [
-            'seccion' => new Seccion(),
-            'tipos' => self::TIPOS,
-            'despachos' => Despacho::orderBy('codigo')->get(),
-            'despachosAsignados' => [],
-        ]);
-    }
-
-    public function store(Request $request): RedirectResponse
+    public function store(Request $request): JsonResponse
     {
         $datos = $this->validarDatos($request);
         $despachosAsignados = $this->validarDespachos($request);
@@ -38,20 +27,10 @@ class SeccionController extends Controller
         $seccion = Seccion::create($datos);
         $seccion->despachos()->sync($despachosAsignados);
 
-        return redirect()->route('admin.secciones.index')->with('exito', 'Sección creada.');
+        return response()->json(['seccion' => SeccionResource::make($seccion->load('despachos'))], 201);
     }
 
-    public function edit(Seccion $seccion): View
-    {
-        return view('admin.secciones.form', [
-            'seccion' => $seccion,
-            'tipos' => self::TIPOS,
-            'despachos' => Despacho::orderBy('codigo')->get(),
-            'despachosAsignados' => $seccion->despachos->pluck('id')->all(),
-        ]);
-    }
-
-    public function update(Request $request, Seccion $seccion): RedirectResponse
+    public function update(Request $request, Seccion $seccion): JsonResponse
     {
         $datos = $this->validarDatos($request, $seccion);
         $despachosAsignados = $this->validarDespachos($request);
@@ -59,19 +38,18 @@ class SeccionController extends Controller
         $seccion->update($datos);
         $seccion->despachos()->sync($despachosAsignados);
 
-        return redirect()->route('admin.secciones.index')->with('exito', 'Sección actualizada.');
+        return response()->json(['seccion' => SeccionResource::make($seccion->load('despachos'))]);
     }
 
-    public function destroy(Seccion $seccion): RedirectResponse
+    public function destroy(Seccion $seccion): JsonResponse
     {
         if ($seccion->puntos()->exists()) {
-            return redirect()->route('admin.secciones.index')
-                ->with('error', 'No se puede eliminar "'.$seccion->codigo.'": ya tiene puntos guardados. Desactívala en su lugar o pide ayuda técnica si de verdad hace falta borrarla.');
+            abort(422, 'No se puede eliminar "'.$seccion->codigo.'": ya tiene puntos guardados. Desactívala en su lugar o pide ayuda técnica si de verdad hace falta borrarla.');
         }
 
         $seccion->delete();
 
-        return redirect()->route('admin.secciones.index')->with('exito', 'Sección eliminada.');
+        return response()->json(['message' => 'Sección eliminada.']);
     }
 
     private function validarDatos(Request $request, ?Seccion $seccion = null): array

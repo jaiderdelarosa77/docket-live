@@ -70,9 +70,10 @@ class AsistenteController extends Controller
         return $fuentes->values()->map(fn (array $fuente, int $indice) => [
             'numero' => $indice + 1,
             'fecha' => $fuente['sesion']->fecha_sala->translatedFormat('d/m/Y'),
+            'sesion_id' => $fuente['sesion']->id,
+            'seccion_id' => $fuente['seccion']->id,
             'seccion_codigo' => $fuente['seccion']->codigo,
             'seccion_titulo' => $fuente['seccion']->titulo,
-            'url' => $fuente['url'],
         ])->all();
     }
 

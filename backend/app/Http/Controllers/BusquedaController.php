@@ -4,8 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Support\Buscador;
 use App\Support\Recuperador;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\View\View;
 
 class BusquedaController extends Controller
 {
@@ -23,15 +23,15 @@ class BusquedaController extends Controller
      * sala/mostrar, que muestran el contenido de todos los despachos sin
      * restricción) — seccion_despacho solo gobierna quién puede escribir.
      */
-    public function index(Request $request): View
+    public function index(Request $request): JsonResponse
     {
         $consulta = trim((string) $request->query('q', ''));
 
         if ($consulta === '' || mb_strlen($consulta) < self::LONGITUD_MINIMA) {
-            return view('busqueda.index', [
+            return response()->json([
                 'consulta' => $consulta,
-                'resultados' => collect(),
-                'demasiadoCorta' => $consulta !== '',
+                'resultados' => [],
+                'demasiado_corta' => $consulta !== '',
             ]);
         }
 
@@ -39,12 +39,13 @@ class BusquedaController extends Controller
             ->take(self::LIMITE_RESULTADOS)
             ->map(fn (array $resultado) => $resultado + [
                 'fragmento' => Buscador::fragmento($resultado['texto'], $consulta),
-            ]);
+            ])
+            ->values();
 
-        return view('busqueda.index', [
+        return response()->json([
             'consulta' => $consulta,
             'resultados' => $resultados,
-            'demasiadoCorta' => false,
+            'demasiado_corta' => false,
         ]);
     }
 }

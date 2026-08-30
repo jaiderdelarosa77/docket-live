@@ -3,57 +3,43 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Resources\DespachoResource;
 use App\Models\Despacho;
-use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\View\View;
 
 class DespachoController extends Controller
 {
-    public function index(): View
+    public function index(): JsonResponse
     {
-        return view('admin.despachos.index', [
-            'despachos' => Despacho::orderBy('codigo')->get(),
+        return response()->json([
+            'despachos' => DespachoResource::collection(Despacho::orderBy('codigo')->get()),
         ]);
     }
 
-    public function create(): View
-    {
-        return view('admin.despachos.form', [
-            'despacho' => new Despacho(),
-        ]);
-    }
-
-    public function store(Request $request): RedirectResponse
+    public function store(Request $request): JsonResponse
     {
         $datos = $this->validarDatos($request);
 
-        Despacho::create($datos);
+        $despacho = Despacho::create($datos);
 
-        return redirect()->route('admin.despachos.index')->with('exito', 'Despacho creado.');
+        return response()->json(['despacho' => DespachoResource::make($despacho)], 201);
     }
 
-    public function edit(Despacho $despacho): View
-    {
-        return view('admin.despachos.form', ['despacho' => $despacho]);
-    }
-
-    public function update(Request $request, Despacho $despacho): RedirectResponse
+    public function update(Request $request, Despacho $despacho): JsonResponse
     {
         $datos = $this->validarDatos($request, $despacho);
 
         $despacho->update($datos);
 
-        return redirect()->route('admin.despachos.index')->with('exito', 'Despacho actualizado.');
+        return response()->json(['despacho' => DespachoResource::make($despacho)]);
     }
 
-    public function alternarActivo(Despacho $despacho): RedirectResponse
+    public function alternarActivo(Despacho $despacho): JsonResponse
     {
         $despacho->update(['activo' => ! $despacho->activo]);
 
-        $mensaje = $despacho->activo ? 'Despacho activado.' : 'Despacho desactivado.';
-
-        return redirect()->route('admin.despachos.index')->with('exito', $mensaje);
+        return response()->json(['despacho' => DespachoResource::make($despacho)]);
     }
 
     private function validarDatos(Request $request, ?Despacho $despacho = null): array

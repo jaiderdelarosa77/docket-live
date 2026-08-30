@@ -4,18 +4,18 @@ namespace App\Http\Controllers\Admin;
 
 use App\Console\Commands\CerrarSesionSemanal;
 use App\Http\Controllers\Controller;
+use App\Http\Resources\SesionResource;
 use App\Models\Sesion;
-use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
-use Illuminate\View\View;
 
 class SesionAdminController extends Controller
 {
-    public function index(): View
+    public function index(): JsonResponse
     {
-        return view('admin.sesiones.index', [
-            'sesiones' => Sesion::orderByDesc('fecha_sala')->get(),
+        return response()->json([
+            'sesiones' => SesionResource::collection(Sesion::orderByDesc('fecha_sala')->get()),
         ]);
     }
 
@@ -24,15 +24,15 @@ class SesionAdminController extends Controller
      * sesión abierta actual y abre la siguiente. Se reutiliza el comando para
      * no duplicar la lógica (numeración de fecha, transacción, etc.).
      */
-    public function cerrar(Sesion $sesion): RedirectResponse
+    public function cerrar(Sesion $sesion): JsonResponse
     {
         if ($sesion->estado !== 'abierta') {
-            return redirect()->route('admin.sesiones.index')->with('error', 'Esa sesión ya está cerrada.');
+            abort(422, 'Esa sesión ya está cerrada.');
         }
 
         Artisan::call(CerrarSesionSemanal::class);
 
-        return redirect()->route('admin.sesiones.index')->with('exito', 'Sesión cerrada y la siguiente quedó abierta.');
+        return response()->json(['message' => 'Sesión cerrada y la siguiente quedó abierta.']);
     }
 
     /**
@@ -41,10 +41,10 @@ class SesionAdminController extends Controller
      * abierta a la vez en todas partes (SesionController, validaciones de
      * escritura, etc.).
      */
-    public function reabrir(Sesion $sesion): RedirectResponse
+    public function reabrir(Sesion $sesion): JsonResponse
     {
         if ($sesion->estado !== 'cerrada') {
-            return redirect()->route('admin.sesiones.index')->with('error', 'Esa sesión ya está abierta.');
+            abort(422, 'Esa sesión ya está abierta.');
         }
 
         DB::transaction(function () use ($sesion) {
@@ -55,6 +55,6 @@ class SesionAdminController extends Controller
             $sesion->update(['estado' => 'abierta']);
         });
 
-        return redirect()->route('admin.sesiones.index')->with('exito', 'Sesión reabierta.');
+        return response()->json(['sesion' => SesionResource::make($sesion)]);
     }
 }

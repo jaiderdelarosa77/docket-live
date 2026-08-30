@@ -3,34 +3,25 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
-use App\Models\Despacho;
+use App\Http\Resources\UsuarioResource;
 use App\Models\Usuario;
-use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\View\View;
 
 class UsuarioController extends Controller
 {
-    public function index(): View
+    public function index(): JsonResponse
     {
-        return view('admin.usuarios.index', [
-            'usuarios' => Usuario::with('despacho')->orderBy('nombre')->get(),
+        return response()->json([
+            'usuarios' => UsuarioResource::collection(Usuario::with('despacho')->orderBy('nombre')->get()),
         ]);
     }
 
-    public function create(): View
-    {
-        return view('admin.usuarios.form', [
-            'usuario' => new Usuario(),
-            'despachos' => Despacho::orderBy('codigo')->get(),
-        ]);
-    }
-
-    public function store(Request $request): RedirectResponse
+    public function store(Request $request): JsonResponse
     {
         $datos = $this->validarDatos($request);
 
-        Usuario::create([
+        $usuario = Usuario::create([
             'nombre' => $datos['nombre'],
             'correo' => $datos['correo'],
             'password_hash' => $datos['password'],
@@ -39,18 +30,10 @@ class UsuarioController extends Controller
             'asistente_habilitado' => $request->boolean('asistente_habilitado'),
         ]);
 
-        return redirect()->route('admin.usuarios.index')->with('exito', 'Usuario creado.');
+        return response()->json(['usuario' => UsuarioResource::make($usuario)], 201);
     }
 
-    public function edit(Usuario $usuario): View
-    {
-        return view('admin.usuarios.form', [
-            'usuario' => $usuario,
-            'despachos' => Despacho::orderBy('codigo')->get(),
-        ]);
-    }
-
-    public function update(Request $request, Usuario $usuario): RedirectResponse
+    public function update(Request $request, Usuario $usuario): JsonResponse
     {
         $datos = $this->validarDatos($request, $usuario);
 
@@ -58,10 +41,8 @@ class UsuarioController extends Controller
         $usuario->correo = $datos['correo'];
         $usuario->rol = $datos['rol'];
         $usuario->despacho_id = $datos['despacho_id'] ?? null;
-        // asistente_habilitado ya no se toca aquí: el formulario de edición dejó
-        // de mandarlo (ver admin/usuarios/form.blade.php) porque duplicaba el
-        // botón "Dar IA / Quitar IA" de la tabla — ahora ese botón (alternarAsistente())
-        // es la única vía para un usuario existente.
+        // asistente_habilitado ya no se toca aquí: duplicaba el botón "Dar IA /
+        // Quitar IA" — alternarAsistente() es la única vía para un usuario existente.
 
         if (! empty($datos['password'])) {
             $usuario->password_hash = $datos['password'];
@@ -69,38 +50,32 @@ class UsuarioController extends Controller
 
         $usuario->save();
 
-        return redirect()->route('admin.usuarios.index')->with('exito', 'Usuario actualizado.');
+        return response()->json(['usuario' => UsuarioResource::make($usuario)]);
     }
 
-    public function alternarActivo(Request $request, Usuario $usuario): RedirectResponse
+    public function alternarActivo(Request $request, Usuario $usuario): JsonResponse
     {
         if ($usuario->id === $request->user()->id) {
-            return redirect()->route('admin.usuarios.index')->with('error', 'No puedes desactivar tu propio usuario.');
+            abort(422, 'No puedes desactivar tu propio usuario.');
         }
 
         $usuario->update(['activo' => ! $usuario->activo]);
 
-        $mensaje = $usuario->activo ? 'Usuario activado.' : 'Usuario desactivado.';
-
-        return redirect()->route('admin.usuarios.index')->with('exito', $mensaje);
+        return response()->json(['usuario' => UsuarioResource::make($usuario)]);
     }
 
-    public function alternarAsistente(Usuario $usuario): RedirectResponse
+    public function alternarAsistente(Usuario $usuario): JsonResponse
     {
         $usuario->update(['asistente_habilitado' => ! $usuario->asistente_habilitado]);
 
-        $mensaje = $usuario->asistente_habilitado
-            ? 'Asistente de IA habilitado para este usuario.'
-            : 'Asistente de IA deshabilitado para este usuario.';
-
-        return redirect()->route('admin.usuarios.index')->with('exito', $mensaje);
+        return response()->json(['usuario' => UsuarioResource::make($usuario)]);
     }
 
     private function validarDatos(Request $request, ?Usuario $usuario = null): array
     {
         $reglaPassword = $usuario ? ['nullable', 'string', 'min:6'] : ['required', 'string', 'min:6'];
 
-        $datos = $request->validate([
+        return $request->validate([
             'nombre' => ['required', 'string', 'max:255'],
             'correo' => ['required', 'email', 'max:255', 'unique:usuarios,correo,'.optional($usuario)->id],
             'password' => $reglaPassword,
@@ -109,7 +84,5 @@ class UsuarioController extends Controller
         ], [
             'despacho_id.required_if' => 'Un usuario de rol "despacho" debe tener un despacho asignado.',
         ]);
-
-        return $datos;
     }
 }

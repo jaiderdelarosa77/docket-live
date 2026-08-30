@@ -3,14 +3,15 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Resources\SesionResource;
 use App\Models\Punto;
 use App\Models\Sesion;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\View\View;
 
 class AuditoriaController extends Controller
 {
-    public function index(Request $request): View
+    public function index(Request $request): JsonResponse
     {
         $sesiones = Sesion::orderByDesc('fecha_sala')->get();
 
@@ -22,11 +23,22 @@ class AuditoriaController extends Controller
             ->orderBy('seccion_id')
             ->orderBy('despacho_id')
             ->orderBy('numero_orden')
-            ->get();
+            ->get()
+            ->map(fn (Punto $punto) => [
+                'punto_id' => $punto->id,
+                'seccion_codigo' => $punto->seccion->codigo,
+                'despacho_nombre' => $punto->despacho->nombre ?? 'Compartido',
+                'numero_orden' => $punto->numero_orden,
+                'creado_por_nombre' => $punto->creadoPor->nombre ?? null,
+                'creado_en' => $punto->created_at,
+                'actualizado_por_nombre' => $punto->actualizadoPor->nombre ?? null,
+                'actualizado_en' => $punto->updated_at,
+            ])
+            ->values();
 
-        return view('admin.auditoria.index', [
-            'sesiones' => $sesiones,
-            'sesionId' => $sesionId,
+        return response()->json([
+            'sesiones' => SesionResource::collection($sesiones),
+            'sesion_id' => $sesionId,
             'puntos' => $puntos,
         ]);
     }

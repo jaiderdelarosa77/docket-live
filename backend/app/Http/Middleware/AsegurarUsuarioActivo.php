@@ -23,8 +23,7 @@ class AsegurarUsuarioActivo
             $request->session()->invalidate();
             $request->session()->regenerateToken();
 
-            return redirect()->route('login')
-                ->withErrors(['correo' => 'Tu usuario fue desactivado.']);
+            return response()->json(['message' => 'Tu usuario fue desactivado.'], 401);
         }
 
         return $next($request);

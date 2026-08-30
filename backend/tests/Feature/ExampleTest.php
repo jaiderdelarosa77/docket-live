@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\Sesion;
 use App\Models\Usuario;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -11,13 +12,14 @@ class ExampleTest extends TestCase
     use RefreshDatabase;
 
     /**
-     * "/" requiere sesión: un visitante sin autenticar va a /login, no 200.
+     * Un endpoint protegido requiere sesión: un invitado sin autenticar recibe
+     * 401 JSON, no un redirect (ya no hay páginas Blade que redirigir).
      */
-    public function test_un_invitado_es_redirigido_a_login(): void
+    public function test_un_invitado_recibe_401_en_un_endpoint_protegido(): void
     {
-        $response = $this->get('/');
+        $response = $this->getJson('/api/sesion-activa');
 
-        $response->assertRedirect(route('login'));
+        $response->assertStatus(401);
     }
 
     /**
@@ -26,13 +28,13 @@ class ExampleTest extends TestCase
      * diferencia de un Usuario::create() sin ese campo) lo deja hidratado en
      * true, así que AsegurarUsuarioActivo no lo desloguea.
      */
-    public function test_un_usuario_activo_autenticado_entra_a_la_home(): void
+    public function test_un_usuario_activo_autenticado_entra_a_sesion_activa(): void
     {
-        \App\Models\Sesion::where('estado', 'abierta')->update(['estado' => 'cerrada']);
+        Sesion::where('estado', 'abierta')->update(['estado' => 'cerrada']);
 
         $usuario = Usuario::factory()->create();
 
-        $response = $this->actingAs($usuario)->get('/');
+        $response = $this->actingAs($usuario)->getJson('/api/sesion-activa');
 
         $response->assertOk();
     }
