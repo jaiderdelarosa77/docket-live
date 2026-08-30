@@ -924,10 +924,10 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "frontend/src/main.tsx": {
-    "mtime": 1788093823.0613067,
-    "seen": 1788094506.4872618,
-    "ast_hash": "d698eed92f54f1c7eb8813db277ba851",
-    "semantic_hash": "d698eed92f54f1c7eb8813db277ba851"
+    "mtime": 1788095344.2328997,
+    "seen": 1788095734.9799976,
+    "ast_hash": "4357340424267a267273dca7c4f7c06c",
+    "semantic_hash": ""
   },
   "frontend/tsconfig.app.json": {
     "mtime": 1788060975.7260332,
@@ -1014,10 +1014,10 @@
     "semantic_hash": "abb8ebffe2059099f6175394354eb749"
   },
   "backend/app/Http/Resources/SeccionResource.php": {
-    "mtime": 1788062201.9586918,
-    "seen": 1788062816.1931632,
-    "ast_hash": "610b64b94485d7a9ec114c67ea3fd6a9",
-    "semantic_hash": "610b64b94485d7a9ec114c67ea3fd6a9"
+    "mtime": 1788095165.0259228,
+    "seen": 1788095734.9795656,
+    "ast_hash": "83b1b4fa9c656809897f11b45d3876bb",
+    "semantic_hash": ""
   },
   "backend/app/Http/Resources/SesionResource.php": {
     "mtime": 1788062204.9077244,
@@ -1062,10 +1062,10 @@
     "semantic_hash": "371ace90fd5e386da89a2f51e4066fc2"
   },
   "frontend/src/lib/api.ts": {
-    "mtime": 1788063908.0297482,
-    "seen": 1788064631.347774,
-    "ast_hash": "192579355807b62c96da52b96c056a0c",
-    "semantic_hash": "192579355807b62c96da52b96c056a0c"
+    "mtime": 1788095212.423515,
+    "seen": 1788095734.979981,
+    "ast_hash": "45ffbecbe4b0e8584ad04d38ae18bebc",
+    "semantic_hash": ""
   },
   "frontend/src/lib/collaborative-editor.ts": {
     "mtime": 1788063850.0067012,
@@ -1230,10 +1230,10 @@
     "semantic_hash": "94a9a43607285035f1aabedf077087c7"
   },
   "frontend/src/lib/api-types.ts": {
-    "mtime": 1788094081.9646046,
-    "seen": 1788094506.4872422,
-    "ast_hash": "851256f903ae3e215b33b15197e944a0",
-    "semantic_hash": "851256f903ae3e215b33b15197e944a0"
+    "mtime": 1788095177.2623348,
+    "seen": 1788095734.9799771,
+    "ast_hash": "ab291447e16ab19b85a250efc0a85021",
+    "semantic_hash": ""
   },
   "frontend/src/lib/despacho-colors.ts": {
     "mtime": 1788092565.7371528,
@@ -1318,5 +1318,47 @@
     "seen": 1788094506.4872696,
     "ast_hash": "b968d643c23bec45bb3f45fd8df17c34",
     "semantic_hash": "b968d643c23bec45bb3f45fd8df17c34"
+  },
+  "frontend/src/components/admin/AdminLayout.tsx": {
+    "mtime": 1788095193.0008638,
+    "seen": 1788095734.9798903,
+    "ast_hash": "3f4e7052b3e05e543dc6bb43b39cb5e9",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminAuditoriaPage.tsx": {
+    "mtime": 1788095329.2254033,
+    "seen": 1788095734.980008,
+    "ast_hash": "613f3be6ed6722940529a88d4726e38b",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminBloqueosPage.tsx": {
+    "mtime": 1788095315.0409336,
+    "seen": 1788095734.9800112,
+    "ast_hash": "26ec5e4ac42dfe4acbfb352023b7f413",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminDespachosPage.tsx": {
+    "mtime": 1788095229.0430715,
+    "seen": 1788095734.9800138,
+    "ast_hash": "1493488ec5e0292b032c23a18d3f6f8b",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminSeccionesPage.tsx": {
+    "mtime": 1788095258.2940478,
+    "seen": 1788095734.9800165,
+    "ast_hash": "675e8439e617b1adc6a1b97e379770f4",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminSesionesPage.tsx": {
+    "mtime": 1788095302.9745336,
+    "seen": 1788095734.980019,
+    "ast_hash": "8e1ea825fe0f69e79526fca9a6beb401",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/admin/AdminUsuariosPage.tsx": {
+    "mtime": 1788095288.0070367,
+    "seen": 1788095734.9800215,
+    "ast_hash": "3aa4a5269c2cb473e53011c48bbebb63",
+    "semantic_hash": ""
   }
 }

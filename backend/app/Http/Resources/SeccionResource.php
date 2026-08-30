@@ -16,6 +16,7 @@ class SeccionResource extends JsonResource
             'tipo_contenido' => $this->tipo_contenido,
             'orden' => $this->orden,
             'despachos' => DespachoResource::collection($this->whenLoaded('despachos')),
+            'tiene_puntos' => $this->when($this->exists, fn () => $this->puntos()->exists()),
         ];
     }
 }

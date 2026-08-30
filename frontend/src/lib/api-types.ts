@@ -32,6 +32,7 @@ export interface Seccion {
   tipo_contenido: 'texto_enriquecido' | 'tabla_vigilancias'
   orden: number
   despachos?: Despacho[]
+  tiene_puntos?: boolean
 }
 
 export interface PuntoFila {
@@ -99,4 +100,26 @@ export interface VistaSesion {
   columnas_tabla: ColumnasTabla
   solo_lectura?: boolean
   navegacion: Navegacion
+}
+
+/** Fila aplanada de GET /api/admin/bloqueos — no es un API Resource, la arma el controller a mano. */
+export interface BloqueoAdmin {
+  punto_id: number
+  sesion_fecha: string
+  seccion_codigo: string
+  despacho_nombre: string
+  bloqueado_por_nombre: string | null
+  bloqueado_hasta: string
+}
+
+/** Fila aplanada de GET /api/admin/auditoria — tampoco es un API Resource. */
+export interface AuditoriaPunto {
+  punto_id: number
+  seccion_codigo: string
+  despacho_nombre: string
+  numero_orden: number
+  creado_por_nombre: string | null
+  creado_en: string
+  actualizado_por_nombre: string | null
+  actualizado_en: string
 }
