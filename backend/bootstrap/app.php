@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Middleware\AsegurarEsAdmin;
+use App\Http\Middleware\AsegurarSecretoInterno;
 use App\Http\Middleware\AsegurarUsuarioActivo;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -17,7 +18,10 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->alias(['admin' => AsegurarEsAdmin::class]);
+        $middleware->alias([
+            'admin' => AsegurarEsAdmin::class,
+            'interno' => AsegurarSecretoInterno::class,
+        ]);
         $middleware->web(append: [AsegurarUsuarioActivo::class]);
         $middleware->api(prepend: [EnsureFrontendRequestsAreStateful::class]);
         $middleware->api(append: [AsegurarUsuarioActivo::class]);

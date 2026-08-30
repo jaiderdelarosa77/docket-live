@@ -1,0 +1,13 @@
+services:
+  hocuspocus:
+    build: ./hocuspocus
+    ports:
+      - "1234:1234"
+    environment:
+      HOCUSPOCUS_JWT_SECRET: ${HOCUSPOCUS_JWT_SECRET}
+      HOCUSPOCUS_INTERNAL_SECRET: ${HOCUSPOCUS_INTERNAL_SECRET}
+      LARAVEL_INTERNAL_URL: ${LARAVEL_INTERNAL_URL:-http://host.docker.internal:8000}
+      PORT: 1234
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

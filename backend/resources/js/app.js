@@ -1,5 +1,9 @@
 import 'flowbite';
-import { inicializarPuntos, manejarBloqueoRemoto, manejarLiberacionRemota } from './puntos';
+// puntos.js y bloqueo.js se retiraron en la Fase 2 de MIGRACION.md: el
+// contenido de texto ahora se edita vía Hocuspocus/Yjs (ver
+// frontend/src/components/CollaborativeEditor.tsx), sin lock pesimista. Este
+// archivo (resources/js/app.js) ya es código muerto de todas formas — ninguna
+// ruta lo sirve desde que routes/web.php quedó vacío en la Fase 1.
 import { inicializarFilas, manejarBloqueoRemotoFila, manejarLiberacionRemotaFila } from './filas';
 import { conectarTiempoReal } from './tiempo-real';
 import { inicializarAsistenteFlotante } from './asistente';
@@ -9,9 +13,6 @@ import { inicializarPresentacion } from './sala-presentacion';
 import { haySinGuardarPendiente } from './http';
 
 document.addEventListener('DOMContentLoaded', () => {
-    if (document.querySelector('[data-bloque-seccion]')) {
-        inicializarPuntos();
-    }
     if (document.querySelector('[data-lista-filas]')) {
         inicializarFilas();
     }
@@ -94,13 +95,7 @@ function iniciarTiempoRealSiAplica() {
 
     conectarTiempoReal(sesionId, {
         contenidoCambio: recargarSiEstaLibre,
-        puntoBloqueado: (evento) => {
-            manejarBloqueoRemoto(evento);
-            manejarBloqueoRemotoFila(evento);
-        },
-        puntoLiberado: (evento) => {
-            manejarLiberacionRemota(evento);
-            manejarLiberacionRemotaFila(evento);
-        },
+        puntoBloqueado: manejarBloqueoRemotoFila,
+        puntoLiberado: manejarLiberacionRemotaFila,
     });
 }

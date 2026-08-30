@@ -11,6 +11,7 @@ use App\Models\Punto;
 use App\Models\Seccion;
 use App\Models\Usuario;
 use App\Support\SanitizadorHtml;
+use Firebase\JWT\JWT;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -218,6 +219,36 @@ class PuntoController extends Controller
         return response()->json([
             'url' => '/storage/'.$ruta,
         ]);
+    }
+
+    /**
+     * Token corto (JWT, secreto compartido) que valida onAuthenticate en el
+     * servicio Node de Hocuspocus antes de dejar entrar a este usuario al
+     * documento colaborativo del punto — reemplaza el lock pesimista de
+     * bloqueo.js para contenido de texto (Fase 2 de MIGRACION.md). La misma
+     * regla de dueño que exigía el guardado manual (autorizarPropiedad) sigue
+     * aplicando: solo el despacho dueño del punto puede editar su texto.
+     */
+    public function tokenColaboracion(Request $request, Punto $punto): JsonResponse
+    {
+        $usuario = $request->user();
+        $this->autorizarPropiedad($punto, $usuario);
+        $this->autorizarSesionAbierta($punto);
+
+        if ($punto->tipo_punto !== 'texto') {
+            abort(422, 'Este punto no admite edición colaborativa de texto.');
+        }
+
+        $ttl = (int) config('services.hocuspocus.jwt_ttl');
+
+        $token = JWT::encode([
+            'usuario_id' => $usuario->id,
+            'punto_id' => $punto->id,
+            'iat' => now()->timestamp,
+            'exp' => now()->addSeconds($ttl)->timestamp,
+        ], config('services.hocuspocus.jwt_secret'), 'HS256');
+
+        return response()->json(['token' => $token]);
     }
 
     private function autorizarPropiedad(Punto $punto, Usuario $usuario): void

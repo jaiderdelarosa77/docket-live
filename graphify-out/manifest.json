@@ -222,10 +222,10 @@
     "semantic_hash": "82dd1c01d95080cb5ac1eae35acf545a"
   },
   "backend/app/Http/Controllers/PuntoController.php": {
-    "mtime": 1788062363.2504802,
-    "seen": 1788062816.193137,
-    "ast_hash": "d2efe828ef8335e0af42d7b508667a69",
-    "semantic_hash": "d2efe828ef8335e0af42d7b508667a69"
+    "mtime": 1788063308.556836,
+    "seen": 1788064631.3475134,
+    "ast_hash": "ae0373d108f43655f6c50a3512a38bad",
+    "semantic_hash": "ae0373d108f43655f6c50a3512a38bad"
   },
   "backend/app/Http/Controllers/PuntoFilaController.php": {
     "mtime": 1788062599.6343026,
@@ -324,10 +324,10 @@
     "semantic_hash": "e66bb13691f6184c762c196427d8e685"
   },
   "backend/bootstrap/app.php": {
-    "mtime": 1788062174.9343944,
-    "seen": 1788062816.1931918,
-    "ast_hash": "177c1b0e2450c4e357c84f955f697798",
-    "semantic_hash": "177c1b0e2450c4e357c84f955f697798"
+    "mtime": 1788063266.4690979,
+    "seen": 1788064631.3475666,
+    "ast_hash": "146aa1a8aa11e4c5b6e6dd5ca9e70a84",
+    "semantic_hash": "146aa1a8aa11e4c5b6e6dd5ca9e70a84"
   },
   "backend/bootstrap/providers.php": {
     "mtime": 1787698465.7197714,
@@ -336,10 +336,10 @@
     "semantic_hash": "888c810b5a4720916f07aa05dd2c2dd3"
   },
   "backend/composer.json": {
-    "mtime": 1788060664.223135,
-    "seen": 1788061709.2923837,
-    "ast_hash": "029d5e229a7c340e9b22b1bd4b9c3a69",
-    "semantic_hash": "029d5e229a7c340e9b22b1bd4b9c3a69"
+    "mtime": 1788063235.0891185,
+    "seen": 1788064631.3475795,
+    "ast_hash": "5218a685e1198f930a706308d6f76cf5",
+    "semantic_hash": "5218a685e1198f930a706308d6f76cf5"
   },
   "backend/config/app.php": {
     "mtime": 1787698465.7197714,
@@ -420,10 +420,10 @@
     "semantic_hash": "d08727d14f05ef4500872db9ddded13f"
   },
   "backend/config/services.php": {
-    "mtime": 1787698465.7211661,
-    "seen": 1788061709.292405,
-    "ast_hash": "5bf2bb4ae8bcd3f05dfb16d9a96d151a",
-    "semantic_hash": "5bf2bb4ae8bcd3f05dfb16d9a96d151a"
+    "mtime": 1788063250.1788013,
+    "seen": 1788064631.3476083,
+    "ast_hash": "f8c53daf84ed843444de16096803885a",
+    "semantic_hash": "f8c53daf84ed843444de16096803885a"
   },
   "backend/config/session.php": {
     "mtime": 1787698465.7211661,
@@ -606,22 +606,16 @@
     "semantic_hash": "d8eda274115af5fd2aaa8230af329ef7"
   },
   "backend/resources/js/app.js": {
-    "mtime": 1787698465.7277968,
-    "seen": 1788061709.2924533,
-    "ast_hash": "e50aa69e1bd02195692f9c49055acfaa",
-    "semantic_hash": "e50aa69e1bd02195692f9c49055acfaa"
+    "mtime": 1788064105.8731759,
+    "seen": 1788064631.347671,
+    "ast_hash": "22b660dc17f6c35ff128fb41629a64e7",
+    "semantic_hash": "22b660dc17f6c35ff128fb41629a64e7"
   },
   "backend/resources/js/asistente.js": {
     "mtime": 1787698465.7278764,
     "seen": 1788061709.292455,
     "ast_hash": "398ebcfe356b894caac27542ed525c9f",
     "semantic_hash": "398ebcfe356b894caac27542ed525c9f"
-  },
-  "backend/resources/js/bloqueo.js": {
-    "mtime": 1787698465.7278764,
-    "seen": 1788061709.2924564,
-    "ast_hash": "ad3536763d47c87b8f3e2e6efbe908c9",
-    "semantic_hash": "ad3536763d47c87b8f3e2e6efbe908c9"
   },
   "backend/resources/js/confirmar.js": {
     "mtime": 1787698465.7278764,
@@ -652,12 +646,6 @@
     "seen": 1788061709.292464,
     "ast_hash": "2a6f5432a8b6b91cc9b28e7d8622b5fa",
     "semantic_hash": "2a6f5432a8b6b91cc9b28e7d8622b5fa"
-  },
-  "backend/resources/js/puntos.js": {
-    "mtime": 1787698465.7278764,
-    "seen": 1788061709.292466,
-    "ast_hash": "1da079f9b208f3459381b2d1f9dbf6d4",
-    "semantic_hash": "1da079f9b208f3459381b2d1f9dbf6d4"
   },
   "backend/resources/js/sala-presentacion.js": {
     "mtime": 1787698465.7278764,
@@ -846,10 +834,10 @@
     "semantic_hash": "ba08e3bce94ece86e9cea4e73dbfb338"
   },
   "backend/routes/api.php": {
-    "mtime": 1788062497.7020147,
-    "seen": 1788062816.1933784,
-    "ast_hash": "d9cbac34b378f607f527292a68864d55",
-    "semantic_hash": "d9cbac34b378f607f527292a68864d55"
+    "mtime": 1788063343.0564167,
+    "seen": 1788064631.347744,
+    "ast_hash": "f39539d93c499351f0e07cb382020b33",
+    "semantic_hash": "f39539d93c499351f0e07cb382020b33"
   },
   "backend/routes/channels.php": {
     "mtime": 1787698465.7290874,
@@ -912,10 +900,10 @@
     "semantic_hash": "6abd3d37a46a297660d8a7fb4622b0a3"
   },
   "frontend/package.json": {
-    "mtime": 1788060907.2426302,
-    "seen": 1788061709.2925296,
-    "ast_hash": "65bdd12c2052655522ceac65568b67e7",
-    "semantic_hash": "65bdd12c2052655522ceac65568b67e7"
+    "mtime": 1788063815.6930692,
+    "seen": 1788064631.3477657,
+    "ast_hash": "c0f2d6294507a08e25436433cc3dd98b",
+    "semantic_hash": "c0f2d6294507a08e25436433cc3dd98b"
   },
   "frontend/src/App.tsx": {
     "mtime": 1788060966.2479744,
@@ -936,10 +924,10 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "frontend/src/main.tsx": {
-    "mtime": 1788060748.3801446,
-    "seen": 1788061709.2925358,
-    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
-    "semantic_hash": "787e5a07efeb2bf6209d5937195f2f68"
+    "mtime": 1788063934.3702157,
+    "seen": 1788064631.3477788,
+    "ast_hash": "2721ad9e6d13a420ce0d7e982d2b6cd1",
+    "semantic_hash": "2721ad9e6d13a420ce0d7e982d2b6cd1"
   },
   "frontend/tsconfig.app.json": {
     "mtime": 1788060975.7260332,
@@ -1042,5 +1030,77 @@
     "seen": 1788062816.1931667,
     "ast_hash": "d2e6fd3a53ef4b366ba6830de05bc169",
     "semantic_hash": "d2e6fd3a53ef4b366ba6830de05bc169"
+  },
+  "backend/app/Http/Controllers/Api/Internal/PuntoColaboracionController.php": {
+    "mtime": 1788063320.973047,
+    "seen": 1788064631.3474915,
+    "ast_hash": "7befb0573425708d30a367e3bce7412c",
+    "semantic_hash": "7befb0573425708d30a367e3bce7412c"
+  },
+  "backend/app/Http/Middleware/AsegurarSecretoInterno.php": {
+    "mtime": 1788063255.6899023,
+    "seen": 1788064631.3475242,
+    "ast_hash": "babb77d205b2345073e9b81a73cd44e4",
+    "semantic_hash": "babb77d205b2345073e9b81a73cd44e4"
+  },
+  "backend/tests/Feature/PuntoColaboracionTest.php": {
+    "mtime": 1788064363.355461,
+    "seen": 1788064631.3477561,
+    "ast_hash": "050b22e3b19c72259b0e759305d42327",
+    "semantic_hash": "050b22e3b19c72259b0e759305d42327"
+  },
+  "frontend/src/components/CollaborativeEditor.tsx": {
+    "mtime": 1788063862.1719227,
+    "seen": 1788064631.3477688,
+    "ast_hash": "7f8f5063c9bd5753610e29265028a957",
+    "semantic_hash": "7f8f5063c9bd5753610e29265028a957"
+  },
+  "frontend/src/dev/EditorPlayground.tsx": {
+    "mtime": 1788063929.4961295,
+    "seen": 1788064631.3477721,
+    "ast_hash": "d5bd9ec92d9cb938c7e7d477e1b41a1a",
+    "semantic_hash": "d5bd9ec92d9cb938c7e7d477e1b41a1a"
+  },
+  "frontend/src/lib/api.ts": {
+    "mtime": 1788063908.0297482,
+    "seen": 1788064631.347774,
+    "ast_hash": "192579355807b62c96da52b96c056a0c",
+    "semantic_hash": "192579355807b62c96da52b96c056a0c"
+  },
+  "frontend/src/lib/collaborative-editor.ts": {
+    "mtime": 1788063850.0067012,
+    "seen": 1788064631.3477755,
+    "ast_hash": "bdb1346e8442b1d805cea00148c79a69",
+    "semantic_hash": "bdb1346e8442b1d805cea00148c79a69"
+  },
+  "hocuspocus/package.json": {
+    "mtime": 1788063609.8079786,
+    "seen": 1788064631.3477876,
+    "ast_hash": "b300d8bb2d151ce1027bc68822de94e4",
+    "semantic_hash": "b300d8bb2d151ce1027bc68822de94e4"
+  },
+  "hocuspocus/src/extensions.ts": {
+    "mtime": 1788063853.611767,
+    "seen": 1788064631.3477888,
+    "ast_hash": "d6c147712f7f96de3ea056873f50ff04",
+    "semantic_hash": "d6c147712f7f96de3ea056873f50ff04"
+  },
+  "hocuspocus/src/server.ts": {
+    "mtime": 1788063616.668126,
+    "seen": 1788064631.34779,
+    "ast_hash": "c41d784d7fec5bf3ce3e88ff9c041776",
+    "semantic_hash": "c41d784d7fec5bf3ce3e88ff9c041776"
+  },
+  "hocuspocus/tsconfig.json": {
+    "mtime": 1788063394.2042491,
+    "seen": 1788064631.3477917,
+    "ast_hash": "6bcc66978f84df62981e1f7d5dd7ff00",
+    "semantic_hash": "6bcc66978f84df62981e1f7d5dd7ff00"
+  },
+  "docker-compose.yml": {
+    "mtime": 1788063632.4543092,
+    "seen": 1788064631.3478212,
+    "ast_hash": "0de8d586c6c72ab66e56074819777fa6",
+    "semantic_hash": "0de8d586c6c72ab66e56074819777fa6"
   }
 }

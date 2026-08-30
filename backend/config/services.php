@@ -57,4 +57,16 @@ return [
         'timeout' => env('OLLAMA_TIMEOUT', 180),
     ],
 
+    'hocuspocus' => [
+        // Firma el token corto que valida onAuthenticate en el servicio Node de
+        // Hocuspocus (ver hocuspocus/src/server.ts) — no es Sanctum, es un JWT
+        // de secreto compartido entre los dos servicios.
+        'jwt_secret' => env('HOCUSPOCUS_JWT_SECRET'),
+        'jwt_ttl' => env('HOCUSPOCUS_JWT_TTL', 60),
+        // Header X-Hocuspocus-Secret que valida AsegurarSecretoInterno en las
+        // rutas api/internal/* que Hocuspocus llama para leer/guardar el
+        // contenido de un punto — servicio a servicio, no pasa por Sanctum.
+        'internal_secret' => env('HOCUSPOCUS_INTERNAL_SECRET'),
+    ],
+
 ];

@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\DespachoController as AdminDespachoController;
 use App\Http\Controllers\Admin\SeccionController as AdminSeccionController;
 use App\Http\Controllers\Admin\SesionAdminController;
 use App\Http\Controllers\Admin\UsuarioController as AdminUsuarioController;
+use App\Http\Controllers\Api\Internal\PuntoColaboracionController;
 use App\Http\Controllers\AsistenteController;
 use App\Http\Controllers\AutenticacionController;
 use App\Http\Controllers\BloqueoController;
@@ -40,6 +41,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/puntos/imagenes', [PuntoController::class, 'subirImagen'])->name('puntos.imagenes');
     Route::put('/puntos/{punto}', [PuntoController::class, 'update'])->name('puntos.update');
     Route::delete('/puntos/{punto}', [PuntoController::class, 'destroy'])->name('puntos.destroy');
+    Route::post('/puntos/{punto}/token-colaboracion', [PuntoController::class, 'tokenColaboracion'])->name('puntos.token-colaboracion');
 
     Route::post('/secciones/{seccion}/filas', [PuntoFilaController::class, 'store'])->name('filas.store');
     Route::patch('/secciones/{seccion}/filas/reordenar', [PuntoFilaController::class, 'reordenar'])->name('filas.reordenar');
@@ -74,4 +76,11 @@ Route::middleware('auth:sanctum')->group(function () {
 
         Route::get('/auditoria', [AuditoriaController::class, 'index'])->name('auditoria.index');
     });
+});
+
+// Llamado solo por el servicio Node de Hocuspocus (onLoadDocument/
+// onStoreDocument) — protegido por secreto compartido, no por Sanctum.
+Route::middleware('interno')->prefix('internal')->name('internal.')->group(function () {
+    Route::get('/puntos/{punto}', [PuntoColaboracionController::class, 'mostrarContenido'])->name('puntos.mostrar');
+    Route::put('/puntos/{punto}/contenido', [PuntoColaboracionController::class, 'guardarContenido'])->name('puntos.guardar');
 });
