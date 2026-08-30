@@ -924,10 +924,10 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "frontend/src/main.tsx": {
-    "mtime": 1788091625.7787719,
-    "seen": 1788091937.9592624,
-    "ast_hash": "9974c2de832cd1dfc9d8845b31b10e4e",
-    "semantic_hash": "9974c2de832cd1dfc9d8845b31b10e4e"
+    "mtime": 1788092682.3421109,
+    "seen": 1788093334.9400444,
+    "ast_hash": "a5d8c3871674b25516a2c264472615e4",
+    "semantic_hash": "a5d8c3871674b25516a2c264472615e4"
   },
   "frontend/tsconfig.app.json": {
     "mtime": 1788060975.7260332,
@@ -1002,16 +1002,16 @@
     "semantic_hash": "408fe29bdb55746f4338829b236e7d92"
   },
   "backend/app/Http/Resources/PuntoFilaResource.php": {
-    "mtime": 1788062238.4630947,
-    "seen": 1788062816.1931534,
-    "ast_hash": "95f8e40d562e4a04345d6cbe61c80552",
-    "semantic_hash": "95f8e40d562e4a04345d6cbe61c80552"
+    "mtime": 1788092490.7863836,
+    "seen": 1788093334.9398744,
+    "ast_hash": "67ddc5303246b1b5c466d58434a7aef2",
+    "semantic_hash": "67ddc5303246b1b5c466d58434a7aef2"
   },
   "backend/app/Http/Resources/PuntoResource.php": {
-    "mtime": 1788062242.3491375,
-    "seen": 1788062816.1931555,
-    "ast_hash": "c77c677943bac583044bbbd0664760b7",
-    "semantic_hash": "c77c677943bac583044bbbd0664760b7"
+    "mtime": 1788092487.122201,
+    "seen": 1788093334.9398766,
+    "ast_hash": "abb8ebffe2059099f6175394354eb749",
+    "semantic_hash": "abb8ebffe2059099f6175394354eb749"
   },
   "backend/app/Http/Resources/SeccionResource.php": {
     "mtime": 1788062201.9586918,
@@ -1056,10 +1056,10 @@
     "semantic_hash": "43f985b6f7c2a57a339702edd5a61511"
   },
   "frontend/src/dev/EditorPlayground.tsx": {
-    "mtime": 1788063929.4961295,
-    "seen": 1788064631.3477721,
-    "ast_hash": "d5bd9ec92d9cb938c7e7d477e1b41a1a",
-    "semantic_hash": "d5bd9ec92d9cb938c7e7d477e1b41a1a"
+    "mtime": 1788092642.434061,
+    "seen": 1788093334.9400377,
+    "ast_hash": "371ace90fd5e386da89a2f51e4066fc2",
+    "semantic_hash": "371ace90fd5e386da89a2f51e4066fc2"
   },
   "frontend/src/lib/api.ts": {
     "mtime": 1788063908.0297482,
@@ -1198,5 +1198,59 @@
     "seen": 1788091937.9592564,
     "ast_hash": "45b8401d955a7c27706a76f0823a52ad",
     "semantic_hash": "45b8401d955a7c27706a76f0823a52ad"
+  },
+  "frontend/src/components/sala/SeccionTabla.tsx": {
+    "mtime": 1788092613.4405785,
+    "seen": 1788093334.940016,
+    "ast_hash": "6a3339d5fd7a8599b2a1e7eed0c31240",
+    "semantic_hash": "6a3339d5fd7a8599b2a1e7eed0c31240"
+  },
+  "frontend/src/components/sala/SeccionTexto.tsx": {
+    "mtime": 1788092593.394557,
+    "seen": 1788093334.940018,
+    "ast_hash": "a27f5390026e46e47b3714bb6b7885a3",
+    "semantic_hash": "a27f5390026e46e47b3714bb6b7885a3"
+  },
+  "frontend/src/components/sesion/SesionNavegacion.tsx": {
+    "mtime": 1788092576.9137194,
+    "seen": 1788093334.940019,
+    "ast_hash": "6b27e3b3ee5e429cb2f5a01429070fe7",
+    "semantic_hash": "6b27e3b3ee5e429cb2f5a01429070fe7"
+  },
+  "frontend/src/dev/FormularioLogin.tsx": {
+    "mtime": 1788092626.8372629,
+    "seen": 1788093334.9400384,
+    "ast_hash": "40294dd11f22d2f13d2da7649944ba74",
+    "semantic_hash": "40294dd11f22d2f13d2da7649944ba74"
+  },
+  "frontend/src/dev/LoginPlayground.tsx": {
+    "mtime": 1788092630.9194715,
+    "seen": 1788093334.9400392,
+    "ast_hash": "94a9a43607285035f1aabedf077087c7",
+    "semantic_hash": "94a9a43607285035f1aabedf077087c7"
+  },
+  "frontend/src/lib/api-types.ts": {
+    "mtime": 1788092520.384865,
+    "seen": 1788093334.9400399,
+    "ast_hash": "d7ee1a373a96ea12d69bd9172fd3e1a1",
+    "semantic_hash": "d7ee1a373a96ea12d69bd9172fd3e1a1"
+  },
+  "frontend/src/lib/despacho-colors.ts": {
+    "mtime": 1788092565.7371528,
+    "seen": 1788093334.9400423,
+    "ast_hash": "e59de2decb52ee13b08afe38f38e94f9",
+    "semantic_hash": "e59de2decb52ee13b08afe38f38e94f9"
+  },
+  "frontend/src/lib/fecha.ts": {
+    "mtime": 1788092569.6593513,
+    "seen": 1788093334.9400427,
+    "ast_hash": "f2b2493a533f60453358b2ffe62fe1e5",
+    "semantic_hash": "f2b2493a533f60453358b2ffe62fe1e5"
+  },
+  "frontend/src/pages/SalaPage.tsx": {
+    "mtime": 1788092673.0626333,
+    "seen": 1788093334.9400449,
+    "ast_hash": "ffb702974b107ae9dbd404269cfd7b2e",
+    "semantic_hash": "ffb702974b107ae9dbd404269cfd7b2e"
   }
 }

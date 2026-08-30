@@ -13,6 +13,7 @@ class PuntoFilaResource extends JsonResource
             'id' => $this->id,
             'punto_id' => $this->punto_id,
             'despacho_id' => $this->despacho_id,
+            'despacho' => DespachoResource::make($this->whenLoaded('despacho')),
             'orden' => $this->orden,
             'datos' => $this->datos,
         ];
