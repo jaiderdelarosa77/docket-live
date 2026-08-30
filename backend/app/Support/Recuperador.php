@@ -2,6 +2,8 @@
 
 namespace App\Support;
 
+use App\Http\Resources\SeccionResource;
+use App\Http\Resources\SesionResource;
 use App\Models\Punto;
 use App\Models\PuntoFila;
 use Illuminate\Support\Collection;
@@ -73,12 +75,19 @@ class Recuperador
         return collect($filas->all());
     }
 
+    /**
+     * $sesion/$seccion se devuelven envueltos en su Resource para que la
+     * fecha/forma coincida con el resto de la API (ej. BusquedaController).
+     * JsonResource delega los accesos de atributo al modelo subyacente, así
+     * que AsistenteController::construirPrompt() puede seguir llamando
+     * ->fecha_sala->translatedFormat(...) sobre el resultado sin cambios.
+     */
     private static function normalizar(float $relevancia, $sesion, $seccion, string $texto): array
     {
         return [
             'relevancia' => $relevancia,
-            'sesion' => $sesion,
-            'seccion' => $seccion,
+            'sesion' => SesionResource::make($sesion),
+            'seccion' => SeccionResource::make($seccion),
             'texto' => $texto,
         ];
     }

@@ -306,10 +306,10 @@
     "semantic_hash": "864ebe2929d308d332bc1e2c49e9a0cb"
   },
   "backend/app/Support/Recuperador.php": {
-    "mtime": 1788062304.384825,
-    "seen": 1788062816.1931856,
-    "ast_hash": "01b8cef7789fa5931e780324084f45d1",
-    "semantic_hash": "01b8cef7789fa5931e780324084f45d1"
+    "mtime": 1788094066.3188221,
+    "seen": 1788094506.486816,
+    "ast_hash": "a3e733119a1fee6d18ad6db9cf07af54",
+    "semantic_hash": "a3e733119a1fee6d18ad6db9cf07af54"
   },
   "backend/app/Support/SanitizadorHtml.php": {
     "mtime": 1787698465.7196224,
@@ -924,10 +924,10 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "frontend/src/main.tsx": {
-    "mtime": 1788092682.3421109,
-    "seen": 1788093334.9400444,
-    "ast_hash": "a5d8c3871674b25516a2c264472615e4",
-    "semantic_hash": "a5d8c3871674b25516a2c264472615e4"
+    "mtime": 1788093823.0613067,
+    "seen": 1788094506.4872618,
+    "ast_hash": "d698eed92f54f1c7eb8813db277ba851",
+    "semantic_hash": "d698eed92f54f1c7eb8813db277ba851"
   },
   "frontend/tsconfig.app.json": {
     "mtime": 1788060975.7260332,
@@ -1230,10 +1230,10 @@
     "semantic_hash": "94a9a43607285035f1aabedf077087c7"
   },
   "frontend/src/lib/api-types.ts": {
-    "mtime": 1788092520.384865,
-    "seen": 1788093334.9400399,
-    "ast_hash": "d7ee1a373a96ea12d69bd9172fd3e1a1",
-    "semantic_hash": "d7ee1a373a96ea12d69bd9172fd3e1a1"
+    "mtime": 1788094081.9646046,
+    "seen": 1788094506.4872422,
+    "ast_hash": "851256f903ae3e215b33b15197e944a0",
+    "semantic_hash": "851256f903ae3e215b33b15197e944a0"
   },
   "frontend/src/lib/despacho-colors.ts": {
     "mtime": 1788092565.7371528,
@@ -1252,5 +1252,71 @@
     "seen": 1788093334.9400449,
     "ast_hash": "ffb702974b107ae9dbd404269cfd7b2e",
     "semantic_hash": "ffb702974b107ae9dbd404269cfd7b2e"
+  },
+  "frontend/src/components/ConfirmDialog.tsx": {
+    "mtime": 1788093755.033758,
+    "seen": 1788094506.4871333,
+    "ast_hash": "5828c281e88ec23c437ef705006a1a59",
+    "semantic_hash": "5828c281e88ec23c437ef705006a1a59"
+  },
+  "frontend/src/components/sesiones/FilaEditable.tsx": {
+    "mtime": 1788093905.6992168,
+    "seen": 1788094506.4871526,
+    "ast_hash": "765e02c7ef113c1df41aecff08642dcf",
+    "semantic_hash": "765e02c7ef113c1df41aecff08642dcf"
+  },
+  "frontend/src/components/sesiones/PuntoSierju.tsx": {
+    "mtime": 1788094138.6563685,
+    "seen": 1788094506.4871573,
+    "ast_hash": "f383828d68244d33e91f99f7b7e338ef",
+    "semantic_hash": "f383828d68244d33e91f99f7b7e338ef"
+  },
+  "frontend/src/components/sesiones/PuntoTexto.tsx": {
+    "mtime": 1788093850.554982,
+    "seen": 1788094506.48716,
+    "ast_hash": "b1ee76bacedf18c067b68cc088cd3484",
+    "semantic_hash": "b1ee76bacedf18c067b68cc088cd3484"
+  },
+  "frontend/src/components/sesiones/SeccionTablaEditable.tsx": {
+    "mtime": 1788093960.1402602,
+    "seen": 1788094506.4871633,
+    "ast_hash": "8c8121987d5d6700f3733630edea613b",
+    "semantic_hash": "8c8121987d5d6700f3733630edea613b"
+  },
+  "frontend/src/components/sesiones/SeccionTextoEditable.tsx": {
+    "mtime": 1788093988.882812,
+    "seen": 1788094506.4871664,
+    "ast_hash": "bb1e4bdd276883be808c39646c06ebcb",
+    "semantic_hash": "bb1e4bdd276883be808c39646c06ebcb"
+  },
+  "frontend/src/hooks/useBloqueoFila.ts": {
+    "mtime": 1788093804.0701234,
+    "seen": 1788094506.4872365,
+    "ast_hash": "b97fdf769e077c2e05940ebe9c7020e7",
+    "semantic_hash": "b97fdf769e077c2e05940ebe9c7020e7"
+  },
+  "frontend/src/hooks/useReordenableDragDrop.ts": {
+    "mtime": 1788093813.153692,
+    "seen": 1788094506.4872394,
+    "ast_hash": "6c254ef741ce35b1da0fab91d4c0a6c2",
+    "semantic_hash": "6c254ef741ce35b1da0fab91d4c0a6c2"
+  },
+  "frontend/src/lib/useUsuarioActual.ts": {
+    "mtime": 1788093730.9932017,
+    "seen": 1788094506.4872556,
+    "ast_hash": "ca1eca6d796eba57680b7e81ceda216e",
+    "semantic_hash": "ca1eca6d796eba57680b7e81ceda216e"
+  },
+  "frontend/src/pages/BusquedaPage.tsx": {
+    "mtime": 1788094107.6148686,
+    "seen": 1788094506.4872644,
+    "ast_hash": "24ffd502793ac90c788975f027c4531b",
+    "semantic_hash": "24ffd502793ac90c788975f027c4531b"
+  },
+  "frontend/src/pages/SesionesPage.tsx": {
+    "mtime": 1788094026.7508028,
+    "seen": 1788094506.4872696,
+    "ast_hash": "b968d643c23bec45bb3f45fd8df17c34",
+    "semantic_hash": "b968d643c23bec45bb3f45fd8df17c34"
   }
 }

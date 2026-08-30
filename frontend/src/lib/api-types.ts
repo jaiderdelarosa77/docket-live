@@ -8,6 +8,17 @@ export interface Despacho {
   activo: boolean
 }
 
+export interface Usuario {
+  id: number
+  nombre: string
+  correo: string
+  rol: 'despacho' | 'admin'
+  despacho_id: number | null
+  activo: boolean
+  asistente_habilitado: boolean
+  despacho?: Despacho
+}
+
 export interface Sesion {
   id: number
   fecha_sala: string
@@ -63,6 +74,21 @@ export interface Navegacion {
   sesion_anterior: Sesion | null
   sesion_siguiente: Sesion | null
   todas_las_sesiones: Sesion[]
+}
+
+export interface ResultadoBusqueda {
+  relevancia: number
+  sesion: Sesion
+  seccion: Seccion
+  texto: string
+  fragmento: string
+}
+
+/** Respuesta de GET /api/buscar?q=. */
+export interface RespuestaBusqueda {
+  consulta: string
+  resultados: ResultadoBusqueda[]
+  demasiado_corta: boolean
 }
 
 /** Respuesta de GET /api/sala, /api/sala/{sesion}, /api/sesion-activa, /api/sesiones/{sesion}. */
