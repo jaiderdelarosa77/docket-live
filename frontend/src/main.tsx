@@ -2,9 +2,9 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import './index.css'
-import App from './App.tsx'
-import { EditorPlayground } from './dev/EditorPlayground.tsx'
-import { LoginPlayground } from './dev/LoginPlayground.tsx'
+import { RequireAuth } from './components/RequireAuth.tsx'
+import { AppShell } from './components/AppShell.tsx'
+import { LoginPage } from './pages/LoginPage.tsx'
 import { SalaPage } from './pages/SalaPage.tsx'
 import { SesionesPage } from './pages/SesionesPage.tsx'
 import { BusquedaPage } from './pages/BusquedaPage.tsx'
@@ -20,29 +20,37 @@ import { TooltipProvider } from '@/components/ui/tooltip'
 import { ConfirmProvider } from '@/components/ConfirmDialog'
 
 const router = createBrowserRouter([
-  { path: '/', element: <App /> },
-  { path: '/sala', element: <SalaPage /> },
-  { path: '/sala/:sesionId', element: <SalaPage /> },
-  { path: '/sesiones', element: <SesionesPage /> },
-  { path: '/sesiones/:sesionId', element: <SesionesPage /> },
-  { path: '/buscar', element: <BusquedaPage /> },
+  { path: '/login', element: <LoginPage /> },
   {
-    path: '/admin',
-    element: <AdminLayout />,
+    element: <RequireAuth />,
     children: [
-      { index: true, element: <Navigate to="secciones" replace /> },
-      { path: 'secciones', element: <AdminSeccionesPage /> },
-      { path: 'despachos', element: <AdminDespachosPage /> },
-      { path: 'usuarios', element: <AdminUsuariosPage /> },
-      { path: 'sesiones', element: <AdminSesionesPage /> },
-      { path: 'bloqueos', element: <AdminBloqueosPage /> },
-      { path: 'auditoria', element: <AdminAuditoriaPage /> },
+      // Vista de proyección — sin el header global, igual que sala/mostrar.blade.php.
+      { path: '/sala', element: <SalaPage /> },
+      { path: '/sala/:sesionId', element: <SalaPage /> },
+      {
+        element: <AppShell />,
+        children: [
+          { path: '/', element: <Navigate to="/sesiones" replace /> },
+          { path: '/sesiones', element: <SesionesPage /> },
+          { path: '/sesiones/:sesionId', element: <SesionesPage /> },
+          { path: '/buscar', element: <BusquedaPage /> },
+          {
+            path: '/admin',
+            element: <AdminLayout />,
+            children: [
+              { index: true, element: <Navigate to="secciones" replace /> },
+              { path: 'secciones', element: <AdminSeccionesPage /> },
+              { path: 'despachos', element: <AdminDespachosPage /> },
+              { path: 'usuarios', element: <AdminUsuariosPage /> },
+              { path: 'sesiones', element: <AdminSesionesPage /> },
+              { path: 'bloqueos', element: <AdminBloqueosPage /> },
+              { path: 'auditoria', element: <AdminAuditoriaPage /> },
+            ],
+          },
+        ],
+      },
     ],
   },
-  // Temporal — login de desarrollo hasta la Fase 4, Paso 4 (login real).
-  { path: '/dev/login', element: <LoginPlayground /> },
-  // Temporal — verificación manual de la Fase 2, se borra en Fase 4.
-  { path: '/dev/editor/:puntoId', element: <EditorPlayground /> },
 ])
 
 createRoot(document.getElementById('root')!).render(

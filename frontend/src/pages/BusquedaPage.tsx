@@ -40,7 +40,7 @@ export function BusquedaPage() {
   }, [])
 
   return (
-    <div className="mx-auto max-w-2xl space-y-6 p-8">
+    <div className="mx-auto max-w-2xl space-y-6">
       <h1 className="text-2xl font-semibold text-foreground">Buscar en las sesiones</h1>
 
       <form onSubmit={enviar} className="flex gap-2">

@@ -7,7 +7,6 @@ import { useUsuarioActual } from '@/lib/useUsuarioActual'
 import { SesionNavegacion } from '@/components/sesion/SesionNavegacion'
 import { SeccionTextoEditable } from '@/components/sesiones/SeccionTextoEditable'
 import { SeccionTablaEditable } from '@/components/sesiones/SeccionTablaEditable'
-import { FormularioLogin } from '@/dev/FormularioLogin'
 import { Button } from '@/components/ui/button'
 import type { Sesion, VistaSesion } from '@/lib/api-types'
 
@@ -58,11 +57,11 @@ export function SesionesPage() {
   }
 
   if (cargandoUsuario) {
-    return <p className="p-8 text-muted-foreground">Cargando…</p>
+    return <p className="text-muted-foreground">Cargando…</p>
   }
 
   if (!usuario) {
-    return <FormularioLogin onExito={() => window.location.reload()} />
+    return null
   }
 
   if (error) {
@@ -76,8 +75,7 @@ export function SesionesPage() {
   const { sesion, secciones, puntos_por_seccion, columnas_tabla, navegacion, solo_lectura } = datos
 
   return (
-    <div className="min-h-svh bg-background">
-      <div className="mx-auto max-w-5xl space-y-6 px-4 py-8">
+    <div className="mx-auto max-w-5xl space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border bg-card px-5 py-4">
           <div>
             <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">Despacho</span>
@@ -165,7 +163,6 @@ export function SesionesPage() {
             </div>
           </>
         )}
-      </div>
     </div>
   )
 }

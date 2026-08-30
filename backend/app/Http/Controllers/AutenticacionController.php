@@ -45,7 +45,10 @@ class AutenticacionController extends Controller
 
     public function cerrarSesion(Request $request): JsonResponse
     {
-        Auth::logout();
+        // Guard explícito: bajo auth:sanctum el guard por defecto cambia a
+        // 'sanctum' (RequestGuard, sin logout()) — Auth::logout() sin guard
+        // revienta con "Method ...RequestGuard::logout does not exist.".
+        Auth::guard('web')->logout();
 
         $request->session()->invalidate();
         $request->session()->regenerateToken();
