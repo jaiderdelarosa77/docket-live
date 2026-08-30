@@ -3,6 +3,14 @@ import { EditorContent, useEditor } from '@tiptap/react'
 import Collaboration from '@tiptap/extension-collaboration'
 import { HocuspocusProvider } from '@hocuspocus/provider'
 import { baseExtensions, nombreDocumentoPunto } from '@/lib/collaborative-editor'
+import { Separator } from '@/components/ui/separator'
+import { ToolbarProvider } from '@/components/toolbars/toolbar-provider'
+import { BoldToolbar } from '@/components/toolbars/bold'
+import { ItalicToolbar } from '@/components/toolbars/italic'
+import { UndoToolbar } from '@/components/toolbars/undo'
+import { RedoToolbar } from '@/components/toolbars/redo'
+import { ImageToolbar } from '@/components/toolbars/image-toolbar'
+import { TableToolbar } from '@/components/toolbars/table-toolbar'
 
 interface CollaborativeEditorProps {
   puntoId: number
@@ -51,7 +59,7 @@ function Editor({ provider }: { provider: HocuspocusProvider }) {
       ],
       editorProps: {
         attributes: {
-          class: 'min-h-[3rem] rounded-lg border border-input bg-background px-3 py-2 text-sm',
+          class: 'min-h-[3rem] rounded-b-lg border border-t-0 border-input bg-background px-3 py-2 text-sm',
         },
       },
     },
@@ -64,5 +72,25 @@ function Editor({ provider }: { provider: HocuspocusProvider }) {
     }
   }, [editor])
 
-  return <EditorContent editor={editor} />
+  if (!editor) {
+    return null
+  }
+
+  return (
+    <div>
+      <ToolbarProvider editor={editor}>
+        <div className="flex items-center gap-1 rounded-t-lg border border-input bg-muted/50 px-2 py-1.5">
+          <UndoToolbar />
+          <RedoToolbar />
+          <Separator orientation="vertical" className="h-6" />
+          <BoldToolbar />
+          <ItalicToolbar />
+          <Separator orientation="vertical" className="h-6" />
+          <ImageToolbar />
+          <TableToolbar />
+        </div>
+      </ToolbarProvider>
+      <EditorContent editor={editor} />
+    </div>
+  )
 }
