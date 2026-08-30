@@ -18,7 +18,9 @@ use App\Http\Controllers\SalaController;
 use App\Http\Controllers\SesionController;
 use Illuminate\Support\Facades\Route;
 
-Route::post('/login', [AutenticacionController::class, 'iniciarSesion'])->name('login');
+Route::post('/login', [AutenticacionController::class, 'iniciarSesion'])
+    ->middleware('throttle:6,1')
+    ->name('login');
 
 Route::middleware('auth:sanctum')->group(function () {
     Route::post('/logout', [AutenticacionController::class, 'cerrarSesion'])->name('logout');

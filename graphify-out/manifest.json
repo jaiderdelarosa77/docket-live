@@ -222,10 +222,10 @@
     "semantic_hash": "82dd1c01d95080cb5ac1eae35acf545a"
   },
   "backend/app/Http/Controllers/PuntoController.php": {
-    "mtime": 1788063308.556836,
-    "seen": 1788064631.3475134,
-    "ast_hash": "ae0373d108f43655f6c50a3512a38bad",
-    "semantic_hash": "ae0373d108f43655f6c50a3512a38bad"
+    "mtime": 1788097094.342216,
+    "seen": 1788097380.9235768,
+    "ast_hash": "226142d96846689d06165212cf4fbf5b",
+    "semantic_hash": ""
   },
   "backend/app/Http/Controllers/PuntoFilaController.php": {
     "mtime": 1788062599.6343026,
@@ -324,10 +324,10 @@
     "semantic_hash": "e66bb13691f6184c762c196427d8e685"
   },
   "backend/bootstrap/app.php": {
-    "mtime": 1788063266.4690979,
-    "seen": 1788064631.3475666,
-    "ast_hash": "146aa1a8aa11e4c5b6e6dd5ca9e70a84",
-    "semantic_hash": "146aa1a8aa11e4c5b6e6dd5ca9e70a84"
+    "mtime": 1788097038.873051,
+    "seen": 1788097380.9236677,
+    "ast_hash": "c2eb8c17371452a161680fa2bfc71aec",
+    "semantic_hash": ""
   },
   "backend/bootstrap/providers.php": {
     "mtime": 1787698465.7197714,
@@ -834,10 +834,10 @@
     "semantic_hash": "ba08e3bce94ece86e9cea4e73dbfb338"
   },
   "backend/routes/api.php": {
-    "mtime": 1788063343.0564167,
-    "seen": 1788064631.347744,
-    "ast_hash": "f39539d93c499351f0e07cb382020b33",
-    "semantic_hash": "f39539d93c499351f0e07cb382020b33"
+    "mtime": 1788096956.528915,
+    "seen": 1788097380.9239578,
+    "ast_hash": "624e872f316e130c6d36dea7c2cd24c2",
+    "semantic_hash": ""
   },
   "backend/routes/channels.php": {
     "mtime": 1787698465.7290874,
@@ -978,10 +978,10 @@
     "semantic_hash": "10495bfcc6c568eca4dab6dd5df795d3"
   },
   "frontend/index.html": {
-    "mtime": 1788060748.377067,
-    "seen": 1788061709.2925758,
-    "ast_hash": "33bd262affcefea92f1509cda449a19c",
-    "semantic_hash": "33bd262affcefea92f1509cda449a19c"
+    "mtime": 1788097100.2692368,
+    "seen": 1788097380.9242418,
+    "ast_hash": "b62b4ad8449e19d540be8e2576ea1dbb",
+    "semantic_hash": ""
   },
   "frontend/public/favicon.svg": {
     "mtime": 1788060748.3779593,
@@ -1092,34 +1092,34 @@
     "semantic_hash": "0de8d586c6c72ab66e56074819777fa6"
   },
   "frontend/src/components/toolbars/bold.tsx": {
-    "mtime": 1788091833.3819332,
-    "seen": 1788091937.95924,
-    "ast_hash": "9f4e0a19dea75575bacffe1626024187",
-    "semantic_hash": "9f4e0a19dea75575bacffe1626024187"
+    "mtime": 1788097110.6802747,
+    "seen": 1788097380.924038,
+    "ast_hash": "83b4c7dcebd741dd7127f3499256657c",
+    "semantic_hash": ""
   },
   "frontend/src/components/toolbars/image-toolbar.tsx": {
-    "mtime": 1788091833.3896487,
-    "seen": 1788091937.9592414,
-    "ast_hash": "fa2c98d56eb528440ad8e36ab58725ac",
-    "semantic_hash": "fa2c98d56eb528440ad8e36ab58725ac"
+    "mtime": 1788097152.4493976,
+    "seen": 1788097380.9240413,
+    "ast_hash": "d3e01fe6590a64c6a488fca4d40b037b",
+    "semantic_hash": ""
   },
   "frontend/src/components/toolbars/italic.tsx": {
-    "mtime": 1788091833.3839333,
-    "seen": 1788091937.9592428,
-    "ast_hash": "a71a43799fee1e930c27ae5373ee6b78",
-    "semantic_hash": "a71a43799fee1e930c27ae5373ee6b78"
+    "mtime": 1788097112.842283,
+    "seen": 1788097380.924044,
+    "ast_hash": "b4eee13713f119e0229fa6b248d48391",
+    "semantic_hash": ""
   },
   "frontend/src/components/toolbars/redo.tsx": {
-    "mtime": 1788091833.3869333,
-    "seen": 1788091937.9592438,
-    "ast_hash": "3232256191ff86d028aa24a02a6e9a6b",
-    "semantic_hash": "3232256191ff86d028aa24a02a6e9a6b"
+    "mtime": 1788097115.8382943,
+    "seen": 1788097380.9240463,
+    "ast_hash": "9ad0a517afcfaf2b96591997e3a1103a",
+    "semantic_hash": ""
   },
   "frontend/src/components/toolbars/table-toolbar.tsx": {
-    "mtime": 1788091833.3912373,
-    "seen": 1788091937.9592447,
-    "ast_hash": "54f8a23fdb580913d938b4acf0d9a0a6",
-    "semantic_hash": "54f8a23fdb580913d938b4acf0d9a0a6"
+    "mtime": 1788097117.815302,
+    "seen": 1788097380.9240487,
+    "ast_hash": "a798639c53a2bda1c0a2923215302a6d",
+    "semantic_hash": ""
   },
   "frontend/src/components/toolbars/toolbar-provider.tsx": {
     "mtime": 1788091751.842416,
@@ -1128,10 +1128,10 @@
     "semantic_hash": "13ad800a036b9c89ab5165ef874bc792"
   },
   "frontend/src/components/toolbars/undo.tsx": {
-    "mtime": 1788091833.3863428,
-    "seen": 1788091937.9592464,
-    "ast_hash": "86d6d4ca433b8ba4df6e4ba8fe5b5f7e",
-    "semantic_hash": "86d6d4ca433b8ba4df6e4ba8fe5b5f7e"
+    "mtime": 1788097143.6809654,
+    "seen": 1788097380.9240544,
+    "ast_hash": "6cba09caffd7ea043c861661844743f1",
+    "semantic_hash": ""
   },
   "frontend/src/components/ui/badge.tsx": {
     "mtime": 1788091561.0984335,
@@ -1353,6 +1353,18 @@
     "mtime": 1788096235.0470989,
     "seen": 1788096632.10105,
     "ast_hash": "cf897d8508b99905ad6b375730efe05a",
+    "semantic_hash": ""
+  },
+  "backend/app/Http/Middleware/AgregarCabecerasDeSeguridad.php": {
+    "mtime": 1788097026.0380208,
+    "seen": 1788097380.9235954,
+    "ast_hash": "80689063362512a3db7c9e7c59bc492d",
+    "semantic_hash": ""
+  },
+  "RUNBOOK.md": {
+    "mtime": 1788097313.8083293,
+    "seen": 1788097380.9242184,
+    "ast_hash": "625d6e7ccd8541b1c2ef26edf91c6a5e",
     "semantic_hash": ""
   }
 }

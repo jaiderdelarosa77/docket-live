@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\AgregarCabecerasDeSeguridad;
 use App\Http\Middleware\AsegurarEsAdmin;
 use App\Http\Middleware\AsegurarSecretoInterno;
 use App\Http\Middleware\AsegurarUsuarioActivo;
@@ -25,6 +26,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->web(append: [AsegurarUsuarioActivo::class]);
         $middleware->api(prepend: [EnsureFrontendRequestsAreStateful::class]);
         $middleware->api(append: [AsegurarUsuarioActivo::class]);
+        $middleware->append(AgregarCabecerasDeSeguridad::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

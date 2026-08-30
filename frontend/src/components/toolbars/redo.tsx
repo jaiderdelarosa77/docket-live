@@ -22,6 +22,7 @@ const RedoToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<typ
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Rehacer"
 						className={cn("h-8 w-8", className)}
 						onClick={(e) => {
 							editor?.chain().focus().redo().run();

@@ -21,6 +21,7 @@ const UndoToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<typ
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Deshacer"
 						className={cn("h-8 w-8", className)}
 						onClick={(e) => {
 							editor?.chain().focus().undo().run();

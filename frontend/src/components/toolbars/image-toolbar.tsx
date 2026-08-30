@@ -60,6 +60,7 @@ const ImageToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<ty
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Imagen"
 						className={cn("h-8 w-8", className)}
 						onClick={(e) => {
 							inputRef.current?.click();

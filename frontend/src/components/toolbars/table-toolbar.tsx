@@ -27,6 +27,7 @@ const TableToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<ty
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Tabla"
 						className={cn("h-8 w-8", className)}
 						onClick={(e) => {
 							editor?.chain().focus().insertTable({ rows: 2, cols: 2, withHeaderRow: true }).run();

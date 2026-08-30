@@ -1,16 +1,16 @@
 # Graph Report - docket-live  (2026-08-30)
 
 ## Corpus Check
-- 222 files · ~63,135 words
+- 221 files · ~63,211 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1303 nodes · 2076 edges · 144 communities (101 shown, 43 thin omitted)
+- 1303 nodes · 2076 edges · 131 communities (101 shown, 30 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 46 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `28b4d861`
+- Built from commit: `17959281`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -47,7 +47,7 @@
 - compilerOptions
 - AdminSeccionesPage
 - api-types.ts
-- frontend/package.json
+- AppShell.tsx
 - AdminUsuariosPage
 - generar_word.py
 - server.ts
@@ -68,7 +68,7 @@
 - SeccionTextoEditable.tsx
 - toolbar-provider.tsx
 - useReordenableDragDrop
-- SalaPage.tsx
+- CollaborativeEditor.tsx
 - logging.php
 - sanctum.php
 - hocuspocus service
@@ -94,7 +94,7 @@
 - graphify reference: transcribe video and audio
 - SeccionTabla.tsx
 - SesionNavegacion.tsx
-- badge.tsx
+- BusquedaPage
 - button.tsx
 - data-table.tsx
 - toggle.tsx
@@ -107,26 +107,13 @@
 - extraction-spec.md
 - _fila-editable.blade.php
 - sesiones/partials/seccion-texto.blade.php
-- clsx
-- next-themes
-- react
-- react-dom
-- shadcn
-- sonner
-- @tanstack/react-table
-- @tiptap/core
-- @tiptap/extension-collaboration
-- @tiptap/extension-image
-- @tiptap/extension-table
-- @tiptap/starter-kit
-- tw-animate-css
 
 ## God Nodes (most connected - your core abstractions)
 1. `Punto` - 60 edges
 2. `Usuario` - 44 edges
 3. `Sesion` - 41 edges
 4. `Seccion` - 38 edges
-5. `react` - 38 edges
+5. `react` - 37 edges
 6. `Despacho` - 27 edges
 7. `Controller` - 24 edges
 8. `PuntoFilaController` - 21 edges
@@ -153,7 +140,7 @@
 - **New Collaborative Editing Stack (React + shadcn/ui + Yjs/Hocuspocus)** — migracion_migration_plan_react_frontend_decision, migracion_migration_plan_shadcn_ui_decision, migracion_migration_plan_yjs_tiptap_collaboration, migracion_migration_plan_hocuspocus [EXTRACTED 1.00]
 - **Sistema de Captura Relational Data Model** — claude_md_sistema_captura_spec_sesion, claude_md_sistema_captura_spec_punto, claude_md_sistema_captura_spec_puntofila, claude_md_sistema_captura_spec_seccion, claude_md_sistema_captura_spec_despacho, claude_md_sistema_captura_spec_usuario [EXTRACTED 1.00]
 
-## Communities (144 total, 43 thin omitted)
+## Communities (131 total, 30 thin omitted)
 
 ### Community 0 - "filas.js"
 Cohesion: 0.07
@@ -176,8 +163,8 @@ Cohesion: 0.04
 Nodes (44): pestphp/pest-plugin, php-http/discovery, autoload, autoload-dev, psr-4, psr-4, config, allow-plugins (+36 more)
 
 ### Community 5 - "dependencies"
-Cohesion: 0.11
-Nodes (19): class-variance-authority, @fontsource-variable/inter, dependencies, class-variance-authority, @fontsource-variable/inter, @hocuspocus/provider, lucide-react, radix-ui (+11 more)
+Cohesion: 0.04
+Nodes (45): class-variance-authority, clsx, @fontsource-variable/inter, dependencies, class-variance-authority, clsx, @fontsource-variable/inter, @hocuspocus/provider (+37 more)
 
 ### Community 6 - "compilerOptions"
 Cohesion: 0.08
@@ -196,8 +183,8 @@ Cohesion: 0.07
 Nodes (37): Backend robots.txt (allow-all), Laravel Framework README (default boilerplate), beautifulsoup4 (dependency), python-docx (dependency), Sistema de captura de puntos de sala - Spec, Concurrency: heartbeat lock + optimistic version, Despacho (model), Punto (model) (+29 more)
 
 ### Community 10 - "devDependencies"
-Cohesion: 0.11
-Nodes (19): devDependencies, oxlint, tailwindcss, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, typescript (+11 more)
+Cohesion: 0.07
+Nodes (28): devDependencies, oxlint, tailwindcss, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, typescript (+20 more)
 
 ### Community 11 - "scripts"
 Cohesion: 0.08
@@ -220,8 +207,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 16 - "react"
-Cohesion: 0.09
-Nodes (9): CollaborativeEditorProps, BoldToolbar, ItalicToolbar, RedoToolbar, TableToolbar, UndoToolbar, FormularioLogin(), EstadoUsuarioActual (+1 more)
+Cohesion: 0.11
+Nodes (9): BoldToolbar, ItalicToolbar, RedoToolbar, TableToolbar, UndoToolbar, Badge(), badgeVariants, EstadoUsuarioActual (+1 more)
 
 ### Community 17 - "Recuperador"
 Cohesion: 0.28
@@ -237,7 +224,7 @@ Nodes (15): DespachoController, Despacho, DespachoFactory, static, static, Usuar
 
 ### Community 20 - "main.tsx"
 Cohesion: 0.19
-Nodes (9): App(), AdminLayout(), ENLACES, EditorPlayground(), LoginPlayground(), router, BusquedaPage(), buscar() (+1 more)
+Nodes (6): AdminLayout(), ENLACES, RequireAuth(), router, LoginPage(), SalaPage()
 
 ### Community 21 - "compilerOptions"
 Cohesion: 0.10
@@ -278,10 +265,6 @@ Nodes (7): AdminSeccionesPage(), cargar(), eliminar(), guardar(), FORM_VACIO, Fo
 ### Community 32 - "api-types.ts"
 Cohesion: 0.12
 Nodes (15): AuditoriaPunto, BloqueoAdmin, ColumnasTabla, ColumnaTabla, ConfigTabla, Despacho, Navegacion, Punto (+7 more)
-
-### Community 33 - "frontend/package.json"
-Cohesion: 0.20
-Nodes (9): name, private, scripts, build, dev, lint, preview, type (+1 more)
 
 ### Community 34 - "AdminUsuariosPage"
 Cohesion: 0.27
@@ -395,6 +378,10 @@ Nodes (3): COLOR_DEFECTO, COLORES_POR_CODIGO, coloresDespacho
 Cohesion: 0.40
 Nodes (4): partials._asistente-flotante, partials._navegacion-sesiones, sala.partials.seccion-tabla, sala.partials.seccion-texto
 
+### Community 83 - "BusquedaPage"
+Cohesion: 0.67
+Nodes (3): BusquedaPage(), buscar(), enviar()
+
 ### Community 90 - "activa.blade.php"
 Cohesion: 0.50
 Nodes (3): partials._navegacion-sesiones, sesiones.partials.seccion-tabla, sesiones.partials.seccion-texto
@@ -408,9 +395,9 @@ Nodes (3): sesiones.partials._punto-editable, sesiones.partials._punto-sierju-ed
   frontend/public/favicon.svg · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **335 isolated node(s):** `$schema`, `name`, `type`, `description`, `laravel` (+330 more)
+- **336 isolated node(s):** `$schema`, `name`, `type`, `description`, `laravel` (+331 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -419,12 +406,12 @@ _Questions this graph is uniquely positioned to answer:_
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
 - **Why does `Punto` connect `Punto` to `Illuminate\Database\Migrations\Migration`, `Illuminate\Http\JsonResponse`, `PuntoResource`, `Recuperador`, `PuntoController`, `.crearPunto`?**
   _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **Why does `react` connect `react` to `main.tsx`, `dropdown-menu.tsx`, `AdminSeccionesPage`, `AdminUsuariosPage`, `AdminDespachosPage`, `AdminSesionesPage`, `dialog.tsx`, `AdminAuditoriaPage`, `FilaEditable.tsx`, `table.tsx`, `plugins`, `useBloqueoFila`, `AdminBloqueosPage`, `ConfirmDialog.tsx`, `SeccionTextoEditable.tsx`, `toolbar-provider.tsx`, `useReordenableDragDrop`, `SalaPage.tsx`, `PuntoSierju.tsx`, `SeccionTablaEditable.tsx`, `tooltip.tsx`, `SesionesPage.tsx`, `PuntoTexto.tsx`, `image-toolbar.tsx`, `badge.tsx`, `button.tsx`, `toggle.tsx`?**
-  _High betweenness centrality (0.019) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `main.tsx`, `dropdown-menu.tsx`, `AdminSeccionesPage`, `AdminUsuariosPage`, `AdminDespachosPage`, `AdminSesionesPage`, `dialog.tsx`, `AdminAuditoriaPage`, `FilaEditable.tsx`, `table.tsx`, `plugins`, `useBloqueoFila`, `AdminBloqueosPage`, `ConfirmDialog.tsx`, `SeccionTextoEditable.tsx`, `toolbar-provider.tsx`, `useReordenableDragDrop`, `CollaborativeEditor.tsx`, `PuntoSierju.tsx`, `SeccionTablaEditable.tsx`, `tooltip.tsx`, `SesionesPage.tsx`, `PuntoTexto.tsx`, `image-toolbar.tsx`, `BusquedaPage`, `button.tsx`, `toggle.tsx`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Why does `Sesion` connect `Punto` to `Illuminate\Http\JsonResponse`, `PuntoResource`, `Despacho`, `.crearPunto`, `CerrarSesionSemanal.php`?**
   _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **What connects `$schema`, `name`, `type` to the rest of the system?**
-  _335 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _336 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `filas.js` be split into smaller, more focused modules?**
   _Cohesion score 0.07319347319347319 - nodes in this community are weakly interconnected._
 - **Should `Illuminate\Broadcasting\InteractsWithSockets` be split into smaller, more focused modules?**

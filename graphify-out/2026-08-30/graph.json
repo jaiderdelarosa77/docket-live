@@ -290,19 +290,6 @@
       "source_location": "L8"
     },
     {
-      "id": "frontend_src_components_collaborativeeditor_collaborativeeditorprops",
-      "label": "CollaborativeEditorProps",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "collaborativeeditorprops",
-      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
-      "source_location": "L15"
-    },
-    {
       "id": "frontend_src_lib_useusuarioactual_estadousuarioactual",
       "label": "EstadoUsuarioActual",
       "_callable": true,
@@ -1068,6 +1055,19 @@
       "norm_label": "toolbarproviderprops",
       "source_file": "frontend/src/components/toolbars/toolbar-provider.tsx",
       "source_location": "L14"
+    },
+    {
+      "id": "frontend_src_components_collaborativeeditor_collaborativeeditorprops",
+      "label": "CollaborativeEditorProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "CollaborativeEditor.tsx",
+      "file_type": "code",
+      "norm_label": "collaborativeeditorprops",
+      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
+      "source_location": "L15"
     },
     {
       "id": "frontend_src_components_sesiones_puntosierju_puntosierjuprops",
@@ -2539,28 +2539,16 @@
       "source_location": "L36"
     },
     {
-      "id": "frontend_src_components_collaborativeeditor_collaborativeeditor",
-      "label": "CollaborativeEditor()",
+      "id": "frontend_src_components_ui_badge_badge",
+      "label": "Badge()",
       "_callable": true,
       "_origin": "ast",
       "community": 16,
       "community_name": "react",
       "file_type": "code",
-      "norm_label": "collaborativeeditor()",
-      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
-      "source_location": "L28"
-    },
-    {
-      "id": "frontend_src_components_collaborativeeditor_editor",
-      "label": "Editor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "editor()",
-      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
-      "source_location": "L53"
+      "norm_label": "badge()",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L30"
     },
     {
       "id": "frontend_src_components_ui_separator_separator",
@@ -2573,30 +2561,6 @@
       "norm_label": "separator()",
       "source_file": "frontend/src/components/ui/separator.tsx",
       "source_location": "L6"
-    },
-    {
-      "id": "frontend_src_dev_formulariologin_formulariologin",
-      "label": "FormularioLogin()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "formulariologin()",
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
-      "source_location": "L10"
-    },
-    {
-      "id": "frontend_src_dev_formulariologin_formulariologin_enviar",
-      "label": "enviar()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "enviar()",
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
-      "source_location": "L15"
     },
     {
       "id": "frontend_src_lib_useusuarioactual_useusuarioactual",
@@ -3391,18 +3355,6 @@
       "source_location": "L12"
     },
     {
-      "id": "frontend_src_app_app",
-      "label": "App()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "app()",
-      "source_file": "frontend/src/App.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "frontend_src_components_admin_adminlayout_adminlayout",
       "label": "AdminLayout()",
       "_callable": true,
@@ -3412,58 +3364,34 @@
       "file_type": "code",
       "norm_label": "adminlayout()",
       "source_file": "frontend/src/components/admin/AdminLayout.tsx",
-      "source_location": "L16"
+      "source_location": "L15"
     },
     {
-      "id": "frontend_src_dev_editorplayground_editorplayground",
-      "label": "EditorPlayground()",
+      "id": "frontend_src_components_requireauth_requireauth",
+      "label": "RequireAuth()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
       "community_name": "main.tsx",
       "file_type": "code",
-      "norm_label": "editorplayground()",
-      "source_file": "frontend/src/dev/EditorPlayground.tsx",
-      "source_location": "L14"
+      "norm_label": "requireauth()",
+      "source_file": "frontend/src/components/RequireAuth.tsx",
+      "source_location": "L5"
     },
     {
-      "id": "frontend_src_dev_loginplayground_loginplayground",
-      "label": "LoginPlayground()",
+      "id": "frontend_src_pages_loginpage_loginpage",
+      "label": "LoginPage()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
       "community_name": "main.tsx",
       "file_type": "code",
-      "norm_label": "loginplayground()",
-      "source_file": "frontend/src/dev/LoginPlayground.tsx",
-      "source_location": "L9"
-    },
-    {
-      "id": "frontend_src_pages_busquedapage_busquedapage",
-      "label": "BusquedaPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "busquedapage()",
-      "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "norm_label": "loginpage()",
+      "source_file": "frontend/src/pages/LoginPage.tsx",
       "source_location": "L10"
     },
     {
-      "id": "frontend_src_pages_busquedapage_busquedapage_buscar",
-      "label": "buscar()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "buscar()",
-      "source_file": "frontend/src/pages/BusquedaPage.tsx",
-      "source_location": "L18"
-    },
-    {
-      "id": "frontend_src_pages_busquedapage_busquedapage_enviar",
+      "id": "frontend_src_pages_loginpage_loginpage_enviar",
       "label": "enviar()",
       "_callable": true,
       "_origin": "ast",
@@ -3471,8 +3399,44 @@
       "community_name": "main.tsx",
       "file_type": "code",
       "norm_label": "enviar()",
-      "source_file": "frontend/src/pages/BusquedaPage.tsx",
-      "source_location": "L31"
+      "source_file": "frontend/src/pages/LoginPage.tsx",
+      "source_location": "L17"
+    },
+    {
+      "id": "frontend_src_pages_salapage_rutasala",
+      "label": "rutaSala()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "main.tsx",
+      "file_type": "code",
+      "norm_label": "rutasala()",
+      "source_file": "frontend/src/pages/SalaPage.tsx",
+      "source_location": "L12"
+    },
+    {
+      "id": "frontend_src_pages_salapage_salapage",
+      "label": "SalaPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "main.tsx",
+      "file_type": "code",
+      "norm_label": "salapage()",
+      "source_file": "frontend/src/pages/SalaPage.tsx",
+      "source_location": "L17"
+    },
+    {
+      "id": "frontend_src_pages_salapage_salapage_generarword",
+      "label": "generarWord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "main.tsx",
+      "file_type": "code",
+      "norm_label": "generarword()",
+      "source_file": "frontend/src/pages/SalaPage.tsx",
+      "source_location": "L37"
     },
     {
       "id": "backend_app_http_controllers_admin_usuariocontroller_usuariocontroller_alternaractivo",
@@ -3580,7 +3544,7 @@
       "file_type": "code",
       "norm_label": ".usuarioactual()",
       "source_file": "backend/app/Http/Controllers/AutenticacionController.php",
-      "source_location": "L56"
+      "source_location": "L59"
     },
     {
       "id": "backend_app_models_usuario_usuario_casts",
@@ -4433,6 +4397,30 @@
       "norm_label": "guardar()",
       "source_file": "frontend/src/pages/admin/AdminSeccionesPage.tsx",
       "source_location": "L93"
+    },
+    {
+      "id": "frontend_src_components_appshell_appshell",
+      "label": "AppShell()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "AppShell.tsx",
+      "file_type": "code",
+      "norm_label": "appshell()",
+      "source_file": "frontend/src/components/AppShell.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "frontend_src_components_appshell_appshell_cerrarsesion",
+      "label": "cerrarSesion()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "AppShell.tsx",
+      "file_type": "code",
+      "norm_label": "cerrarsesion()",
+      "source_file": "frontend/src/components/AppShell.tsx",
+      "source_location": "L18"
     },
     {
       "id": "frontend_src_pages_admin_adminusuariospage_adminusuariospage",
@@ -5527,40 +5515,28 @@
       "source_location": "L43"
     },
     {
-      "id": "frontend_src_pages_salapage_rutasala",
-      "label": "rutaSala()",
+      "id": "frontend_src_components_collaborativeeditor_collaborativeeditor",
+      "label": "CollaborativeEditor()",
       "_callable": true,
       "_origin": "ast",
       "community": 56,
-      "community_name": "SalaPage.tsx",
+      "community_name": "CollaborativeEditor.tsx",
       "file_type": "code",
-      "norm_label": "rutasala()",
-      "source_file": "frontend/src/pages/SalaPage.tsx",
-      "source_location": "L12"
+      "norm_label": "collaborativeeditor()",
+      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
+      "source_location": "L28"
     },
     {
-      "id": "frontend_src_pages_salapage_salapage",
-      "label": "SalaPage()",
+      "id": "frontend_src_components_collaborativeeditor_editor",
+      "label": "Editor()",
       "_callable": true,
       "_origin": "ast",
       "community": 56,
-      "community_name": "SalaPage.tsx",
+      "community_name": "CollaborativeEditor.tsx",
       "file_type": "code",
-      "norm_label": "salapage()",
-      "source_file": "frontend/src/pages/SalaPage.tsx",
-      "source_location": "L17"
-    },
-    {
-      "id": "frontend_src_pages_salapage_salapage_generarword",
-      "label": "generarWord()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 56,
-      "community_name": "SalaPage.tsx",
-      "file_type": "code",
-      "norm_label": "generarword()",
-      "source_file": "frontend/src/pages/SalaPage.tsx",
-      "source_location": "L37"
+      "norm_label": "editor()",
+      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
+      "source_location": "L53"
     },
     {
       "id": "frontend_src_components_sesiones_puntosierju_puntosierju",
@@ -5704,7 +5680,7 @@
       "file_type": "code",
       "norm_label": "rutasesion()",
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L14"
+      "source_location": "L13"
     },
     {
       "id": "frontend_src_pages_sesionespage_sesionespage",
@@ -5716,7 +5692,7 @@
       "file_type": "code",
       "norm_label": "sesionespage()",
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L19"
+      "source_location": "L18"
     },
     {
       "id": "frontend_src_pages_sesionespage_sesionespage_generarword",
@@ -5728,7 +5704,7 @@
       "file_type": "code",
       "norm_label": "generarword()",
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L41"
+      "source_location": "L40"
     },
     {
       "id": "frontend_src_components_sala_secciontexto_agruparpordespacho",
@@ -6511,16 +6487,40 @@
       "source_location": "L19"
     },
     {
-      "id": "frontend_src_components_ui_badge_badge",
-      "label": "Badge()",
+      "id": "frontend_src_pages_busquedapage_busquedapage",
+      "label": "BusquedaPage()",
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "badge.tsx",
+      "community_name": "BusquedaPage",
       "file_type": "code",
-      "norm_label": "badge()",
-      "source_file": "frontend/src/components/ui/badge.tsx",
-      "source_location": "L30"
+      "norm_label": "busquedapage()",
+      "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "frontend_src_pages_busquedapage_busquedapage_buscar",
+      "label": "buscar()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "BusquedaPage",
+      "file_type": "code",
+      "norm_label": "buscar()",
+      "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "frontend_src_pages_busquedapage_busquedapage_enviar",
+      "label": "enviar()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "BusquedaPage",
+      "file_type": "code",
+      "norm_label": "enviar()",
+      "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "source_location": "L31"
     },
     {
       "id": "frontend_src_components_ui_button_button",
@@ -6871,6 +6871,17 @@
       "source_location": ""
     },
     {
+      "id": "frontend_package",
+      "label": "frontend/package.json",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "frontend/package.json",
+      "source_file": "frontend/package.json",
+      "source_location": "L1"
+    },
+    {
       "id": "frontend_package_devdependencies",
       "label": "devDependencies",
       "_origin": "ast",
@@ -6979,6 +6990,105 @@
       "norm_label": "@vitejs/plugin-react",
       "source_file": "frontend/package.json",
       "source_location": "L41"
+    },
+    {
+      "id": "frontend_package_name",
+      "label": "name",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "name",
+      "source_file": "frontend/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "frontend_package_private",
+      "label": "private",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "private",
+      "source_file": "frontend/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "frontend_package_scripts",
+      "label": "scripts",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "scripts",
+      "source_file": "frontend/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_package_scripts_build",
+      "label": "build",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "build",
+      "source_file": "frontend/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "frontend_package_scripts_dev",
+      "label": "dev",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "dev",
+      "source_file": "frontend/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "frontend_package_scripts_lint",
+      "label": "lint",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "lint",
+      "source_file": "frontend/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "frontend_package_scripts_preview",
+      "label": "preview",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "preview",
+      "source_file": "frontend/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "frontend_package_type",
+      "label": "type",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "type",
+      "source_file": "frontend/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "frontend_package_version",
+      "label": "version",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "version",
+      "source_file": "frontend/package.json",
+      "source_location": "L4"
     },
     {
       "id": "frontend_package_json_tailwindcss",
@@ -7894,204 +8004,6 @@
       "source_location": "L1"
     },
     {
-      "id": "frontend_package_dependencies_clsx",
-      "label": "clsx",
-      "_origin": "ast",
-      "community": 131,
-      "community_name": "clsx",
-      "file_type": "code",
-      "norm_label": "clsx",
-      "source_file": "frontend/package.json",
-      "source_location": "L23"
-    },
-    {
-      "id": "clsx",
-      "label": "clsx",
-      "_origin": "ast",
-      "community": 131,
-      "community_name": "clsx",
-      "file_type": "concept",
-      "norm_label": "clsx",
-      "source_file": "frontend/package.json",
-      "source_location": "L23"
-    },
-    {
-      "id": "frontend_package_dependencies_next_themes",
-      "label": "next-themes",
-      "_origin": "ast",
-      "community": 132,
-      "community_name": "next-themes",
-      "file_type": "code",
-      "norm_label": "next-themes",
-      "source_file": "frontend/package.json",
-      "source_location": "L25"
-    },
-    {
-      "id": "next_themes",
-      "label": "next-themes",
-      "_origin": "ast",
-      "community": 132,
-      "community_name": "next-themes",
-      "file_type": "concept",
-      "norm_label": "next-themes",
-      "source_file": "frontend/package.json",
-      "source_location": "L25"
-    },
-    {
-      "id": "frontend_package_dependencies_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 133,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "react",
-      "source_file": "frontend/package.json",
-      "source_location": "L27"
-    },
-    {
-      "id": "react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 133,
-      "community_name": "react",
-      "file_type": "concept",
-      "norm_label": "react",
-      "source_file": "frontend/package.json",
-      "source_location": "L27"
-    },
-    {
-      "id": "frontend_package_dependencies_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 134,
-      "community_name": "react-dom",
-      "file_type": "code",
-      "norm_label": "react-dom",
-      "source_file": "frontend/package.json",
-      "source_location": "L28"
-    },
-    {
-      "id": "react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 134,
-      "community_name": "react-dom",
-      "file_type": "concept",
-      "norm_label": "react-dom",
-      "source_file": "frontend/package.json",
-      "source_location": "L28"
-    },
-    {
-      "id": "frontend_package_dependencies_shadcn",
-      "label": "shadcn",
-      "_origin": "ast",
-      "community": 135,
-      "community_name": "shadcn",
-      "file_type": "code",
-      "norm_label": "shadcn",
-      "source_file": "frontend/package.json",
-      "source_location": "L30"
-    },
-    {
-      "id": "shadcn",
-      "label": "shadcn",
-      "_origin": "ast",
-      "community": 135,
-      "community_name": "shadcn",
-      "file_type": "concept",
-      "norm_label": "shadcn",
-      "source_file": "frontend/package.json",
-      "source_location": "L30"
-    },
-    {
-      "id": "frontend_package_dependencies_sonner",
-      "label": "sonner",
-      "_origin": "ast",
-      "community": 136,
-      "community_name": "sonner",
-      "file_type": "code",
-      "norm_label": "sonner",
-      "source_file": "frontend/package.json",
-      "source_location": "L31"
-    },
-    {
-      "id": "sonner",
-      "label": "sonner",
-      "_origin": "ast",
-      "community": 136,
-      "community_name": "sonner",
-      "file_type": "concept",
-      "norm_label": "sonner",
-      "source_file": "frontend/package.json",
-      "source_location": "L31"
-    },
-    {
-      "id": "frontend_package_dependencies_tanstack_react_table",
-      "label": "@tanstack/react-table",
-      "_origin": "ast",
-      "community": 137,
-      "community_name": "@tanstack/react-table",
-      "file_type": "code",
-      "norm_label": "@tanstack/react-table",
-      "source_file": "frontend/package.json",
-      "source_location": "L15"
-    },
-    {
-      "id": "tanstack_react_table",
-      "label": "@tanstack/react-table",
-      "_origin": "ast",
-      "community": 137,
-      "community_name": "@tanstack/react-table",
-      "file_type": "concept",
-      "norm_label": "@tanstack/react-table",
-      "source_file": "frontend/package.json",
-      "source_location": "L15"
-    },
-    {
-      "id": "frontend_package_dependencies_tiptap_core",
-      "label": "@tiptap/core",
-      "_origin": "ast",
-      "community": 138,
-      "community_name": "@tiptap/core",
-      "file_type": "code",
-      "norm_label": "@tiptap/core",
-      "source_file": "frontend/package.json",
-      "source_location": "L16"
-    },
-    {
-      "id": "frontend_package_json_tiptap_core",
-      "label": "@tiptap/core",
-      "_origin": "ast",
-      "community": 138,
-      "community_name": "@tiptap/core",
-      "file_type": "concept",
-      "norm_label": "@tiptap/core",
-      "source_file": "frontend/package.json",
-      "source_location": "L16"
-    },
-    {
-      "id": "frontend_package_dependencies_tiptap_extension_collaboration",
-      "label": "@tiptap/extension-collaboration",
-      "_origin": "ast",
-      "community": 139,
-      "community_name": "@tiptap/extension-collaboration",
-      "file_type": "code",
-      "norm_label": "@tiptap/extension-collaboration",
-      "source_file": "frontend/package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "tiptap_extension_collaboration",
-      "label": "@tiptap/extension-collaboration",
-      "_origin": "ast",
-      "community": 139,
-      "community_name": "@tiptap/extension-collaboration",
-      "file_type": "concept",
-      "norm_label": "@tiptap/extension-collaboration",
-      "source_file": "frontend/package.json",
-      "source_location": "L17"
-    },
-    {
       "id": "backend_package",
       "label": "backend/package.json",
       "_origin": "ast",
@@ -8455,94 +8367,6 @@
       "source_location": "L14"
     },
     {
-      "id": "frontend_package_dependencies_tiptap_extension_image",
-      "label": "@tiptap/extension-image",
-      "_origin": "ast",
-      "community": 140,
-      "community_name": "@tiptap/extension-image",
-      "file_type": "code",
-      "norm_label": "@tiptap/extension-image",
-      "source_file": "frontend/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "frontend_package_json_tiptap_extension_image",
-      "label": "@tiptap/extension-image",
-      "_origin": "ast",
-      "community": 140,
-      "community_name": "@tiptap/extension-image",
-      "file_type": "concept",
-      "norm_label": "@tiptap/extension-image",
-      "source_file": "frontend/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "frontend_package_dependencies_tiptap_extension_table",
-      "label": "@tiptap/extension-table",
-      "_origin": "ast",
-      "community": 141,
-      "community_name": "@tiptap/extension-table",
-      "file_type": "code",
-      "norm_label": "@tiptap/extension-table",
-      "source_file": "frontend/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "frontend_package_json_tiptap_extension_table",
-      "label": "@tiptap/extension-table",
-      "_origin": "ast",
-      "community": 141,
-      "community_name": "@tiptap/extension-table",
-      "file_type": "concept",
-      "norm_label": "@tiptap/extension-table",
-      "source_file": "frontend/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "frontend_package_dependencies_tiptap_starter_kit",
-      "label": "@tiptap/starter-kit",
-      "_origin": "ast",
-      "community": 142,
-      "community_name": "@tiptap/starter-kit",
-      "file_type": "code",
-      "norm_label": "@tiptap/starter-kit",
-      "source_file": "frontend/package.json",
-      "source_location": "L21"
-    },
-    {
-      "id": "frontend_package_json_tiptap_starter_kit",
-      "label": "@tiptap/starter-kit",
-      "_origin": "ast",
-      "community": 142,
-      "community_name": "@tiptap/starter-kit",
-      "file_type": "concept",
-      "norm_label": "@tiptap/starter-kit",
-      "source_file": "frontend/package.json",
-      "source_location": "L21"
-    },
-    {
-      "id": "frontend_package_dependencies_tw_animate_css",
-      "label": "tw-animate-css",
-      "_origin": "ast",
-      "community": 143,
-      "community_name": "tw-animate-css",
-      "file_type": "code",
-      "norm_label": "tw-animate-css",
-      "source_file": "frontend/package.json",
-      "source_location": "L33"
-    },
-    {
-      "id": "tw_animate_css",
-      "label": "tw-animate-css",
-      "_origin": "ast",
-      "community": 143,
-      "community_name": "tw-animate-css",
-      "file_type": "concept",
-      "norm_label": "tw-animate-css",
-      "source_file": "frontend/package.json",
-      "source_location": "L33"
-    },
-    {
       "id": "frontend_components",
       "label": "components.json",
       "_origin": "ast",
@@ -8785,17 +8609,6 @@
       "source_location": "L5"
     },
     {
-      "id": "frontend_src_components_collaborativeeditor",
-      "label": "CollaborativeEditor.tsx",
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "collaborativeeditor.tsx",
-      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "frontend_src_components_toolbars_bold",
       "label": "bold.tsx",
       "_origin": "ast",
@@ -8906,6 +8719,28 @@
       "source_location": "L14"
     },
     {
+      "id": "frontend_src_components_ui_badge",
+      "label": "badge.tsx",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "badge.tsx",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_components_ui_badge_badgevariants",
+      "label": "badgeVariants",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "badgevariants",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L7"
+    },
+    {
       "id": "frontend_src_components_ui_separator",
       "label": "separator.tsx",
       "_origin": "ast",
@@ -8914,17 +8749,6 @@
       "file_type": "code",
       "norm_label": "separator.tsx",
       "source_file": "frontend/src/components/ui/separator.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "frontend_src_dev_formulariologin",
-      "label": "FormularioLogin.tsx",
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "formulariologin.tsx",
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
       "source_location": "L1"
     },
     {
@@ -9500,17 +9324,6 @@
       "source_location": ""
     },
     {
-      "id": "frontend_src_app",
-      "label": "App.tsx",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "app.tsx",
-      "source_file": "frontend/src/App.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "frontend_src_components_admin_adminlayout",
       "label": "AdminLayout.tsx",
       "_origin": "ast",
@@ -9530,28 +9343,17 @@
       "file_type": "code",
       "norm_label": "enlaces",
       "source_file": "frontend/src/components/admin/AdminLayout.tsx",
-      "source_location": "L6"
+      "source_location": "L5"
     },
     {
-      "id": "frontend_src_dev_editorplayground",
-      "label": "EditorPlayground.tsx",
+      "id": "frontend_src_components_requireauth",
+      "label": "RequireAuth.tsx",
       "_origin": "ast",
       "community": 20,
       "community_name": "main.tsx",
       "file_type": "code",
-      "norm_label": "editorplayground.tsx",
-      "source_file": "frontend/src/dev/EditorPlayground.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "frontend_src_dev_loginplayground",
-      "label": "LoginPlayground.tsx",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "loginplayground.tsx",
-      "source_file": "frontend/src/dev/LoginPlayground.tsx",
+      "norm_label": "requireauth.tsx",
+      "source_file": "frontend/src/components/RequireAuth.tsx",
       "source_location": "L1"
     },
     {
@@ -9577,14 +9379,25 @@
       "source_location": "L22"
     },
     {
-      "id": "frontend_src_pages_busquedapage",
-      "label": "BusquedaPage.tsx",
+      "id": "frontend_src_pages_loginpage",
+      "label": "LoginPage.tsx",
       "_origin": "ast",
       "community": 20,
       "community_name": "main.tsx",
       "file_type": "code",
-      "norm_label": "busquedapage.tsx",
-      "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "norm_label": "loginpage.tsx",
+      "source_file": "frontend/src/pages/LoginPage.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_pages_salapage",
+      "label": "SalaPage.tsx",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "main.tsx",
+      "file_type": "code",
+      "norm_label": "salapage.tsx",
+      "source_file": "frontend/src/pages/SalaPage.tsx",
       "source_location": "L1"
     },
     {
@@ -10655,114 +10468,26 @@
       "source_location": "L1"
     },
     {
-      "id": "frontend_package",
-      "label": "frontend/package.json",
+      "id": "frontend_src_components_appshell",
+      "label": "AppShell.tsx",
       "_origin": "ast",
       "community": 33,
-      "community_name": "frontend/package.json",
+      "community_name": "AppShell.tsx",
       "file_type": "code",
-      "norm_label": "frontend/package.json",
-      "source_file": "frontend/package.json",
+      "norm_label": "appshell.tsx",
+      "source_file": "frontend/src/components/AppShell.tsx",
       "source_location": "L1"
     },
     {
-      "id": "frontend_package_name",
-      "label": "name",
+      "id": "frontend_src_components_appshell_enlaces",
+      "label": "ENLACES",
       "_origin": "ast",
       "community": 33,
-      "community_name": "frontend/package.json",
+      "community_name": "AppShell.tsx",
       "file_type": "code",
-      "norm_label": "name",
-      "source_file": "frontend/package.json",
-      "source_location": "L2"
-    },
-    {
-      "id": "frontend_package_private",
-      "label": "private",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "private",
-      "source_file": "frontend/package.json",
-      "source_location": "L3"
-    },
-    {
-      "id": "frontend_package_scripts",
-      "label": "scripts",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "scripts",
-      "source_file": "frontend/package.json",
-      "source_location": "L6"
-    },
-    {
-      "id": "frontend_package_scripts_build",
-      "label": "build",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "build",
-      "source_file": "frontend/package.json",
+      "norm_label": "enlaces",
+      "source_file": "frontend/src/components/AppShell.tsx",
       "source_location": "L8"
-    },
-    {
-      "id": "frontend_package_scripts_dev",
-      "label": "dev",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "dev",
-      "source_file": "frontend/package.json",
-      "source_location": "L7"
-    },
-    {
-      "id": "frontend_package_scripts_lint",
-      "label": "lint",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "lint",
-      "source_file": "frontend/package.json",
-      "source_location": "L9"
-    },
-    {
-      "id": "frontend_package_scripts_preview",
-      "label": "preview",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "preview",
-      "source_file": "frontend/package.json",
-      "source_location": "L10"
-    },
-    {
-      "id": "frontend_package_type",
-      "label": "type",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "type",
-      "source_file": "frontend/package.json",
-      "source_location": "L5"
-    },
-    {
-      "id": "frontend_package_version",
-      "label": "version",
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "frontend/package.json",
-      "file_type": "code",
-      "norm_label": "version",
-      "source_file": "frontend/package.json",
-      "source_location": "L4"
     },
     {
       "id": "frontend_src_pages_admin_adminusuariospage",
@@ -11876,6 +11601,17 @@
       "source_location": "L22"
     },
     {
+      "id": "frontend_package_dependencies_clsx",
+      "label": "clsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "clsx",
+      "source_file": "frontend/package.json",
+      "source_location": "L23"
+    },
+    {
       "id": "frontend_package_dependencies_fontsource_variable_inter",
       "label": "@fontsource-variable/inter",
       "_origin": "ast",
@@ -11909,6 +11645,17 @@
       "source_location": "L24"
     },
     {
+      "id": "frontend_package_dependencies_next_themes",
+      "label": "next-themes",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "next-themes",
+      "source_file": "frontend/package.json",
+      "source_location": "L25"
+    },
+    {
       "id": "frontend_package_dependencies_radix_ui",
       "label": "radix-ui",
       "_origin": "ast",
@@ -11918,6 +11665,28 @@
       "norm_label": "radix-ui",
       "source_file": "frontend/package.json",
       "source_location": "L26"
+    },
+    {
+      "id": "frontend_package_dependencies_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "react",
+      "source_file": "frontend/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "frontend_package_dependencies_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "react-dom",
+      "source_file": "frontend/package.json",
+      "source_location": "L28"
     },
     {
       "id": "frontend_package_dependencies_react_router_dom",
@@ -11931,6 +11700,28 @@
       "source_location": "L29"
     },
     {
+      "id": "frontend_package_dependencies_shadcn",
+      "label": "shadcn",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "shadcn",
+      "source_file": "frontend/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "frontend_package_dependencies_sonner",
+      "label": "sonner",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "sonner",
+      "source_file": "frontend/package.json",
+      "source_location": "L31"
+    },
+    {
       "id": "frontend_package_dependencies_tailwind_merge",
       "label": "tailwind-merge",
       "_origin": "ast",
@@ -11942,6 +11733,61 @@
       "source_location": "L32"
     },
     {
+      "id": "frontend_package_dependencies_tanstack_react_table",
+      "label": "@tanstack/react-table",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tanstack/react-table",
+      "source_file": "frontend/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "frontend_package_dependencies_tiptap_core",
+      "label": "@tiptap/core",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tiptap/core",
+      "source_file": "frontend/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "frontend_package_dependencies_tiptap_extension_collaboration",
+      "label": "@tiptap/extension-collaboration",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tiptap/extension-collaboration",
+      "source_file": "frontend/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "frontend_package_dependencies_tiptap_extension_image",
+      "label": "@tiptap/extension-image",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tiptap/extension-image",
+      "source_file": "frontend/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "frontend_package_dependencies_tiptap_extension_table",
+      "label": "@tiptap/extension-table",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tiptap/extension-table",
+      "source_file": "frontend/package.json",
+      "source_location": "L19"
+    },
+    {
       "id": "frontend_package_dependencies_tiptap_react",
       "label": "@tiptap/react",
       "_origin": "ast",
@@ -11951,6 +11797,28 @@
       "norm_label": "@tiptap/react",
       "source_file": "frontend/package.json",
       "source_location": "L20"
+    },
+    {
+      "id": "frontend_package_dependencies_tiptap_starter_kit",
+      "label": "@tiptap/starter-kit",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tiptap/starter-kit",
+      "source_file": "frontend/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "frontend_package_dependencies_tw_animate_css",
+      "label": "tw-animate-css",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "tw-animate-css",
+      "source_file": "frontend/package.json",
+      "source_location": "L33"
     },
     {
       "id": "frontend_package_dependencies_yjs",
@@ -11975,6 +11843,17 @@
       "source_location": "L22"
     },
     {
+      "id": "clsx",
+      "label": "clsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "clsx",
+      "source_file": "frontend/package.json",
+      "source_location": "L23"
+    },
+    {
       "id": "fontsource_variable_inter",
       "label": "@fontsource-variable/inter",
       "_origin": "ast",
@@ -11984,6 +11863,50 @@
       "norm_label": "@fontsource-variable/inter",
       "source_file": "frontend/package.json",
       "source_location": "L13"
+    },
+    {
+      "id": "frontend_package_json_tiptap_core",
+      "label": "@tiptap/core",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tiptap/core",
+      "source_file": "frontend/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "frontend_package_json_tiptap_extension_image",
+      "label": "@tiptap/extension-image",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tiptap/extension-image",
+      "source_file": "frontend/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "frontend_package_json_tiptap_extension_table",
+      "label": "@tiptap/extension-table",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tiptap/extension-table",
+      "source_file": "frontend/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "frontend_package_json_tiptap_starter_kit",
+      "label": "@tiptap/starter-kit",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tiptap/starter-kit",
+      "source_file": "frontend/package.json",
+      "source_location": "L21"
     },
     {
       "id": "frontend_package_json_yjs",
@@ -12019,6 +11942,17 @@
       "source_location": "L24"
     },
     {
+      "id": "next_themes",
+      "label": "next-themes",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "next-themes",
+      "source_file": "frontend/package.json",
+      "source_location": "L25"
+    },
+    {
       "id": "radix_ui",
       "label": "radix-ui",
       "_origin": "ast",
@@ -12028,6 +11962,28 @@
       "norm_label": "radix-ui",
       "source_file": "frontend/package.json",
       "source_location": "L26"
+    },
+    {
+      "id": "react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "react",
+      "source_file": "frontend/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "react-dom",
+      "source_file": "frontend/package.json",
+      "source_location": "L28"
     },
     {
       "id": "react_router_dom",
@@ -12041,6 +11997,28 @@
       "source_location": "L29"
     },
     {
+      "id": "shadcn",
+      "label": "shadcn",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "shadcn",
+      "source_file": "frontend/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "sonner",
+      "label": "sonner",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "sonner",
+      "source_file": "frontend/package.json",
+      "source_location": "L31"
+    },
+    {
       "id": "tailwind_merge",
       "label": "tailwind-merge",
       "_origin": "ast",
@@ -12052,6 +12030,28 @@
       "source_location": "L32"
     },
     {
+      "id": "tanstack_react_table",
+      "label": "@tanstack/react-table",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tanstack/react-table",
+      "source_file": "frontend/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "tiptap_extension_collaboration",
+      "label": "@tiptap/extension-collaboration",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "@tiptap/extension-collaboration",
+      "source_file": "frontend/package.json",
+      "source_location": "L17"
+    },
+    {
       "id": "tiptap_react",
       "label": "@tiptap/react",
       "_origin": "ast",
@@ -12061,6 +12061,17 @@
       "norm_label": "@tiptap/react",
       "source_file": "frontend/package.json",
       "source_location": "L20"
+    },
+    {
+      "id": "tw_animate_css",
+      "label": "tw-animate-css",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "dependencies",
+      "file_type": "concept",
+      "norm_label": "tw-animate-css",
+      "source_file": "frontend/package.json",
+      "source_location": "L33"
     },
     {
       "id": "backend_app_providers_appserviceprovider",
@@ -12228,14 +12239,14 @@
       "source_location": "L1"
     },
     {
-      "id": "frontend_src_pages_salapage",
-      "label": "SalaPage.tsx",
+      "id": "frontend_src_components_collaborativeeditor",
+      "label": "CollaborativeEditor.tsx",
       "_origin": "ast",
       "community": 56,
-      "community_name": "SalaPage.tsx",
+      "community_name": "CollaborativeEditor.tsx",
       "file_type": "code",
-      "norm_label": "salapage.tsx",
-      "source_file": "frontend/src/pages/SalaPage.tsx",
+      "norm_label": "collaborativeeditor.tsx",
+      "source_file": "frontend/src/components/CollaborativeEditor.tsx",
       "source_location": "L1"
     },
     {
@@ -13977,26 +13988,15 @@
       "source_location": "L1"
     },
     {
-      "id": "frontend_src_components_ui_badge",
-      "label": "badge.tsx",
+      "id": "frontend_src_pages_busquedapage",
+      "label": "BusquedaPage.tsx",
       "_origin": "ast",
       "community": 83,
-      "community_name": "badge.tsx",
+      "community_name": "BusquedaPage",
       "file_type": "code",
-      "norm_label": "badge.tsx",
-      "source_file": "frontend/src/components/ui/badge.tsx",
+      "norm_label": "busquedapage.tsx",
+      "source_file": "frontend/src/pages/BusquedaPage.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "frontend_src_components_ui_badge_badgevariants",
-      "label": "badgeVariants",
-      "_origin": "ast",
-      "community": 83,
-      "community_name": "badge.tsx",
-      "file_type": "code",
-      "norm_label": "badgevariants",
-      "source_file": "frontend/src/components/ui/badge.tsx",
-      "source_location": "L7"
     },
     {
       "id": "frontend_src_components_ui_button",
@@ -15824,7 +15824,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "backend/app/Http/Controllers/AutenticacionController.php",
-      "source_location": "L58",
+      "source_location": "L61",
       "weight": 1.0
     },
     {
@@ -19160,7 +19160,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L41",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -24613,7 +24613,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_app_app",
+      "target": "frontend_src_components_requireauth_requireauth",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24625,7 +24625,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_dev_editorplayground_editorplayground",
+      "target": "frontend_src_components_appshell_appshell",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -24637,7 +24637,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_dev_loginplayground_loginplayground",
+      "target": "frontend_src_pages_loginpage_loginpage",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25284,30 +25284,6 @@
       "weight": 1.0
     },
     {
-      "source": "frontend_src_dev_editorplayground",
-      "target": "ref_react",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "frontend/src/dev/EditorPlayground.tsx",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "frontend_src_dev_formulariologin",
-      "target": "ref_react",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
       "source": "frontend_src_hooks_usebloqueofila",
       "target": "ref_react",
       "relation": "imports_from",
@@ -25453,7 +25429,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_app",
+      "target": "frontend_src_components_requireauth",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25465,7 +25441,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_dev_editorplayground",
+      "target": "frontend_src_components_appshell",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25477,7 +25453,7 @@
     },
     {
       "source": "frontend_src_main",
-      "target": "frontend_src_dev_loginplayground",
+      "target": "frontend_src_pages_loginpage",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -25592,6 +25568,18 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "frontend/src/pages/BusquedaPage.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_pages_loginpage",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "frontend/src/pages/LoginPage.tsx",
       "source_location": "L1",
       "weight": 1.0
     },
@@ -26024,7 +26012,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "backend/app/Http/Controllers/AutenticacionController.php",
-      "source_location": "L56",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -27140,7 +27128,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "backend/app/Http/Controllers/AutenticacionController.php",
-      "source_location": "L56",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -31937,17 +31925,6 @@
       "weight": 1.0
     },
     {
-      "source": "frontend_src_app",
-      "target": "frontend_src_app_app",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/App.tsx",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
       "source": "frontend_src_components_admin_adminlayout",
       "target": "frontend_src_components_admin_adminlayout_adminlayout",
       "relation": "contains",
@@ -31955,7 +31932,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/components/admin/AdminLayout.tsx",
-      "source_location": "L16",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -31966,7 +31943,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/components/admin/AdminLayout.tsx",
-      "source_location": "L6",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_appshell",
+      "target": "frontend_src_components_appshell_appshell",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/AppShell.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_appshell",
+      "target": "frontend_src_components_appshell_enlaces",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/AppShell.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_appshell_appshell",
+      "target": "frontend_src_components_appshell_appshell_cerrarsesion",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/AppShell.tsx",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -32055,6 +32065,17 @@
       "confidence_score": 1.0,
       "source_file": "frontend/src/components/ConfirmDialog.tsx",
       "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_requireauth",
+      "target": "frontend_src_components_requireauth_requireauth",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/RequireAuth.tsx",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -33026,50 +33047,6 @@
       "weight": 1.0
     },
     {
-      "source": "frontend_src_dev_editorplayground",
-      "target": "frontend_src_dev_editorplayground_editorplayground",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/dev/EditorPlayground.tsx",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "frontend_src_dev_formulariologin",
-      "target": "frontend_src_dev_formulariologin_formulariologin",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "frontend_src_dev_formulariologin_formulariologin",
-      "target": "frontend_src_dev_formulariologin_formulariologin_enviar",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/dev/FormularioLogin.tsx",
-      "source_location": "L15",
-      "weight": 1.0
-    },
-    {
-      "source": "frontend_src_dev_loginplayground",
-      "target": "frontend_src_dev_loginplayground_loginplayground",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/dev/LoginPlayground.tsx",
-      "source_location": "L9",
-      "weight": 1.0
-    },
-    {
       "source": "frontend_src_hooks_usebloqueofila",
       "target": "frontend_src_hooks_usebloqueofila_usebloqueofila",
       "relation": "contains",
@@ -33653,6 +33630,28 @@
       "weight": 1.0
     },
     {
+      "source": "frontend_src_pages_loginpage",
+      "target": "frontend_src_pages_loginpage_loginpage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/LoginPage.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_pages_loginpage_loginpage",
+      "target": "frontend_src_pages_loginpage_loginpage_enviar",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/LoginPage.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
       "source": "frontend_src_pages_salapage",
       "target": "frontend_src_pages_salapage_rutasala",
       "relation": "contains",
@@ -33682,7 +33681,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L14",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -33693,7 +33692,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/pages/SesionesPage.tsx",
-      "source_location": "L19",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -36267,7 +36266,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "backend/app/Http/Controllers/AutenticacionController.php",
-      "source_location": "L56",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -39222,5 +39221,5 @@
       "source_file": "claude.md"
     }
   ],
-  "built_at_commit": "28b4d8613cd23a0b41afe27bf2d0ffd686344d47"
+  "built_at_commit": "1795928113229a148910d34fb15c09ce46c59424"
 }

@@ -1,22 +1,22 @@
 # Graph Report - docket-live  (2026-08-30)
 
 ## Corpus Check
-- 221 files · ~63,211 words
+- 223 files · ~64,610 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1303 nodes · 2076 edges · 131 communities (101 shown, 30 thin omitted)
+- 1321 nodes · 2103 edges · 134 communities (106 shown, 28 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 46 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `17959281`
+- Built from commit: `e31c62d6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - filas.js
-- Illuminate\Broadcasting\InteractsWithSockets
+- PuntoController.php
 - Illuminate\Database\Migrations\Migration
 - What You Must Do When Invoked
 - composer.json
@@ -28,7 +28,7 @@
 - devDependencies
 - scripts
 - Illuminate\Http\JsonResponse
-- PuntoResource
+- Sesion
 - devDependencies
 - components.json
 - react
@@ -41,13 +41,13 @@
 - PuntoController
 - asistente.js
 - Illuminate\Http\Request
-- .crearPunto
+- Runbook de despliegue — Puntos de Sala
 - CerrarSesionSemanal.php
-- SeccionResource
+- SeccionController
 - compilerOptions
 - AdminSeccionesPage
 - api-types.ts
-- AppShell.tsx
+- GeneracionWordController.php
 - AdminUsuariosPage
 - generar_word.py
 - server.ts
@@ -60,7 +60,7 @@
 - FilaEditable.tsx
 - plugins
 - useBloqueoFila
-- AdminBloqueosPage
+- require
 - ConfirmDialog.tsx
 - AppServiceProvider
 - Buscador
@@ -80,7 +80,7 @@
 - graphify reference: add a URL and watch a folder
 - graphify reference: commit hook and native CLAUDE.md integration
 - graphify reference: incremental update and cluster-only
-- SesionesPage.tsx
+- require-dev
 - SeccionTexto.tsx
 - PuntoTexto.tsx
 - api.ts
@@ -89,15 +89,15 @@
 - sala/partials/seccion-tabla.blade.php
 - sala/partials/seccion-texto.blade.php
 - _punto-sierju-solo-lectura.blade.php
-- image-toolbar.tsx
+- setup
 - graphify reference: GitHub clone and cross-repo merge
 - graphify reference: transcribe video and audio
 - SeccionTabla.tsx
 - SesionNavegacion.tsx
-- BusquedaPage
-- button.tsx
+- config
+- BloqueoController.php
 - data-table.tsx
-- toggle.tsx
+- psr-4
 - collaborative-editor.ts
 - frontend/tsconfig.json
 - app.blade.php
@@ -107,6 +107,9 @@
 - extraction-spec.md
 - _fila-editable.blade.php
 - sesiones/partials/seccion-texto.blade.php
+- post-create-project-cmd
+- extra
+- badge.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `Punto` - 60 edges
@@ -140,15 +143,15 @@
 - **New Collaborative Editing Stack (React + shadcn/ui + Yjs/Hocuspocus)** — migracion_migration_plan_react_frontend_decision, migracion_migration_plan_shadcn_ui_decision, migracion_migration_plan_yjs_tiptap_collaboration, migracion_migration_plan_hocuspocus [EXTRACTED 1.00]
 - **Sistema de Captura Relational Data Model** — claude_md_sistema_captura_spec_sesion, claude_md_sistema_captura_spec_punto, claude_md_sistema_captura_spec_puntofila, claude_md_sistema_captura_spec_seccion, claude_md_sistema_captura_spec_despacho, claude_md_sistema_captura_spec_usuario [EXTRACTED 1.00]
 
-## Communities (131 total, 30 thin omitted)
+## Communities (134 total, 28 thin omitted)
 
 ### Community 0 - "filas.js"
 Cohesion: 0.07
 Nodes (54): estaEditandoAlgo(), iniciarTiempoRealSiAplica(), confirmarAccion(), crearModal(), inicializarConfirmaciones(), crearEditorPunto(), insertarImagenDesdeArchivo(), subirImagen() (+46 more)
 
-### Community 1 - "Illuminate\Broadcasting\InteractsWithSockets"
-Cohesion: 0.07
-Nodes (12): FilaEliminada, FilaGuardada, FilasReordenadas, PuntoBloqueado, PuntoEliminado, PuntoGuardado, PuntoLiberado, PuntosReordenados (+4 more)
+### Community 1 - "PuntoController.php"
+Cohesion: 0.06
+Nodes (18): FilaEliminada, FilaGuardada, FilasReordenadas, PuntoBloqueado, PuntoEliminado, PuntoGuardado, PuntoLiberado, PuntosReordenados (+10 more)
 
 ### Community 2 - "Illuminate\Database\Migrations\Migration"
 Cohesion: 0.06
@@ -159,8 +162,8 @@ Cohesion: 0.06
 Nodes (45): graphify Skill Activation Rule, graphify Project Rule (docket-live CLAUDE.md), graphify add & --watch Reference, graphify Extra Exports & Benchmark Reference, graphify Extraction Subagent Prompt Spec, graphify GitHub Clone & Cross-repo Merge Reference, graphify Commit Hook & CLAUDE.md Integration Reference, graphify Query/Path/Explain Reference (+37 more)
 
 ### Community 4 - "composer.json"
-Cohesion: 0.04
-Nodes (44): pestphp/pest-plugin, php-http/discovery, autoload, autoload-dev, psr-4, psr-4, config, allow-plugins (+36 more)
+Cohesion: 0.14
+Nodes (13): autoload-dev, psr-4, description, keywords, license, minimum-stability, name, prefer-stable (+5 more)
 
 ### Community 5 - "dependencies"
 Cohesion: 0.04
@@ -175,8 +178,8 @@ Cohesion: 0.05
 Nodes (40): dotenv, happy-dom, dependencies, dotenv, happy-dom, @hocuspocus/server, @hocuspocus/transformer, jsonwebtoken (+32 more)
 
 ### Community 8 - "Punto"
-Cohesion: 0.05
-Nodes (26): App\Http\Controllers\Concerns\ValidaSesionYDespacho, datosNavegacionSesiones(), autorizarNoBloqueadoPorOtro(), autorizarPermisoEscritura(), despachoDelUsuario(), sesionAbiertaOFalla(), GeneracionWordController, PuntoFilaController (+18 more)
+Cohesion: 0.15
+Nodes (6): PuntoFilaController, Punto, PuntoFila, Seccion, PuntoSalaDemoSeeder, Illuminate\Support\Facades\Cache
 
 ### Community 9 - "Punto (model)"
 Cohesion: 0.07
@@ -187,16 +190,16 @@ Cohesion: 0.07
 Nodes (28): devDependencies, oxlint, tailwindcss, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, typescript (+20 more)
 
 ### Community 11 - "scripts"
-Cohesion: 0.08
-Nodes (26): scripts, dev, post-autoload-dump, post-create-project-cmd, post-root-package-install, post-update-cmd, pre-package-uninstall, setup (+18 more)
+Cohesion: 0.14
+Nodes (14): scripts, dev, post-autoload-dump, post-update-cmd, pre-package-uninstall, test, Composer\\Config::disableProcessTimeout, Illuminate\\Foundation\\ComposerScripts::postAutoloadDump (+6 more)
 
 ### Community 12 - "Illuminate\Http\JsonResponse"
-Cohesion: 0.15
-Nodes (9): AuditoriaController, BloqueoAdminController, SesionAdminController, PuntoColaboracionController, BloqueoController, Controller, SesionResource, Illuminate\Http\JsonResponse (+1 more)
+Cohesion: 0.13
+Nodes (9): AuditoriaController, BloqueoAdminController, DespachoController, PuntoColaboracionController, AutenticacionController, BusquedaController, Controller, Illuminate\Http\JsonResponse (+1 more)
 
-### Community 13 - "PuntoResource"
-Cohesion: 0.27
-Nodes (4): App\Http\Controllers\Concerns\NavegaSesiones, SalaController, SesionController, PuntoResource
+### Community 13 - "Sesion"
+Cohesion: 0.15
+Nodes (9): App\Http\Controllers\Concerns\NavegaSesiones, SesionAdminController, datosNavegacionSesiones(), SalaController, SesionController, SeccionResource, SesionResource, Sesion (+1 more)
 
 ### Community 14 - "devDependencies"
 Cohesion: 0.06
@@ -207,52 +210,48 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 16 - "react"
-Cohesion: 0.11
-Nodes (9): BoldToolbar, ItalicToolbar, RedoToolbar, TableToolbar, UndoToolbar, Badge(), badgeVariants, EstadoUsuarioActual (+1 more)
+Cohesion: 0.09
+Nodes (13): BoldToolbar, ImageToolbar, subirImagen(), ItalicToolbar, RedoToolbar, TableToolbar, UndoToolbar, Button() (+5 more)
 
 ### Community 17 - "Recuperador"
 Cohesion: 0.28
 Nodes (4): AsistenteController, Recuperador, Illuminate\Support\Collection, Illuminate\Support\Facades\Http
 
 ### Community 18 - "bootstrap/app.php"
-Cohesion: 0.18
-Nodes (10): AsegurarEsAdmin, AsegurarSecretoInterno, AsegurarUsuarioActivo, Closure, Illuminate\Foundation\Application, Illuminate\Foundation\Configuration\Exceptions, Illuminate\Foundation\Configuration\Middleware, Illuminate\Support\Facades\Auth (+2 more)
+Cohesion: 0.16
+Nodes (11): AgregarCabecerasDeSeguridad, AsegurarEsAdmin, AsegurarSecretoInterno, AsegurarUsuarioActivo, Closure, Illuminate\Foundation\Application, Illuminate\Foundation\Configuration\Exceptions, Illuminate\Foundation\Configuration\Middleware (+3 more)
 
 ### Community 19 - "Despacho"
-Cohesion: 0.08
-Nodes (15): DespachoController, Despacho, DespachoFactory, static, static, UsuarioFactory, DatabaseSeeder, DespachoSeeder (+7 more)
+Cohesion: 0.05
+Nodes (19): Despacho, DespachoFactory, static, static, UsuarioFactory, DatabaseSeeder, DespachoSeeder, SeccionDespachoSeeder (+11 more)
 
 ### Community 20 - "main.tsx"
-Cohesion: 0.19
-Nodes (6): AdminLayout(), ENLACES, RequireAuth(), router, LoginPage(), SalaPage()
+Cohesion: 0.09
+Nodes (15): AdminLayout(), ENLACES, AppShell(), ENLACES, RequireAuth(), router, AdminBloqueosPage(), cargar() (+7 more)
 
 ### Community 21 - "compilerOptions"
 Cohesion: 0.10
 Nodes (19): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+11 more)
 
 ### Community 22 - "Usuario"
-Cohesion: 0.16
-Nodes (7): UsuarioController, AutenticacionController, UsuarioResource, Usuario, Illuminate\Foundation\Auth\User, Illuminate\Support\Facades\Hash, Illuminate\Validation\ValidationException
-
-### Community 23 - "PuntoController"
-Cohesion: 0.25
-Nodes (4): PuntoController, SanitizadorHtml, HTMLPurifier, HTMLPurifier_Config
+Cohesion: 0.08
+Nodes (15): UsuarioController, autorizarNoBloqueadoPorOtro(), autorizarPermisoEscritura(), despachoDelUsuario(), sesionAbiertaOFalla(), UsuarioResource, Usuario, ExampleTest (+7 more)
 
 ### Community 24 - "asistente.js"
 Cohesion: 0.33
 Nodes (15): borrarEstado(), crearCajaPregunta(), crearElemento(), crearFuenteEnlace(), enviarPregunta(), estadoVacio(), formatearTranscurrido(), guardarEstado() (+7 more)
 
 ### Community 26 - "Illuminate\Http\Request"
-Cohesion: 0.25
-Nodes (3): DespachoResource, Illuminate\Http\Request, Illuminate\Http\Resources\Json\JsonResource
+Cohesion: 0.27
+Nodes (4): DespachoResource, PuntoFilaResource, Illuminate\Http\Request, Illuminate\Http\Resources\Json\JsonResource
 
-### Community 27 - ".crearPunto"
-Cohesion: 0.21
-Nodes (5): ExampleTest, PuntoColaboracionTest, TestCase, Illuminate\Foundation\Testing\RefreshDatabase, Illuminate\Foundation\Testing\TestCase
+### Community 27 - "Runbook de despliegue — Puntos de Sala"
+Cohesion: 0.17
+Nodes (11): Accesibilidad (NTC 5854) — qué se hizo en esta fase, Arquitectura, Arranque, Backend (`backend/.env`, plantilla en `backend/.env.example`), Checklist pre-despliegue, Frontend (`frontend/.env`, build-time — Vite las incrusta en el bundle), Go-live checklist (depende del entorno real — no se puede cerrar desde este repo), Hocuspocus (`hocuspocus/.env` o variables de entorno del contenedor) (+3 more)
 
 ### Community 28 - "CerrarSesionSemanal.php"
-Cohesion: 0.22
-Nodes (7): CerrarSesionSemanal, Illuminate\Console\Attributes\Description, Illuminate\Console\Attributes\Signature, Illuminate\Console\Command, Illuminate\Foundation\Inspiring, Illuminate\Support\Facades\Artisan, Illuminate\Support\Facades\Schedule
+Cohesion: 0.15
+Nodes (8): CerrarSesionSemanal, Illuminate\Console\Attributes\Description, Illuminate\Console\Attributes\Signature, Illuminate\Console\Command, Illuminate\Foundation\Inspiring, Illuminate\Support\Facades\Artisan, Illuminate\Support\Facades\DB, Illuminate\Support\Facades\Schedule
 
 ### Community 30 - "compilerOptions"
 Cohesion: 0.12
@@ -265,6 +264,10 @@ Nodes (7): AdminSeccionesPage(), cargar(), eliminar(), guardar(), FORM_VACIO, Fo
 ### Community 32 - "api-types.ts"
 Cohesion: 0.12
 Nodes (15): AuditoriaPunto, BloqueoAdmin, ColumnasTabla, ColumnaTabla, ConfigTabla, Despacho, Navegacion, Punto (+7 more)
+
+### Community 33 - "GeneracionWordController.php"
+Cohesion: 0.36
+Nodes (4): GeneracionWordController, Illuminate\Support\Facades\File, Illuminate\Support\Facades\Process, Symfony\Component\HttpFoundation\BinaryFileResponse
 
 ### Community 34 - "AdminUsuariosPage"
 Cohesion: 0.27
@@ -310,9 +313,9 @@ Nodes (8): plugins, rules, react/only-export-components, react/rules-of-hooks, $
 Cohesion: 0.46
 Nodes (7): useBloqueoFila(), detenerHeartbeat(), encolar(), liberar(), manejarDesenfoque(), manejarFoco(), tomar()
 
-### Community 48 - "AdminBloqueosPage"
-Cohesion: 0.67
-Nodes (3): AdminBloqueosPage(), cargar(), liberar()
+### Community 48 - "require"
+Cohesion: 0.25
+Nodes (8): require, ezyang/htmlpurifier, firebase/php-jwt, laravel/framework, laravel/reverb, laravel/sanctum, laravel/tinker, php
 
 ### Community 49 - "ConfirmDialog.tsx"
 Cohesion: 0.29
@@ -362,6 +365,10 @@ Nodes (3): For git commit hook, For native CLAUDE.md integration, graphify refer
 Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
+### Community 69 - "require-dev"
+Cohesion: 0.25
+Nodes (8): require-dev, fakerphp/faker, laravel/pail, laravel/pao, laravel/pint, mockery/mockery, nunomaduro/collision, phpunit/phpunit
+
 ### Community 70 - "SeccionTexto.tsx"
 Cohesion: 0.67
 Nodes (3): agruparPorDespacho(), SeccionTexto(), SeccionTextoProps
@@ -378,9 +385,17 @@ Nodes (3): COLOR_DEFECTO, COLORES_POR_CODIGO, coloresDespacho
 Cohesion: 0.40
 Nodes (4): partials._asistente-flotante, partials._navegacion-sesiones, sala.partials.seccion-tabla, sala.partials.seccion-texto
 
-### Community 83 - "BusquedaPage"
-Cohesion: 0.67
-Nodes (3): BusquedaPage(), buscar(), enviar()
+### Community 78 - "setup"
+Cohesion: 0.25
+Nodes (8): post-root-package-install, setup, composer install, npm install --ignore-scripts, npm run build, @php artisan key:generate, @php artisan migrate --force, @php -r \"file_exists('.env') || copy('.env.example', '.env');\
+
+### Community 83 - "config"
+Cohesion: 0.29
+Nodes (7): pestphp/pest-plugin, php-http/discovery, config, allow-plugins, optimize-autoloader, preferred-install, sort-packages
+
+### Community 86 - "psr-4"
+Cohesion: 0.40
+Nodes (5): autoload, psr-4, App\\, Database\\Factories\\, Database\\Seeders\\
 
 ### Community 90 - "activa.blade.php"
 Cohesion: 0.50
@@ -390,29 +405,37 @@ Nodes (3): partials._navegacion-sesiones, sesiones.partials.seccion-tabla, sesio
 Cohesion: 0.50
 Nodes (3): sesiones.partials._punto-editable, sesiones.partials._punto-sierju-editable, sesiones.partials._punto-sierju-solo-lectura
 
+### Community 131 - "post-create-project-cmd"
+Cohesion: 0.50
+Nodes (4): post-create-project-cmd, @php artisan key:generate --ansi, @php artisan migrate --graceful --ansi, @php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\
+
+### Community 132 - "extra"
+Cohesion: 0.67
+Nodes (3): extra, laravel, dont-discover
+
 ## Ambiguous Edges - Review These
 - `Frontend Favicon - abstract purple/blue gem mark` → `Institutional Visual Redesign (blue/gray, discards stone/amber)`  [AMBIGUOUS]
   frontend/public/favicon.svg · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **336 isolated node(s):** `$schema`, `name`, `type`, `description`, `laravel` (+331 more)
+- **345 isolated node(s):** `$schema`, `name`, `type`, `description`, `laravel` (+340 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **What is the exact relationship between `Frontend Favicon - abstract purple/blue gem mark` and `Institutional Visual Redesign (blue/gray, discards stone/amber)`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
-- **Why does `Punto` connect `Punto` to `Illuminate\Database\Migrations\Migration`, `Illuminate\Http\JsonResponse`, `PuntoResource`, `Recuperador`, `PuntoController`, `.crearPunto`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **Why does `react` connect `react` to `main.tsx`, `dropdown-menu.tsx`, `AdminSeccionesPage`, `AdminUsuariosPage`, `AdminDespachosPage`, `AdminSesionesPage`, `dialog.tsx`, `AdminAuditoriaPage`, `FilaEditable.tsx`, `table.tsx`, `plugins`, `useBloqueoFila`, `AdminBloqueosPage`, `ConfirmDialog.tsx`, `SeccionTextoEditable.tsx`, `toolbar-provider.tsx`, `useReordenableDragDrop`, `CollaborativeEditor.tsx`, `PuntoSierju.tsx`, `SeccionTablaEditable.tsx`, `tooltip.tsx`, `SesionesPage.tsx`, `PuntoTexto.tsx`, `image-toolbar.tsx`, `BusquedaPage`, `button.tsx`, `toggle.tsx`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
-- **Why does `Sesion` connect `Punto` to `Illuminate\Http\JsonResponse`, `PuntoResource`, `Despacho`, `.crearPunto`, `CerrarSesionSemanal.php`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+- **Why does `Punto` connect `Punto` to `GeneracionWordController.php`, `PuntoController.php`, `Illuminate\Database\Migrations\Migration`, `Illuminate\Http\JsonResponse`, `Sesion`, `Recuperador`, `Despacho`, `BloqueoController.php`, `Usuario`, `PuntoController`?**
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `badge.tsx`, `main.tsx`, `dropdown-menu.tsx`, `AdminSeccionesPage`, `AdminUsuariosPage`, `AdminDespachosPage`, `AdminSesionesPage`, `dialog.tsx`, `AdminAuditoriaPage`, `FilaEditable.tsx`, `table.tsx`, `plugins`, `useBloqueoFila`, `ConfirmDialog.tsx`, `SeccionTextoEditable.tsx`, `toolbar-provider.tsx`, `useReordenableDragDrop`, `CollaborativeEditor.tsx`, `PuntoSierju.tsx`, `SeccionTablaEditable.tsx`, `tooltip.tsx`, `PuntoTexto.tsx`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
+- **Why does `Sesion` connect `Sesion` to `GeneracionWordController.php`, `Punto`, `Illuminate\Http\JsonResponse`, `Despacho`, `Usuario`, `CerrarSesionSemanal.php`?**
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **What connects `$schema`, `name`, `type` to the rest of the system?**
-  _336 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _345 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `filas.js` be split into smaller, more focused modules?**
   _Cohesion score 0.07319347319347319 - nodes in this community are weakly interconnected._
-- **Should `Illuminate\Broadcasting\InteractsWithSockets` be split into smaller, more focused modules?**
-  _Cohesion score 0.07239819004524888 - nodes in this community are weakly interconnected._
+- **Should `PuntoController.php` be split into smaller, more focused modules?**
+  _Cohesion score 0.059562841530054644 - nodes in this community are weakly interconnected._

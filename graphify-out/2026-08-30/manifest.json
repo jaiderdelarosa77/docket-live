@@ -180,10 +180,10 @@
     "semantic_hash": "e353055e1bf0ca8d66950a947b129ddc"
   },
   "backend/app/Http/Controllers/AutenticacionController.php": {
-    "mtime": 1788062251.152235,
-    "seen": 1788062816.1931224,
-    "ast_hash": "6d5b6f9943eb3d2820236ad8c0c7547f",
-    "semantic_hash": "6d5b6f9943eb3d2820236ad8c0c7547f"
+    "mtime": 1788096523.6753738,
+    "seen": 1788096632.100276,
+    "ast_hash": "64e0c3b65fc11d99d0104e6931a5091e",
+    "semantic_hash": ""
   },
   "backend/app/Http/Controllers/BloqueoController.php": {
     "mtime": 1787698465.7186017,
@@ -905,12 +905,6 @@
     "ast_hash": "4e5a49d9f9b29894c93f0a766fd7bd71",
     "semantic_hash": "4e5a49d9f9b29894c93f0a766fd7bd71"
   },
-  "frontend/src/App.tsx": {
-    "mtime": 1788060966.2479744,
-    "seen": 1788061709.2925315,
-    "ast_hash": "19dc771b5d9e121421ed4dfffe5ef241",
-    "semantic_hash": "19dc771b5d9e121421ed4dfffe5ef241"
-  },
   "frontend/src/components/ui/button.tsx": {
     "mtime": 1788060908.9196396,
     "seen": 1788061709.292533,
@@ -924,9 +918,9 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "frontend/src/main.tsx": {
-    "mtime": 1788095344.2328997,
-    "seen": 1788095734.9799976,
-    "ast_hash": "4357340424267a267273dca7c4f7c06c",
+    "mtime": 1788096247.8706675,
+    "seen": 1788096632.1010425,
+    "ast_hash": "80f196194a42ec9a1e2d58a250267fa4",
     "semantic_hash": ""
   },
   "frontend/tsconfig.app.json": {
@@ -1054,12 +1048,6 @@
     "seen": 1788091937.959238,
     "ast_hash": "43f985b6f7c2a57a339702edd5a61511",
     "semantic_hash": "43f985b6f7c2a57a339702edd5a61511"
-  },
-  "frontend/src/dev/EditorPlayground.tsx": {
-    "mtime": 1788092642.434061,
-    "seen": 1788093334.9400377,
-    "ast_hash": "371ace90fd5e386da89a2f51e4066fc2",
-    "semantic_hash": "371ace90fd5e386da89a2f51e4066fc2"
   },
   "frontend/src/lib/api.ts": {
     "mtime": 1788095212.423515,
@@ -1217,18 +1205,6 @@
     "ast_hash": "6b27e3b3ee5e429cb2f5a01429070fe7",
     "semantic_hash": "6b27e3b3ee5e429cb2f5a01429070fe7"
   },
-  "frontend/src/dev/FormularioLogin.tsx": {
-    "mtime": 1788092626.8372629,
-    "seen": 1788093334.9400384,
-    "ast_hash": "40294dd11f22d2f13d2da7649944ba74",
-    "semantic_hash": "40294dd11f22d2f13d2da7649944ba74"
-  },
-  "frontend/src/dev/LoginPlayground.tsx": {
-    "mtime": 1788092630.9194715,
-    "seen": 1788093334.9400392,
-    "ast_hash": "94a9a43607285035f1aabedf077087c7",
-    "semantic_hash": "94a9a43607285035f1aabedf077087c7"
-  },
   "frontend/src/lib/api-types.ts": {
     "mtime": 1788095177.2623348,
     "seen": 1788095734.9799771,
@@ -1308,21 +1284,21 @@
     "semantic_hash": "ca1eca6d796eba57680b7e81ceda216e"
   },
   "frontend/src/pages/BusquedaPage.tsx": {
-    "mtime": 1788094107.6148686,
-    "seen": 1788094506.4872644,
-    "ast_hash": "24ffd502793ac90c788975f027c4531b",
-    "semantic_hash": "24ffd502793ac90c788975f027c4531b"
+    "mtime": 1788096323.0124197,
+    "seen": 1788096632.1010458,
+    "ast_hash": "61589a7a7d16a3f54edb4ce43f6cce1f",
+    "semantic_hash": ""
   },
   "frontend/src/pages/SesionesPage.tsx": {
-    "mtime": 1788094026.7508028,
-    "seen": 1788094506.4872696,
-    "ast_hash": "b968d643c23bec45bb3f45fd8df17c34",
-    "semantic_hash": "b968d643c23bec45bb3f45fd8df17c34"
+    "mtime": 1788096292.4042797,
+    "seen": 1788096632.101059,
+    "ast_hash": "693ea07e9d8fbb794a12d3b83b9ec0c7",
+    "semantic_hash": ""
   },
   "frontend/src/components/admin/AdminLayout.tsx": {
-    "mtime": 1788095193.0008638,
-    "seen": 1788095734.9798903,
-    "ast_hash": "3f4e7052b3e05e543dc6bb43b39cb5e9",
+    "mtime": 1788096319.7215087,
+    "seen": 1788096632.100883,
+    "ast_hash": "3b7fab6f30ce5869595a22e1d8c36485",
     "semantic_hash": ""
   },
   "frontend/src/pages/admin/AdminAuditoriaPage.tsx": {
@@ -1359,6 +1335,24 @@
     "mtime": 1788095288.0070367,
     "seen": 1788095734.9800215,
     "ast_hash": "3aa4a5269c2cb473e53011c48bbebb63",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/AppShell.tsx": {
+    "mtime": 1788096205.8481376,
+    "seen": 1788096632.1008596,
+    "ast_hash": "17dd33cc7c36b9e97cc34680c5bd352a",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/RequireAuth.tsx": {
+    "mtime": 1788096187.1108468,
+    "seen": 1788096632.1008782,
+    "ast_hash": "87eeebf6a05dd6563227e62e2230834a",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/LoginPage.tsx": {
+    "mtime": 1788096235.0470989,
+    "seen": 1788096632.10105,
+    "ast_hash": "cf897d8508b99905ad6b375730efe05a",
     "semantic_hash": ""
   }
 }

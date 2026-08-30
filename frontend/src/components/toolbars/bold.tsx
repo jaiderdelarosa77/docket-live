@@ -21,6 +21,7 @@ const BoldToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<typ
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Negrita"
 						className={cn(
 							"h-8 w-8",
 							editor?.isActive("bold") && "bg-accent",

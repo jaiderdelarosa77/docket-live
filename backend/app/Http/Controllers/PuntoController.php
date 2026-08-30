@@ -15,10 +15,32 @@ use Firebase\JWT\JWT;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
+use Throwable;
 
 class PuntoController extends Controller
 {
     use ValidaSesionYDespacho;
+
+    /**
+     * Los 4 métodos de este controlador ya hicieron commit (fuera de
+     * DB::transaction) antes de llegar aquí — si el broadcast falla (ej.
+     * Reverb caído), el punto ya quedó guardado en la BD. Antes esto tumbaba
+     * la petición con un 500 pese a que la operación sí tuvo éxito, y el
+     * cliente podía reintentar y duplicar el punto. Se registra el fallo y se
+     * deja que la respuesta 2xx ya ganada siga su curso; el usuario solo
+     * pierde la notificación en vivo a otros despachos, no su dato.
+     */
+    private function difundir(callable $emitirEvento): void
+    {
+        try {
+            $emitirEvento();
+        } catch (Throwable $excepcion) {
+            Log::warning('No se pudo difundir el evento de punto en tiempo real.', [
+                'excepcion' => $excepcion->getMessage(),
+            ]);
+        }
+    }
 
     public function store(Request $request): JsonResponse
     {
@@ -65,7 +87,7 @@ class PuntoController extends Controller
 
         $punto->setRelation('seccion', $seccion);
         $puntoSerializado = PuntoResource::make($punto)->resolve();
-        broadcast(new PuntoGuardado($sesion->id, $puntoSerializado, true))->toOthers();
+        $this->difundir(fn () => broadcast(new PuntoGuardado($sesion->id, $puntoSerializado, true))->toOthers());
 
         return response()->json([
             'punto' => $puntoSerializado,
@@ -103,7 +125,7 @@ class PuntoController extends Controller
         ]);
 
         $puntoSerializado = PuntoResource::make($punto)->resolve();
-        broadcast(new PuntoGuardado($punto->sesion_id, $puntoSerializado, false))->toOthers();
+        $this->difundir(fn () => broadcast(new PuntoGuardado($punto->sesion_id, $puntoSerializado, false))->toOthers());
 
         return response()->json([
             'punto' => $puntoSerializado,
@@ -144,7 +166,7 @@ class PuntoController extends Controller
         $restantes->each(fn ($p) => $p->setRelation('seccion', $seccion));
         $puntosSerializados = PuntoResource::collection($restantes)->resolve();
 
-        broadcast(new PuntoEliminado($sesionId, $seccionId, $despachoId, $punto->id, $puntosSerializados))->toOthers();
+        $this->difundir(fn () => broadcast(new PuntoEliminado($sesionId, $seccionId, $despachoId, $punto->id, $puntosSerializados))->toOthers());
 
         return response()->json([
             'puntos' => $puntosSerializados,
@@ -197,7 +219,7 @@ class PuntoController extends Controller
         $puntosOrdenados->each(fn ($p) => $p->setRelation('seccion', $seccion));
         $puntosSerializados = PuntoResource::collection($puntosOrdenados)->resolve();
 
-        broadcast(new PuntosReordenados($sesion->id, $seccion->id, $despachoId, $puntosSerializados))->toOthers();
+        $this->difundir(fn () => broadcast(new PuntosReordenados($sesion->id, $seccion->id, $despachoId, $puntosSerializados))->toOthers());
 
         return response()->json([
             'puntos' => $puntosSerializados,

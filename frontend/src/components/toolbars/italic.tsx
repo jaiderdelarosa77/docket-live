@@ -21,6 +21,7 @@ const ItalicToolbar = React.forwardRef<HTMLButtonElement, React.ComponentProps<t
 					<Button
 						variant="ghost"
 						size="icon"
+						aria-label="Cursiva"
 						className={cn(
 							"h-8 w-8",
 							editor?.isActive("italic") && "bg-accent",
