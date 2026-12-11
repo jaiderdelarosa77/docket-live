@@ -14,6 +14,7 @@ use App\Http\Controllers\BusquedaController;
 use App\Http\Controllers\GeneracionWordController;
 use App\Http\Controllers\PuntoController;
 use App\Http\Controllers\PuntoFilaController;
+use App\Http\Controllers\PuntoRevisionController;
 use App\Http\Controllers\SalaController;
 use App\Http\Controllers\SesionController;
 use Illuminate\Support\Facades\Route;
@@ -44,6 +45,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::put('/puntos/{punto}', [PuntoController::class, 'update'])->name('puntos.update');
     Route::delete('/puntos/{punto}', [PuntoController::class, 'destroy'])->name('puntos.destroy');
     Route::post('/puntos/{punto}/token-colaboracion', [PuntoController::class, 'tokenColaboracion'])->name('puntos.token-colaboracion');
+    Route::get('/puntos/{punto}/revisiones', [PuntoRevisionController::class, 'index'])->name('puntos.revisiones');
 
     Route::post('/secciones/{seccion}/filas', [PuntoFilaController::class, 'store'])->name('filas.store');
     Route::patch('/secciones/{seccion}/filas/reordenar', [PuntoFilaController::class, 'reordenar'])->name('filas.reordenar');

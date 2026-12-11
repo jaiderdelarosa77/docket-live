@@ -72,7 +72,7 @@ class GeneracionWordController extends Controller
 
                 return [
                     'nombre' => $despacho->nombre,
-                    'color' => $despacho->colorPalabra(),
+                    'codigo_despacho' => $despacho->codigo,
                     'puntos' => $puntosDelDespacho->map(fn ($punto) => [
                         'etiqueta' => $seccion->codigo.'.'.$punto->numero_orden,
                         'tipo_punto' => $punto->tipo_punto,
@@ -101,10 +101,7 @@ class GeneracionWordController extends Controller
     }
 
     /**
-     * Ya solo aplica a tabla_vigilancias (F.16): un Punto contenedor por
-     * despacho. tabla_sierju dejó de ser un tipo_contenido de Seccion — ahora
-     * es un tipo de Punto, mezclado dentro de las secciones de texto (ver
-     * construirSeccionTexto).
+     * Agrupa las filas de las secciones de tabla por despacho.
      */
     private function construirSeccionTabla(Sesion $sesion, Seccion $seccion): array
     {
@@ -123,13 +120,14 @@ class GeneracionWordController extends Controller
         $puntos = Punto::with(['despacho', 'filas' => fn ($query) => $query->orderBy('orden')])
             ->where('sesion_id', $sesion->id)
             ->where('seccion_id', $seccion->id)
+            ->orderBy('despacho_id')
             ->get();
 
         $bloques = $puntos
             ->filter(fn ($punto) => $punto->filas->isNotEmpty())
             ->map(fn ($punto) => [
                 'despacho' => $punto->despacho->nombre,
-                'color' => $punto->despacho->colorPalabra(),
+                'codigo_despacho' => $punto->despacho->codigo,
                 'filas' => $punto->filas->map(fn ($fila) => ['datos' => $fila->datos])->values(),
             ])
             ->values();

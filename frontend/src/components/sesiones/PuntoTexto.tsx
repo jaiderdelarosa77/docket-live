@@ -3,10 +3,11 @@ import { GripVertical, Trash2 } from 'lucide-react'
 import { apiFetch } from '@/lib/api'
 import { useConfirm } from '@/components/ConfirmDialog'
 import { CollaborativeEditor } from '@/components/CollaborativeEditor'
-import type { Punto } from '@/lib/api-types'
+import type { Punto, Usuario } from '@/lib/api-types'
 
 interface PuntoTextoProps {
   punto: Punto
+  usuario: Usuario
   colorTexto: string
   onEliminar: () => void
   onGripDragStart: () => void
@@ -23,6 +24,7 @@ interface PuntoTextoProps {
  */
 export function PuntoTexto({
   punto,
+  usuario,
   colorTexto,
   onEliminar,
   onGripDragStart,
@@ -86,7 +88,7 @@ export function PuntoTexto({
           <p className="mt-1 text-sm text-muted-foreground">Cargando editor…</p>
         ) : (
           <div className="mt-1.5">
-            <CollaborativeEditor puntoId={punto.id} token={token} />
+            <CollaborativeEditor puntoId={punto.id} token={token} usuario={usuario} />
           </div>
         )}
       </div>

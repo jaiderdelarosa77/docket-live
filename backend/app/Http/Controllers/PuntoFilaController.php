@@ -23,11 +23,8 @@ class PuntoFilaController extends Controller
     use ValidaSesionYDespacho;
 
     /**
-     * Filas de vigilancias judiciales (F.16): un Punto contenedor por
-     * despacho dentro de la misma Seccion, creado de forma perezosa aquí. No
-     * confundir con storeParaPunto(), que es para puntos SIERJU dentro de
-     * secciones de texto — F.16 sigue exactamente igual que antes, solo que
-     * ahora pasa por el permiso de seccion_despacho.
+     * Cada despacho tiene un punto contenedor por sección de tabla. Se crea
+     * al registrar la primera fila.
      */
     public function store(Request $request, Seccion $seccion): JsonResponse
     {
@@ -40,7 +37,7 @@ class PuntoFilaController extends Controller
         $configuracion = $this->configuracionDeSeccion($seccion);
 
         $fila = DB::transaction(function () use ($sesion, $seccion, $despachoId, $usuario, $configuracion) {
-            $contenedor = $this->obtenerOCrearContenedorVigilancias($sesion, $seccion, $despachoId, $usuario);
+            $contenedor = $this->obtenerOCrearContenedorTabla($sesion, $seccion, $despachoId, $usuario);
             $this->autorizarNoBloqueadoPorOtro($contenedor, $usuario);
 
             $siguienteOrden = PuntoFila::where('punto_id', $contenedor->id)->lockForUpdate()->max('orden');
@@ -233,7 +230,7 @@ class PuntoFilaController extends Controller
         return PuntoFilaResource::collection($filas->sortBy('orden')->values())->resolve();
     }
 
-    private function obtenerOCrearContenedorVigilancias(
+    private function obtenerOCrearContenedorTabla(
         Sesion $sesion,
         Seccion $seccion,
         int $despachoId,
@@ -305,7 +302,7 @@ class PuntoFilaController extends Controller
 
     private function validarTipoTabla(Seccion $seccion): void
     {
-        if ($seccion->tipo_contenido !== 'tabla_vigilancias') {
+        if (! in_array($seccion->tipo_contenido, Seccion::TIPOS_TABLA, true)) {
             abort(422, 'Esta sección no admite filas de tabla.');
         }
     }

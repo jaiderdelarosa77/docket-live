@@ -10,7 +10,7 @@ use Illuminate\Http\Request;
 
 class SeccionController extends Controller
 {
-    private const TIPOS = ['texto_enriquecido', 'tabla_vigilancias'];
+    private const TIPOS = ['texto_enriquecido', ...Seccion::TIPOS_TABLA];
 
     public function index(): JsonResponse
     {

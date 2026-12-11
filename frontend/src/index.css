@@ -161,3 +161,32 @@
     @apply font-sans;
     }
 }
+
+.collaboration-carets__caret {
+  position: relative;
+  margin-left: -1px;
+  border-left: 2px solid;
+  border-right: 1px solid;
+  pointer-events: none;
+}
+
+.collaboration-carets__label {
+  position: absolute;
+  top: -1.5rem;
+  left: -2px;
+  z-index: 10;
+  max-width: 12rem;
+  overflow: hidden;
+  padding: 0.1rem 0.35rem;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-radius: 2px;
+}
+
+.collaboration-carets__selection {
+  opacity: 0.28;
+}

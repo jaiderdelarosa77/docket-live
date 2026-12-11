@@ -29,7 +29,7 @@ export interface Seccion {
   id: number
   codigo: string
   titulo: string
-  tipo_contenido: 'texto_enriquecido' | 'tabla_vigilancias'
+  tipo_contenido: 'texto_enriquecido' | 'tabla_vigilancias' | 'tabla_permisos_estudio'
   orden: number
   despachos?: Despacho[]
   tiene_puntos?: boolean
@@ -69,7 +69,7 @@ export interface ConfigTabla {
   campo_decision?: ColumnaTabla
 }
 
-export type ColumnasTabla = Record<'tabla_sierju' | 'tabla_vigilancias', ConfigTabla>
+export type ColumnasTabla = Record<'tabla_sierju' | Exclude<Seccion['tipo_contenido'], 'texto_enriquecido'>, ConfigTabla>
 
 export interface Navegacion {
   sesion_anterior: Sesion | null

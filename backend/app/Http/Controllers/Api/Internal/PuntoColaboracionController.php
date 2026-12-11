@@ -4,7 +4,7 @@ namespace App\Http\Controllers\Api\Internal;
 
 use App\Http\Controllers\Controller;
 use App\Models\Punto;
-use App\Support\SanitizadorHtml;
+use App\Support\HistorialPunto;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
@@ -29,13 +29,12 @@ class PuntoColaboracionController extends Controller
         $datos = $request->validate([
             'contenido_html' => ['required', 'string'],
             'usuario_id' => ['nullable', 'integer', 'exists:usuarios,id'],
+            'usuario_ids' => ['sometimes', 'array', 'max:20'],
+            'usuario_ids.*' => ['integer', 'exists:usuarios,id'],
         ]);
 
-        $punto->update([
-            'contenido_html' => SanitizadorHtml::limpiar($datos['contenido_html']),
-            'version' => $punto->version + 1,
-            'actualizado_por' => $datos['usuario_id'] ?? $punto->actualizado_por,
-        ]);
+        $autores = $datos['usuario_ids'] ?? [$datos['usuario_id'] ?? $punto->actualizado_por];
+        $punto = HistorialPunto::guardar($punto, $datos['contenido_html'], $autores);
 
         return response()->json(['version' => $punto->version]);
     }

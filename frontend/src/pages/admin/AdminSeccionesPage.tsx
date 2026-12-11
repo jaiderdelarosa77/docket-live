@@ -21,6 +21,7 @@ const inputClase = 'w-full rounded-lg border border-input bg-background px-3 py-
 const TIPOS: { valor: Seccion['tipo_contenido']; etiqueta: string }[] = [
   { valor: 'texto_enriquecido', etiqueta: 'Texto enriquecido' },
   { valor: 'tabla_vigilancias', etiqueta: 'Tabla de vigilancias' },
+  { valor: 'tabla_permisos_estudio', etiqueta: 'Tabla de permisos para estudios' },
 ]
 
 interface FormularioSeccion {

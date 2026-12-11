@@ -11,6 +11,8 @@ class Seccion extends Model
 {
     use HasFactory;
 
+    public const TIPOS_TABLA = ['tabla_vigilancias', 'tabla_permisos_estudio'];
+
     protected $table = 'secciones';
 
     protected $fillable = [

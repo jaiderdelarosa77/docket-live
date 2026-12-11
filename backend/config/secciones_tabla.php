@@ -18,6 +18,22 @@ return [
         ],
     ],
 
+    'tabla_permisos_estudio' => [
+        'columnas' => [
+            ['clave' => 'codigo', 'etiqueta' => 'CÓD', 'tipo' => 'texto_corto'],
+            ['clave' => 'nombres', 'etiqueta' => 'NOMBRES', 'tipo' => 'texto'],
+            ['clave' => 'cargo_y_despacho', 'etiqueta' => 'CARGO Y DESPACHO', 'tipo' => 'texto_largo'],
+            ['clave' => 'estudio_y_universidad', 'etiqueta' => 'ESTUDIO Y UNIVERSIDAD', 'tipo' => 'texto_largo'],
+            ['clave' => 'fechas_solicitadas', 'etiqueta' => 'FECHAS SOLICITADAS', 'tipo' => 'texto'],
+            ['clave' => 'horas_habiles', 'etiqueta' => 'HORAS HÁBILES', 'tipo' => 'texto_corto'],
+            ['clave' => 'dias_habiles', 'etiqueta' => 'DÍAS HÁBILES', 'tipo' => 'texto_corto'],
+            ['clave' => 'turno_habeas_corpus', 'etiqueta' => 'TURNO HABEAS CORPUS (S/N)', 'tipo' => 'seleccion', 'opciones' => ['S', 'N']],
+            ['clave' => 'documentos_completos', 'etiqueta' => 'DOCUMENTOS COMPLETOS', 'tipo' => 'texto_corto'],
+            ['clave' => 'expresa_compromiso', 'etiqueta' => 'EXPRESA COMPROMISO', 'tipo' => 'texto_corto'],
+            ['clave' => 'ponencia', 'etiqueta' => 'PONENCIA (D/F)', 'tipo' => 'seleccion', 'opciones' => ['D', 'F']],
+        ],
+    ],
+
     'tabla_vigilancias' => [
         // Un Punto contenedor por despacho (cada despacho ve/edita solo su
         // bloque); quién tiene permiso de escribir aquí lo decide ahora la tabla

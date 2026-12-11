@@ -85,6 +85,11 @@ class Punto extends Model
         return $this->hasMany(PuntoFila::class);
     }
 
+    public function revisiones(): HasMany
+    {
+        return $this->hasMany(PuntoRevision::class);
+    }
+
     public function estaBloqueado(): bool
     {
         return $this->bloqueado_por !== null

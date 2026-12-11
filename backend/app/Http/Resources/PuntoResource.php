@@ -19,9 +19,7 @@ class PuntoResource extends JsonResource
             'despacho_id' => $this->despacho_id,
             'despacho' => DespachoResource::make($this->whenLoaded('despacho')),
             'version' => $this->version,
-            'filas' => $this->tipo_punto === 'tabla_sierju'
-                ? PuntoFilaResource::collection($this->filas)
-                : [],
+            'filas' => $this->whenLoaded('filas', fn () => PuntoFilaResource::collection($this->filas), []),
         ];
     }
 }

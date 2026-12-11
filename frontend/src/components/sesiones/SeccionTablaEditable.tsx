@@ -15,7 +15,6 @@ interface SeccionTablaEditableProps {
   usuario: Usuario
 }
 
-/** Puerto de sesiones/partials/seccion-tabla.blade.php (tabla_vigilancias: un contenedor por despacho). */
 export function SeccionTablaEditable({ seccionId, puntos, config, usuario }: SeccionTablaEditableProps) {
   const contenedorInicial = puntos.find((p) => p.despacho_id === usuario.despacho_id)
   const [puntoIdPropio, setPuntoIdPropio] = useState<number | null>(contenedorInicial?.id ?? null)

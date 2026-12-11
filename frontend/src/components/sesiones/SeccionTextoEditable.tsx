@@ -40,10 +40,15 @@ export function SeccionTextoEditable({ seccion, puntos, configSierju, usuario }:
     },
   )
 
+  const esSeccionSierju = seccion.codigo === 'F.12'
+
   async function agregarPunto() {
     const respuesta = await apiFetch('/api/puntos', {
       method: 'POST',
-      body: JSON.stringify({ seccion_id: seccion.id, contenido_html: '<p></p>' }),
+      body: JSON.stringify({
+        seccion_id: seccion.id,
+        tipo_punto: esSeccionSierju ? 'tabla_sierju' : 'texto',
+      }),
     })
     if (!respuesta.ok) return
     const datos = await respuesta.json()
@@ -83,6 +88,7 @@ export function SeccionTextoEditable({ seccion, puntos, configSierju, usuario }:
                 <PuntoTexto
                   key={punto.id}
                   punto={punto}
+                  usuario={usuario}
                   colorTexto={misColores.texto}
                   onEliminar={() => eliminarPunto(punto.id)}
                   onGripDragStart={() => onDragStart(punto.id)}
@@ -102,7 +108,7 @@ export function SeccionTextoEditable({ seccion, puntos, configSierju, usuario }:
             className="mt-2.5 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium hover:bg-muted"
           >
             <Plus className="h-3.5 w-3.5" />
-            Agregar punto
+            {esSeccionSierju ? 'Agregar punto SIERJU' : 'Agregar punto'}
           </button>
         </div>
       )}

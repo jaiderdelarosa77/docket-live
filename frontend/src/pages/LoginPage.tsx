@@ -19,10 +19,18 @@ export function LoginPage() {
     setError(null)
     setEnviando(true)
 
-    const respuesta = await apiFetch('/api/login', {
-      method: 'POST',
-      body: JSON.stringify({ correo, password }),
-    })
+    let respuesta: Response
+
+    try {
+      respuesta = await apiFetch('/api/login', {
+        method: 'POST',
+        body: JSON.stringify({ correo, password }),
+      })
+    } catch {
+      setError('No se pudo conectar con el servidor. Revisa que la API local esté corriendo.')
+      setEnviando(false)
+      return
+    }
 
     if (!respuesta.ok) {
       const datos = await respuesta.json().catch(() => ({}))

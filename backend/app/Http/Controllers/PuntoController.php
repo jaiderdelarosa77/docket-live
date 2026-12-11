@@ -11,6 +11,7 @@ use App\Models\Punto;
 use App\Models\Seccion;
 use App\Models\Usuario;
 use App\Support\SanitizadorHtml;
+use App\Support\HistorialPunto;
 use Firebase\JWT\JWT;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -118,11 +119,7 @@ class PuntoController extends Controller
             ], 409);
         }
 
-        $punto->update([
-            'contenido_html' => SanitizadorHtml::limpiar($datos['contenido_html']),
-            'version' => $punto->version + 1,
-            'actualizado_por' => $usuario->id,
-        ]);
+        $punto = HistorialPunto::guardar($punto, $datos['contenido_html'], [$usuario->id]);
 
         $puntoSerializado = PuntoResource::make($punto)->resolve();
         $this->difundir(fn () => broadcast(new PuntoGuardado($punto->sesion_id, $puntoSerializado, false))->toOthers());
