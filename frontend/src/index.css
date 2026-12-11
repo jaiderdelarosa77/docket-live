@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Inter Variable', sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * Escala institucional 50-900 (Fase 3 de MIGRACION.md). No cambia entre
+ * light/dark — lo que cambia es qué shade usa cada token semántico de abajo.
+ * Azul con hue fijo en 257° (el de #1a3d6d, el azul institucional elegido en
+ * Fase 0, que aquí queda anclado como el shade 600). Contraste AA/AAA contra
+ * blanco verificado para cada shade — ver MIGRACION.md Fase 3.
+ */
+:root {
+    --blue-50: oklch(0.975 0.012 257);
+    --blue-100: oklch(0.940 0.022 257);
+    --blue-200: oklch(0.870 0.038 257);
+    --blue-300: oklch(0.780 0.055 257);
+    --blue-400: oklch(0.660 0.075 257);
+    --blue-500: oklch(0.545 0.088 257);
+    --blue-600: oklch(0.361 0.093 257); /* #1a3d6d */
+    --blue-700: oklch(0.300 0.082 257);
+    --blue-800: oklch(0.240 0.068 257);
+    --blue-900: oklch(0.180 0.050 257);
+
+    --gray-50: oklch(0.975 0 0);
+    --gray-100: oklch(0.940 0 0);
+    --gray-200: oklch(0.870 0 0);
+    --gray-300: oklch(0.780 0 0);
+    --gray-400: oklch(0.660 0 0);
+    --gray-500: oklch(0.545 0 0);
+    --gray-600: oklch(0.440 0 0);
+    --gray-700: oklch(0.340 0 0);
+    --gray-800: oklch(0.240 0 0);
+    --gray-900: oklch(0.160 0 0);
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: var(--gray-900);
+    --card: oklch(1 0 0);
+    --card-foreground: var(--gray-900);
+    --popover: oklch(1 0 0);
+    --popover-foreground: var(--gray-900);
+    --primary: var(--blue-600);
+    --primary-foreground: var(--gray-50);
+    --secondary: var(--gray-50);
+    --secondary-foreground: var(--gray-800);
+    --muted: var(--gray-50);
+    --muted-foreground: var(--gray-500);
+    --accent: var(--gray-50);
+    --accent-foreground: var(--gray-800);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: var(--gray-200);
+    --input: var(--gray-200);
+    --ring: var(--gray-400);
+    --chart-1: var(--gray-200);
+    --chart-2: var(--gray-500);
+    --chart-3: var(--gray-600);
+    --chart-4: var(--gray-700);
+    --chart-5: var(--gray-800);
+    --radius: 0.625rem;
+    --sidebar: var(--gray-50);
+    --sidebar-foreground: var(--gray-900);
+    --sidebar-primary: var(--blue-600);
+    --sidebar-primary-foreground: var(--gray-50);
+    --sidebar-accent: var(--gray-50);
+    --sidebar-accent-foreground: var(--gray-800);
+    --sidebar-border: var(--gray-200);
+    --sidebar-ring: var(--gray-400);
+}
+
+.dark {
+    --background: var(--gray-900);
+    --foreground: var(--gray-50);
+    --card: var(--gray-800);
+    --card-foreground: var(--gray-50);
+    --popover: var(--gray-800);
+    --popover-foreground: var(--gray-50);
+    --primary: var(--blue-500);
+    --primary-foreground: var(--gray-50);
+    --secondary: var(--gray-800);
+    --secondary-foreground: var(--gray-50);
+    --muted: var(--gray-800);
+    --muted-foreground: var(--gray-400);
+    --accent: var(--gray-800);
+    --accent-foreground: var(--gray-50);
+    --destructive: oklch(0.704 0.191 22.216);
+    /* Bordes translúcidos a propósito en modo oscuro (técnica estándar de
+       shadcn): no tienen un shade opaco equivalente en la escala. */
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: var(--gray-500);
+    --chart-1: var(--gray-200);
+    --chart-2: var(--gray-500);
+    --chart-3: var(--gray-600);
+    --chart-4: var(--gray-700);
+    --chart-5: var(--gray-800);
+    --sidebar: var(--gray-800);
+    --sidebar-foreground: var(--gray-50);
+    --sidebar-primary: var(--blue-500);
+    --sidebar-primary-foreground: var(--gray-50);
+    --sidebar-accent: var(--gray-800);
+    --sidebar-accent-foreground: var(--gray-50);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: var(--gray-500);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+
+.collaboration-carets__caret {
+  position: relative;
+  margin-left: -1px;
+  border-left: 2px solid;
+  border-right: 1px solid;
+  pointer-events: none;
+}
+
+.collaboration-carets__label {
+  position: absolute;
+  top: -1.5rem;
+  left: -2px;
+  z-index: 10;
+  max-width: 12rem;
+  overflow: hidden;
+  padding: 0.1rem 0.35rem;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-radius: 2px;
+}
+
+.collaboration-carets__selection {
+  opacity: 0.28;
+}

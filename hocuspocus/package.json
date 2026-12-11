@@ -1,0 +1,30 @@
+{
+  "name": "hocuspocus",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@hocuspocus/server": "^4.6.0",
+    "@hocuspocus/transformer": "^4.6.0",
+    "@tiptap/core": "^3.30.5",
+    "@tiptap/extension-image": "^3.30.5",
+    "@tiptap/extension-table": "^3.30.5",
+    "@tiptap/html": "^3.30.5",
+    "@tiptap/starter-kit": "^3.30.5",
+    "dotenv": "^17.4.2",
+    "happy-dom": "^20.12.0",
+    "jsonwebtoken": "^9.0.3",
+    "yjs": "^13.6.27"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.13.3",
+    "tsx": "^4.20.6",
+    "typescript": "~6.0.2"
+  }
+}
